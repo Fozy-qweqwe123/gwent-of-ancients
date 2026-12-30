@@ -827,7 +827,7 @@
       },
       "mid": {
         "fit": "native",
-        "strength": 6,
+        "strength": 7,
         "ability": "gank_strike",
         "roleHint": "Cloak & Dagger: Ганк-удар на 3 урона; при убийстве добирает +1 карту.",
         "abilityLabel": "Cloak & Dagger",
@@ -877,7 +877,7 @@
       },
       "bot": {
         "fit": "native",
-        "strength": 5,
+        "strength": 6,
         "ability": "track_reveal",
         "roleHint": "Track: Раскрывает карты в руке врага и вешает метку Track (+1 карта за убийство).",
         "abilityLabel": "Track",
@@ -908,7 +908,7 @@
     "laneProfiles": {
       "top": {
         "fit": "native",
-        "strength": 4,
+        "strength": 5,
         "ability": "illusion_split",
         "roleHint": "Juxtapose: Призывает копии из колоды/руки или создаёт союзного тотема.",
         "abilityLabel": "Juxtapose",
@@ -916,7 +916,7 @@
       },
       "mid": {
         "fit": "flex",
-        "strength": 3,
+        "strength": 4,
         "ability": "illusion_split",
         "roleHint": "Juxtapose: Призывает копии из колоды/руки или создаёт союзного тотема.",
         "abilityLabel": "Juxtapose",
@@ -953,13 +953,13 @@
     "laneProfiles": {
       "top": {
         "fit": "flex",
-        "strength": 3,
+        "strength": 4,
         "ability": "none",
         "roleHint": "Надёжный боец без активного эффекта на этой линии."
       },
       "mid": {
         "fit": "native",
-        "strength": 3,
+        "strength": 5,
         "ability": "tight_bond",
         "roleHint": "Divided We Stand: Складывается с копиями этой карты на линии!",
         "abilityLabel": "Divided We Stand"
@@ -1037,7 +1037,7 @@
     "laneProfiles": {
       "top": {
         "fit": "native",
-        "strength": 7,
+        "strength": 8,
         "ability": "power_rune",
         "roleHint": "Shadow Dance: Добирает 1 карту, даёт +2 силы и Ускорение.",
         "abilityLabel": "Shadow Dance",
@@ -1079,7 +1079,7 @@
     "laneProfiles": {
       "top": {
         "fit": "native",
-        "strength": 7,
+        "strength": 8,
         "ability": "gank_strike",
         "roleHint": "Fury Swipes: Ганк-удар на 3 урона; при убийстве добирает +1 карту.",
         "abilityLabel": "Fury Swipes",
@@ -1121,7 +1121,7 @@
     "laneProfiles": {
       "top": {
         "fit": "native",
-        "strength": 7,
+        "strength": 8,
         "ability": "doom_mute",
         "roleHint": "Chronosphere: Глушит врага (отключает ауры и скил) и наносит 2 урона.",
         "abilityLabel": "Chronosphere",
@@ -1211,7 +1211,7 @@
       },
       "mid": {
         "fit": "native",
-        "strength": 6,
+        "strength": 7,
         "ability": "gank_strike",
         "roleHint": "Meld Strike: Ганк-удар на 3 урона; при убийстве добирает +1 карту.",
         "abilityLabel": "Meld Strike",
@@ -1287,7 +1287,7 @@
     "laneProfiles": {
       "top": {
         "fit": "native",
-        "strength": 5,
+        "strength": 6,
         "ability": "battle_aura",
         "roleHint": "Precision Aura: Аура: усиливает остальных союзников в ряду (пока не в сайленсе).",
         "abilityLabel": "Precision Aura",
@@ -1341,7 +1341,7 @@
       },
       "bot": {
         "fit": "native",
-        "strength": 5,
+        "strength": 6,
         "ability": "battle_aura",
         "roleHint": "Vengeance Aura: Аура: усиливает остальных союзников в ряду (пока не в сайленсе).",
         "abilityLabel": "Vengeance Aura",

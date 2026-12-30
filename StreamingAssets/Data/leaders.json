@@ -16,7 +16,7 @@
     "name": "Tidehunter",
     "title": "Левиафан Глубин",
     "abilityName": "Ravage",
-    "description": "Наносит 2 урона всем уязвимым врагам, накладывает Безмолвие и вызывает ливень на BOT.",
+    "description": "Наносит 1 урон всем уязвимым врагам, накладывает Безмолвие и вызывает ливень на BOT.",
     "artImage": "/art/heroes/tidehunter.png",
     "artVideo": "/art/videos/tidehunter.webm",
     "artTheme": "linear-gradient(135deg, #0d3238 0%, #165e5e 55%, #2dd4bf 100%)",
@@ -28,7 +28,7 @@
     "name": "Phantom Assassin",
     "title": "Призрачная Убийца",
     "abilityName": "Coup de Grace",
-    "description": "Казнит сильнейшего уязвимого врага на TOP (или наносит 6 крит-урона сильнейшему врагу).",
+    "description": "Казнит сильнейшего уязвимого врага на TOP (или 6 крит-урона), даёт +1 маны и добирает 1 карту.",
     "artImage": "/art/premium/phantom_assassin.jpg",
     "artTheme": "linear-gradient(135deg, #102a2e 0%, #1b5246 55%, #4ade80 100%)",
     "effect": "scorch_top_enemy"
