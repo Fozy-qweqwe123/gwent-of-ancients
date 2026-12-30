@@ -16,25 +16,29 @@
     "laneProfiles": {
       "top": {
         "fit": "native",
-        "strength": 10,
-        "ability": "scorch_row",
-        "roleHint": "Идеальная передовая: казнит сильнейшего врага на TOP!",
+        "strength": 9,
+        "ability": "coup_de_grace",
+        "roleHint": "Culling Blade: Казнит врага с силой ≤ 4 или бьёт критом; +2 урона удара на родной линии.",
         "abilityLabel": "Culling Blade",
-        "abilityThreshold": 10
+        "abilityValue": 4
       },
       "mid": {
         "fit": "flex",
         "strength": 6,
         "ability": "none",
-        "roleHint": "Может постоять в миде за счёт брони, но казнь теряется."
+        "roleHint": "Надёжный боец без активного эффекта на этой линии."
       },
       "bot": {
         "fit": "offrole",
         "strength": 2,
         "ability": "none",
-        "roleHint": "Акс-саппорт: худшая идея паблика, крипов не отдаст!"
+        "roleHint": "Не на своей роли: сила резко снижена, кор-способности отключены!"
       }
-    }
+    },
+    "dotaRole": "offlane",
+    "activeSkill": "coup_de_grace",
+    "activeSkillName": "Culling Blade",
+    "activeSkillDescription": "Казнит слабейшего опасного врага (сила ≤ 4) или наносит 4 крит. урона."
   },
   {
     "id": "pudge",
@@ -53,26 +57,31 @@
     "laneProfiles": {
       "top": {
         "fit": "native",
-        "strength": 8,
-        "ability": "morale",
-        "roleHint": "Толстый хардлайнер: пугает врагов и вдохновляет ряд.",
-        "abilityLabel": "Flesh Heap"
+        "strength": 7,
+        "ability": "meat_hook",
+        "roleHint": "Meat Hook: Притягивает врага с другой линии сюда и наносит 2 урона.",
+        "abilityLabel": "Meat Hook",
+        "abilityValue": 2
       },
       "mid": {
         "fit": "flex",
-        "strength": 7,
-        "ability": "scorch_row",
-        "roleHint": "Легендарный мид-Пудж: хук снимает жирнейшую цель на MID!",
+        "strength": 6,
+        "ability": "meat_hook",
+        "roleHint": "Meat Hook: Притягивает врага с другой линии сюда и наносит 2 урона.",
         "abilityLabel": "Meat Hook",
-        "abilityThreshold": 10
+        "abilityValue": 2
       },
       "bot": {
         "fit": "offrole",
-        "strength": 4,
+        "strength": 3,
         "ability": "none",
-        "roleHint": "Пудж в кустах на бот-лайне: ворует опыт, проку мало."
+        "roleHint": "Не на своей роли: сила резко снижена, кор-способности отключены!"
       }
-    }
+    },
+    "dotaRole": "roam_support",
+    "activeSkill": "meat_hook",
+    "activeSkillName": "Meat Hook",
+    "activeSkillDescription": "Притягивает врага с другой линии на эту и наносит 2 урона."
   },
   {
     "id": "sven",
@@ -91,23 +100,29 @@
     "laneProfiles": {
       "top": {
         "fit": "native",
-        "strength": 8,
-        "ability": "none",
-        "roleHint": "Мощный кор передовой: идеально держит Рапиру и Рог."
+        "strength": 7,
+        "ability": "battle_aura",
+        "roleHint": "Warcry: Аура: усиливает остальных союзников в ряду (пока не в сайленсе).",
+        "abilityLabel": "Warcry",
+        "abilityValue": 1
       },
       "mid": {
         "fit": "flex",
         "strength": 5,
         "ability": "none",
-        "roleHint": "Без простора для фарма в миде слабеет."
+        "roleHint": "Надёжный боец без активного эффекта на этой линии."
       },
       "bot": {
         "fit": "offrole",
         "strength": 2,
         "ability": "none",
-        "roleHint": "Свен-пятёрка: грустная картина из 2К MMR."
+        "roleHint": "Не на своей роли: сила резко снижена, кор-способности отключены!"
       }
-    }
+    },
+    "dotaRole": "carry",
+    "activeSkill": "power_rune",
+    "activeSkillName": "God's Strength",
+    "activeSkillDescription": "Добирает 1 карту, получает +2 силы и Ускорение."
   },
   {
     "id": "centaur",
@@ -127,24 +142,29 @@
     "laneProfiles": {
       "top": {
         "fit": "native",
-        "strength": 7,
-        "ability": "morale",
-        "roleHint": "Настоящий танк-инициатор: ведёт всю передовую в атаку.",
-        "abilityLabel": "Stampede"
+        "strength": 6,
+        "ability": "battle_aura",
+        "roleHint": "Stampede: Аура: усиливает остальных союзников в ряду (пока не в сайленсе).",
+        "abilityLabel": "Stampede",
+        "abilityValue": 1
       },
       "mid": {
         "fit": "flex",
-        "strength": 5,
+        "strength": 4,
         "ability": "none",
-        "roleHint": "Терпит прокасты, но на миде не раскрывает ауру."
+        "roleHint": "Надёжный боец без активного эффекта на этой линии."
       },
       "bot": {
         "fit": "offrole",
-        "strength": 3,
+        "strength": 2,
         "ability": "none",
-        "roleHint": "В тылу Кентавру тесно и скучно."
+        "roleHint": "Не на своей роли: сила резко снижена, кор-способности отключены!"
       }
-    }
+    },
+    "dotaRole": "offlane",
+    "activeSkill": "echo_slam",
+    "activeSkillName": "Hoof Stomp",
+    "activeSkillDescription": "Оглушает противоположную линию врага волной урона."
   },
   {
     "id": "tidehunter",
@@ -165,25 +185,30 @@
       "top": {
         "fit": "native",
         "strength": 7,
-        "ability": "scorch_row",
-        "roleHint": "Хардлайнер с ультой: щупальца сносят главную угрозу TOP.",
+        "ability": "echo_slam",
+        "roleHint": "Ravage: Волна по всем врагам напротив с бонусом до 4 по сильнейшему.",
         "abilityLabel": "Ravage",
-        "abilityThreshold": 10
+        "abilityValue": 2
       },
       "mid": {
         "fit": "flex",
-        "strength": 4,
+        "strength": 5,
         "ability": "none",
-        "roleHint": "На миде слишком неповоротлив против кастеров."
+        "roleHint": "Надёжный боец без активного эффекта на этой линии."
       },
       "bot": {
         "fit": "flex",
-        "strength": 6,
-        "ability": "morale",
-        "roleHint": "Неплохо смотрится сзади: прикрывает керри и даёт +1 ряду.",
-        "abilityLabel": "Kraken Shell"
+        "strength": 5,
+        "ability": "battle_aura",
+        "roleHint": "Anchor Smash: Аура: усиливает остальных союзников в ряду (пока не в сайленсе).",
+        "abilityLabel": "Anchor Smash",
+        "abilityValue": 1
       }
-    }
+    },
+    "dotaRole": "offlane",
+    "activeSkill": "echo_slam",
+    "activeSkillName": "Ravage",
+    "activeSkillDescription": "Шипы бьют по всем врагам на линии напротив с бонусом за их число."
   },
   {
     "id": "wraith_king",
@@ -204,23 +229,27 @@
       "top": {
         "fit": "native",
         "strength": 7,
-        "ability": "aegis_self",
-        "roleHint": "Король с перерождением: переживает первую казнь или Scorch!",
+        "ability": "buyback",
+        "roleHint": "Reincarnation: Воскрешает павшего союзника из сброса (или даёт себе Эгиду).",
         "abilityLabel": "Reincarnation"
       },
       "mid": {
         "fit": "flex",
         "strength": 5,
         "ability": "none",
-        "roleHint": "Одной кнопкой мид не выиграть."
+        "roleHint": "Надёжный боец без активного эффекта на этой линии."
       },
       "bot": {
         "fit": "offrole",
-        "strength": 3,
+        "strength": 2,
         "ability": "none",
-        "roleHint": "Саппорт-Король: фармить не дают, ультовать некому."
+        "roleHint": "Не на своей роли: сила резко снижена, кор-способности отключены!"
       }
-    }
+    },
+    "dotaRole": "carry",
+    "activeSkill": "buyback",
+    "activeSkillName": "Vampiric Spirit",
+    "activeSkillDescription": "Поднимает павшего союзника из сброса или даёт себе Эгиду."
   },
   {
     "id": "alchemist",
@@ -241,23 +270,28 @@
       "top": {
         "fit": "native",
         "strength": 5,
-        "ability": "draw_1",
-        "roleHint": "Выфармливает преимущество: сразу добираешь +1 карту из колоды.",
-        "abilityLabel": "Greevil's Greed"
+        "ability": "power_rune",
+        "roleHint": "Greevil's Greed: Добирает 1 карту, даёт +2 силы и Ускорение.",
+        "abilityLabel": "Greevil's Greed",
+        "abilityValue": 2
       },
       "mid": {
         "fit": "flex",
         "strength": 4,
         "ability": "none",
-        "roleHint": "На миде без жадности остаётся просто толстым огнём."
+        "roleHint": "Надёжный боец без активного эффекта на этой линии."
       },
       "bot": {
         "fit": "offrole",
         "strength": 2,
         "ability": "none",
-        "roleHint": "Алхимик на саппорте — только для раздачи Аганима."
+        "roleHint": "Не на своей роли: сила резко снижена, кор-способности отключены!"
       }
-    }
+    },
+    "dotaRole": "carry",
+    "activeSkill": "power_rune",
+    "activeSkillName": "Bounty Rune",
+    "activeSkillDescription": "Добирает 1 карту, получает +2 силы и Ускорение."
   },
   {
     "id": "spirit_breaker",
@@ -277,29 +311,31 @@
     "laneProfiles": {
       "top": {
         "fit": "native",
-        "strength": 4,
-        "ability": "spy",
-        "roleHint": "Разгон в тыл врага! Встаёт на вражеский TOP и тянет 2 карты.",
-        "abilityLabel": "Charge of Darkness",
+        "strength": 5,
+        "ability": "track_reveal",
+        "roleHint": "Charge Vision: Раскрывает карты в руке врага и вешает метку Track (+1 карта за убийство).",
+        "abilityLabel": "Charge Vision",
         "abilityValue": 2
       },
       "mid": {
         "fit": "flex",
-        "strength": 6,
-        "ability": "spy",
-        "roleHint": "Вражеский MID: сложнее спрятаться, даёт лишь 1 карту.",
-        "abilityLabel": "Charge",
-        "abilityValue": 1
+        "strength": 4,
+        "ability": "gank_strike",
+        "roleHint": "Nether Strike: Ганк-удар на 3 урона; при убийстве добирает +1 карту.",
+        "abilityLabel": "Nether Strike",
+        "abilityValue": 3
       },
       "bot": {
         "fit": "offrole",
-        "strength": 7,
-        "ability": "spy",
-        "roleHint": "Попался на варде: отдаёт врагу 7 силы за 1 карту.",
-        "abilityLabel": "Charge",
-        "abilityValue": 1
+        "strength": 2,
+        "ability": "none",
+        "roleHint": "Не на своей роли: сила резко снижена, кор-способности отключены!"
       }
-    }
+    },
+    "dotaRole": "roam_support",
+    "activeSkill": "gank_strike",
+    "activeSkillName": "Charge of Darkness",
+    "activeSkillDescription": "Наносит 3 урона врагу; при убийстве добирает 1 карту."
   },
   {
     "id": "chaos_knight",
@@ -320,25 +356,28 @@
     "laneProfiles": {
       "top": {
         "fit": "native",
-        "strength": 4,
-        "ability": "muster",
-        "roleHint": "Призывает всех своих двойников из колоды и руки на TOP!",
-        "abilityLabel": "Phantasm"
+        "strength": 5,
+        "ability": "illusion_split",
+        "roleHint": "Phantasm: Призывает копии из колоды/руки или создаёт союзного тотема.",
+        "abilityLabel": "Phantasm",
+        "abilityValue": 1
       },
       "mid": {
         "fit": "flex",
-        "strength": 3,
-        "ability": "muster",
-        "roleHint": "Работает на миде, но иллюзии слабее.",
-        "abilityLabel": "Phantasm"
+        "strength": 4,
+        "ability": "illusion_split",
+        "roleHint": "Phantasm: Призывает копии из колоды/руки или создаёт союзного тотема.",
+        "abilityLabel": "Phantasm",
+        "abilityValue": 1
       },
       "bot": {
         "fit": "offrole",
-        "strength": 1,
+        "strength": 2,
         "ability": "none",
-        "roleHint": "Саппорт-ЦК: хаос есть, толку нет."
+        "roleHint": "Не на своей роли: сила резко снижена, кор-способности отключены!"
       }
-    }
+    },
+    "dotaRole": "carry"
   },
   {
     "id": "bristleback",
@@ -361,22 +400,23 @@
         "fit": "native",
         "strength": 5,
         "ability": "tight_bond",
-        "roleHint": "Прочная связка: две копии на TOP удваивают силу друг друга!",
+        "roleHint": "Quill Spray: Складывается с копиями этой карты на линии!",
         "abilityLabel": "Quill Spray"
       },
       "mid": {
         "fit": "flex",
         "strength": 3,
         "ability": "none",
-        "roleHint": "В одиночку на миде иглами не напугаешь."
+        "roleHint": "Надёжный боец без активного эффекта на этой линии."
       },
       "bot": {
         "fit": "offrole",
         "strength": 2,
         "ability": "none",
-        "roleHint": "Совершенно не позиция для драчуна."
+        "roleHint": "Не на своей роли: сила резко снижена, кор-способности отключены!"
       }
-    }
+    },
+    "dotaRole": "offlane"
   },
   {
     "id": "omniknight",
@@ -396,25 +436,30 @@
     "laneProfiles": {
       "top": {
         "fit": "offrole",
-        "strength": 3,
+        "strength": 2,
         "ability": "none",
-        "roleHint": "Керри-Омник — старая легенда, но сейчас не работает."
+        "roleHint": "Не на своей роли: сила резко снижена, кор-способности отключены!"
       },
       "mid": {
         "fit": "flex",
         "strength": 4,
-        "ability": "morale",
-        "roleHint": "Держит ряд за счёт благословения.",
-        "abilityLabel": "Heavenly Grace"
+        "ability": "battle_aura",
+        "roleHint": "Heavenly Grace: Аура: усиливает остальных союзников в ряду (пока не в сайленсе).",
+        "abilityLabel": "Heavenly Grace",
+        "abilityValue": 1
       },
       "bot": {
         "fit": "native",
-        "strength": 4,
-        "ability": "medic",
-        "roleHint": "Настоящий паладинец тыла: воскрешает не-золотого союзника!",
+        "strength": 5,
+        "ability": "shallow_grave",
+        "roleHint": "Purification: Снимает урон в ряду и защищает сильнейшего союзника от гибели.",
         "abilityLabel": "Purification"
       }
-    }
+    },
+    "dotaRole": "hard_support",
+    "activeSkill": "shallow_grave",
+    "activeSkillName": "Repel",
+    "activeSkillDescription": "Исцеляет ряд и защищает сильнейшего союзника от гибели."
   },
   {
     "id": "undying",
@@ -434,25 +479,28 @@
     "laneProfiles": {
       "top": {
         "fit": "flex",
-        "strength": 5,
-        "ability": "morale",
-        "roleHint": "Мешает врагу стоять на линии и усиливает союзников.",
-        "abilityLabel": "Decay"
+        "strength": 4,
+        "ability": "battle_aura",
+        "roleHint": "Tombstone: Аура: усиливает остальных союзников в ряду (пока не в сайленсе).",
+        "abilityLabel": "Tombstone",
+        "abilityValue": 1
       },
       "mid": {
         "fit": "offrole",
-        "strength": 3,
+        "strength": 2,
         "ability": "none",
-        "roleHint": "Мид слишком быстрый для медленного зомби."
+        "roleHint": "Не на своей роли: сила резко снижена, кор-способности отключены!"
       },
       "bot": {
         "fit": "native",
-        "strength": 6,
-        "ability": "morale_2",
-        "roleHint": "Ставит надгробие: все прочие союзники на BOT получают +2!",
-        "abilityLabel": "Tombstone"
+        "strength": 5,
+        "ability": "battle_aura",
+        "roleHint": "Decay Aura: Аура: усиливает остальных союзников в ряду (пока не в сайленсе).",
+        "abilityLabel": "Decay Aura",
+        "abilityValue": 2
       }
-    }
+    },
+    "dotaRole": "hard_support"
   },
   {
     "id": "earthshaker",
@@ -473,26 +521,28 @@
       "top": {
         "fit": "flex",
         "strength": 6,
-        "ability": "scorch_row",
-        "roleHint": "С блинка на TOP тоже бьёт больно.",
-        "abilityLabel": "Echo Slam",
-        "abilityThreshold": 10
+        "ability": "echo_slam",
+        "roleHint": "Echo Slam: Волна по всем врагам напротив с бонусом до 4 по сильнейшему.",
+        "abilityLabel": "Echo Slam"
       },
       "mid": {
         "fit": "flex",
         "strength": 5,
         "ability": "none",
-        "roleHint": "Без вражеского роя теряет всю магию."
+        "roleHint": "Надёжный боец без активного эффекта на этой линии."
       },
       "bot": {
         "fit": "native",
-        "strength": 6,
-        "ability": "scorch_row",
-        "roleHint": "Идеальная четвёрка: разломом уничтожает главную цель на BOT!",
-        "abilityLabel": "Fissure",
-        "abilityThreshold": 10
+        "strength": 7,
+        "ability": "echo_slam",
+        "roleHint": "Echo Slam: Волна по всем врагам напротив с бонусом до 4 по сильнейшему.",
+        "abilityLabel": "Echo Slam"
       }
-    }
+    },
+    "dotaRole": "roam_support",
+    "activeSkill": "echo_slam",
+    "activeSkillName": "Echo Slam",
+    "activeSkillDescription": "Наносит 1 урон всем врагам напротив + бонус до 4 за их число."
   },
   {
     "id": "mars",
@@ -512,24 +562,26 @@
     "laneProfiles": {
       "top": {
         "fit": "native",
-        "strength": 7,
-        "ability": "none",
-        "roleHint": "Стена из бронзы и щита: надёжный хардлайнер на TOP."
+        "strength": 6,
+        "ability": "battle_aura",
+        "roleHint": "Arena of Blood: Аура: усиливает остальных союзников в ряду (пока не в сайленсе).",
+        "abilityLabel": "Arena of Blood",
+        "abilityValue": 1
       },
       "mid": {
         "fit": "flex",
-        "strength": 5,
-        "ability": "morale",
-        "roleHint": "На миде вдохновляет, но теряет плотность.",
-        "abilityLabel": "Arena of Blood"
+        "strength": 4,
+        "ability": "none",
+        "roleHint": "Надёжный боец без активного эффекта на этой линии."
       },
       "bot": {
         "fit": "offrole",
         "strength": 2,
         "ability": "none",
-        "roleHint": "Бог войны не создан ставить варды."
+        "roleHint": "Не на своей роли: сила резко снижена, кор-способности отключены!"
       }
-    }
+    },
+    "dotaRole": "offlane"
   },
   {
     "id": "dragon_knight",
@@ -551,21 +603,22 @@
         "fit": "native",
         "strength": 6,
         "ability": "none",
-        "roleHint": "Крепкий рыцарь передовой с надёжной бронёй."
+        "roleHint": "Надёжный боец без активного эффекта на этой линии."
       },
       "mid": {
         "fit": "flex",
-        "strength": 6,
+        "strength": 5,
         "ability": "none",
-        "roleHint": "Классический мидер: держится так же уверенно, как на TOP."
+        "roleHint": "Надёжный боец без активного эффекта на этой линии."
       },
       "bot": {
         "fit": "offrole",
-        "strength": 3,
+        "strength": 2,
         "ability": "none",
-        "roleHint": "Дракону в кустах поддержки совсем неуютно."
+        "roleHint": "Не на своей роли: сила резко снижена, кор-способности отключены!"
       }
-    }
+    },
+    "dotaRole": "mid"
   },
   {
     "id": "tiny",
@@ -585,24 +638,26 @@
     "laneProfiles": {
       "top": {
         "fit": "native",
-        "strength": 6,
-        "ability": "none",
-        "roleHint": "Тяжёлый камень на передовой: сбивает врагам спесь."
+        "strength": 5,
+        "ability": "battle_aura",
+        "roleHint": "Avalanche: Аура: усиливает остальных союзников в ряду (пока не в сайленсе).",
+        "abilityLabel": "Avalanche",
+        "abilityValue": 1
       },
       "mid": {
         "fit": "flex",
         "strength": 5,
-        "ability": "morale",
-        "roleHint": "Прыгает и толкает союзников вперёд.",
-        "abilityLabel": "Toss"
+        "ability": "none",
+        "roleHint": "Надёжный боец без активного эффекта на этой линии."
       },
       "bot": {
         "fit": "offrole",
         "strength": 2,
         "ability": "none",
-        "roleHint": "Кидать союзников на саппорте — сомнительный план."
+        "roleHint": "Не на своей роли: сила резко снижена, кор-способности отключены!"
       }
-    }
+    },
+    "dotaRole": "mid"
   },
   {
     "id": "juggernaut",
@@ -621,26 +676,31 @@
     "laneProfiles": {
       "top": {
         "fit": "native",
-        "strength": 10,
-        "ability": "scorch_row",
-        "roleHint": "Керри-бог: сносит сильнейшего врага на TOP!",
+        "strength": 9,
+        "ability": "coup_de_grace",
+        "roleHint": "Omnislash: Казнит врага с силой ≤ 4 или бьёт критом; +2 урона удара на родной линии.",
         "abilityLabel": "Omnislash",
-        "abilityThreshold": 10
+        "abilityValue": 4
       },
       "mid": {
         "fit": "flex",
         "strength": 6,
-        "ability": "morale",
-        "roleHint": "Неплохо стоит мид и усиливает ряд на +1.",
-        "abilityLabel": "Healing Ward"
+        "ability": "battle_aura",
+        "roleHint": "Healing Ward: Аура: усиливает остальных союзников в ряду (пока не в сайленсе).",
+        "abilityLabel": "Healing Ward",
+        "abilityValue": 1
       },
       "bot": {
         "fit": "offrole",
-        "strength": 3,
+        "strength": 2,
         "ability": "none",
-        "roleHint": "Джаггернаут-саппорт: слаб, кор-скилы отключены!"
+        "roleHint": "Не на своей роли: сила резко снижена, кор-способности отключены!"
       }
-    }
+    },
+    "dotaRole": "carry",
+    "activeSkill": "coup_de_grace",
+    "activeSkillName": "Omnislash",
+    "activeSkillDescription": "Казнит врага с силой ≤ 4 или наносит 4 крит. урона."
   },
   {
     "id": "phantom_assassin",
@@ -659,25 +719,29 @@
     "laneProfiles": {
       "top": {
         "fit": "native",
-        "strength": 10,
-        "ability": "scorch_row",
-        "roleHint": "Крит из тени: казнит сильнейший вражеский отряд на TOP!",
+        "strength": 8,
+        "ability": "coup_de_grace",
+        "roleHint": "Coup de Grace: Казнит врага с силой ≤ 4 или бьёт критом; +2 урона удара на родной линии.",
         "abilityLabel": "Coup de Grace",
-        "abilityThreshold": 10
+        "abilityValue": 4
       },
       "mid": {
         "fit": "flex",
-        "strength": 6,
+        "strength": 5,
         "ability": "none",
-        "roleHint": "В миде кинжалы летают, но без крита."
+        "roleHint": "Надёжный боец без активного эффекта на этой линии."
       },
       "bot": {
         "fit": "offrole",
         "strength": 2,
         "ability": "none",
-        "roleHint": "ПА без фарма на бот-лайне: репортим всей командой!"
+        "roleHint": "Не на своей роли: сила резко снижена, кор-способности отключены!"
       }
-    }
+    },
+    "dotaRole": "carry",
+    "activeSkill": "coup_de_grace",
+    "activeSkillName": "Coup de Grace",
+    "activeSkillDescription": "Наносит крит. удар: казнит врага ≤ 4 или бьёт на 4."
   },
   {
     "id": "shadow_fiend",
@@ -696,25 +760,28 @@
     "laneProfiles": {
       "top": {
         "fit": "offrole",
-        "strength": 5,
+        "strength": 3,
         "ability": "none",
-        "roleHint": "На боковой линии легко загангать до первых душ."
+        "roleHint": "Не на своей роли: сила резко снижена, кор-способности отключены!"
       },
       "mid": {
         "fit": "native",
-        "strength": 9,
-        "ability": "scorch_row",
-        "roleHint": "Король мида: Реквием сметает сильнейшего врага на MID!",
-        "abilityLabel": "Requiem of Souls",
-        "abilityThreshold": 10
+        "strength": 8,
+        "ability": "echo_slam",
+        "roleHint": "Requiem of Souls: Волна по всем врагам напротив с бонусом до 4 по сильнейшему.",
+        "abilityLabel": "Requiem of Souls"
       },
       "bot": {
         "fit": "offrole",
         "strength": 2,
         "ability": "none",
-        "roleHint": "СФ-саппорт? Может, ещё без койлов сыграем?"
+        "roleHint": "Не на своей роли: сила резко снижена, кор-способности отключены!"
       }
-    }
+    },
+    "dotaRole": "mid",
+    "activeSkill": "echo_slam",
+    "activeSkillName": "Shadowraze Wave",
+    "activeSkillDescription": "Накрывает врагов напротив волной урона."
   },
   {
     "id": "riki",
@@ -734,29 +801,31 @@
     "laneProfiles": {
       "top": {
         "fit": "flex",
-        "strength": 6,
-        "ability": "spy",
-        "roleHint": "Вражеский TOP: легко засветиться, добираешь только 1 карту.",
+        "strength": 5,
+        "ability": "gank_strike",
+        "roleHint": "Blink Strike: Ганк-удар на 3 урона; при убийстве добирает +1 карту.",
         "abilityLabel": "Blink Strike",
-        "abilityValue": 1
+        "abilityValue": 3
       },
       "mid": {
         "fit": "native",
-        "strength": 4,
-        "ability": "spy",
-        "roleHint": "Идеальная разведка на MID: враг получает 4, а ты берёшь 2 карты!",
-        "abilityLabel": "Smoke Cloak",
-        "abilityValue": 2
+        "strength": 6,
+        "ability": "gank_strike",
+        "roleHint": "Cloak & Dagger: Ганк-удар на 3 урона; при убийстве добирает +1 карту.",
+        "abilityLabel": "Cloak & Dagger",
+        "abilityValue": 3
       },
       "bot": {
         "fit": "offrole",
-        "strength": 7,
-        "ability": "spy",
-        "roleHint": "Сентри на бот-лайне! Дарит врагу 7 силы за 1 карту.",
-        "abilityLabel": "Dust Revealed",
-        "abilityValue": 1
+        "strength": 2,
+        "ability": "none",
+        "roleHint": "Не на своей роли: сила резко снижена, кор-способности отключены!"
       }
-    }
+    },
+    "dotaRole": "roam_support",
+    "activeSkill": "gank_strike",
+    "activeSkillName": "Tricks of the Trade",
+    "activeSkillDescription": "Атакует врага из тени на 3 урона; убийство даёт +1 карту."
   },
   {
     "id": "bounty_hunter",
@@ -776,29 +845,31 @@
     "laneProfiles": {
       "top": {
         "fit": "flex",
-        "strength": 6,
-        "ability": "spy",
-        "roleHint": "На вражеском TOP много свидетелей: лишь 1 карта.",
-        "abilityLabel": "Shuriken Toss",
-        "abilityValue": 1
+        "strength": 4,
+        "ability": "track_reveal",
+        "roleHint": "Track: Раскрывает карты в руке врага и вешает метку Track (+1 карта за убийство).",
+        "abilityLabel": "Track",
+        "abilityValue": 2
       },
       "mid": {
         "fit": "offrole",
-        "strength": 7,
-        "ability": "spy",
-        "roleHint": "Засветился под вышкой мида: враг получает +7.",
-        "abilityLabel": "Shadow Walk",
-        "abilityValue": 1
+        "strength": 2,
+        "ability": "none",
+        "roleHint": "Не на своей роли: сила резко снижена, кор-способности отключены!"
       },
       "bot": {
         "fit": "native",
-        "strength": 4,
-        "ability": "spy",
-        "roleHint": "Роумер по тылам! На вражеском BOT даёт 2 карты за всего 4 силы.",
+        "strength": 5,
+        "ability": "track_reveal",
+        "roleHint": "Track: Раскрывает карты в руке врага и вешает метку Track (+1 карта за убийство).",
         "abilityLabel": "Track",
-        "abilityValue": 2
+        "abilityValue": 3
       }
-    }
+    },
+    "dotaRole": "roam_support",
+    "activeSkill": "track_reveal",
+    "activeSkillName": "Track",
+    "activeSkillDescription": "Раскрывает карты в руке врага и помечает цель (+1 карта за убийство)."
   },
   {
     "id": "phantom_lancer",
@@ -819,25 +890,28 @@
     "laneProfiles": {
       "top": {
         "fit": "native",
-        "strength": 4,
-        "ability": "muster",
-        "roleHint": "Призывает все свои иллюзии из колоды и руки на TOP!",
-        "abilityLabel": "Spirit Lance"
+        "strength": 5,
+        "ability": "illusion_split",
+        "roleHint": "Juxtapose: Призывает копии из колоды/руки или создаёт союзного тотема.",
+        "abilityLabel": "Juxtapose",
+        "abilityValue": 1
       },
       "mid": {
         "fit": "flex",
-        "strength": 3,
-        "ability": "muster",
-        "roleHint": "Копии выходят и в мид, но послабее.",
-        "abilityLabel": "Doppelganger"
+        "strength": 4,
+        "ability": "illusion_split",
+        "roleHint": "Juxtapose: Призывает копии из колоды/руки или создаёт союзного тотема.",
+        "abilityLabel": "Juxtapose",
+        "abilityValue": 1
       },
       "bot": {
         "fit": "offrole",
-        "strength": 1,
+        "strength": 2,
         "ability": "none",
-        "roleHint": "ПЛ в саппортах — только кормить врага."
+        "roleHint": "Не на своей роли: сила резко снижена, кор-способности отключены!"
       }
-    }
+    },
+    "dotaRole": "carry"
   },
   {
     "id": "meepo",
@@ -860,22 +934,23 @@
         "fit": "flex",
         "strength": 3,
         "ability": "none",
-        "roleHint": "Без братьев в одном ряду Мипо хрупок."
+        "roleHint": "Надёжный боец без активного эффекта на этой линии."
       },
       "mid": {
         "fit": "native",
         "strength": 4,
         "ability": "tight_bond",
-        "roleHint": "Армия Мипо! Каждый брат на MID умножает силу всей связки.",
+        "roleHint": "Divided We Stand: Складывается с копиями этой карты на линии!",
         "abilityLabel": "Divided We Stand"
       },
       "bot": {
         "fit": "offrole",
         "strength": 2,
         "ability": "none",
-        "roleHint": "Собрались втроём на боте — и умерли от одного ульта."
+        "roleHint": "Не на своей роли: сила резко снижена, кор-способности отключены!"
       }
-    }
+    },
+    "dotaRole": "mid"
   },
   {
     "id": "sniper",
@@ -898,23 +973,24 @@
         "fit": "offrole",
         "strength": 2,
         "ability": "none",
-        "roleHint": "Снайпер на передовой живёт полторы секунды."
+        "roleHint": "Не на своей роли: сила резко снижена, кор-способности отключены!"
       },
       "mid": {
         "fit": "native",
         "strength": 5,
         "ability": "tight_bond",
-        "roleHint": "Дальнобойная связка: две копии усиливают друг друга на MID.",
-        "abilityLabel": "Take Aim"
+        "roleHint": "Headshot: Складывается с копиями этой карты на линии!",
+        "abilityLabel": "Headshot"
       },
       "bot": {
         "fit": "native",
         "strength": 5,
         "ability": "tight_bond",
-        "roleHint": "Стоит в тылу и бьёт прицельно — связка работает и на BOT!",
-        "abilityLabel": "Headshot"
+        "roleHint": "Take Aim: Складывается с копиями этой карты на линии!",
+        "abilityLabel": "Take Aim"
       }
-    }
+    },
+    "dotaRole": "mid"
   },
   {
     "id": "slark",
@@ -934,24 +1010,29 @@
     "laneProfiles": {
       "top": {
         "fit": "native",
-        "strength": 8,
-        "ability": "none",
-        "roleHint": "Стремительный керри: набирает темп на передовой."
+        "strength": 7,
+        "ability": "power_rune",
+        "roleHint": "Shadow Dance: Добирает 1 карту, даёт +2 силы и Ускорение.",
+        "abilityLabel": "Shadow Dance",
+        "abilityValue": 2
       },
       "mid": {
         "fit": "flex",
         "strength": 5,
-        "ability": "morale",
-        "roleHint": "Прыгает в мид и подбадривает союзников.",
-        "abilityLabel": "Shadow Dance"
+        "ability": "none",
+        "roleHint": "Надёжный боец без активного эффекта на этой линии."
       },
       "bot": {
         "fit": "offrole",
         "strength": 2,
         "ability": "none",
-        "roleHint": "Сларк на саппорте — тильт с нулевой минуты."
+        "roleHint": "Не на своей роли: сила резко снижена, кор-способности отключены!"
       }
-    }
+    },
+    "dotaRole": "carry",
+    "activeSkill": "gank_strike",
+    "activeSkillName": "Pounce",
+    "activeSkillDescription": "Наносит 3 урона цели; убийство приносит +1 карту."
   },
   {
     "id": "ursa",
@@ -971,23 +1052,29 @@
     "laneProfiles": {
       "top": {
         "fit": "native",
-        "strength": 8,
-        "ability": "none",
-        "roleHint": "Дикий урон на передовой: рвёт линию под Рогом или Рапирой."
+        "strength": 7,
+        "ability": "gank_strike",
+        "roleHint": "Fury Swipes: Ганк-удар на 3 урона; при убийстве добирает +1 карту.",
+        "abilityLabel": "Fury Swipes",
+        "abilityValue": 3
       },
       "mid": {
         "fit": "flex",
         "strength": 4,
         "ability": "none",
-        "roleHint": "На миде его легко кайтят дальники."
+        "roleHint": "Надёжный боец без активного эффекта на этой линии."
       },
       "bot": {
         "fit": "offrole",
-        "strength": 1,
+        "strength": 2,
         "ability": "none",
-        "roleHint": "Урса-пятерка: хуже только лес до 30-й минуты."
+        "roleHint": "Не на своей роли: сила резко снижена, кор-способности отключены!"
       }
-    }
+    },
+    "dotaRole": "carry",
+    "activeSkill": "coup_de_grace",
+    "activeSkillName": "Overpower",
+    "activeSkillDescription": "Критует по слабой цели (казнь ≤ 4 или 4 урона)."
   },
   {
     "id": "faceless_void",
@@ -1008,23 +1095,28 @@
       "top": {
         "fit": "native",
         "strength": 7,
-        "ability": "morale",
-        "roleHint": "Ставит купол на передовой и усиливает союзников на +1.",
-        "abilityLabel": "Chronosphere"
+        "ability": "doom_mute",
+        "roleHint": "Chronosphere: Глушит врага (отключает ауры и скил) и наносит 2 урона.",
+        "abilityLabel": "Chronosphere",
+        "abilityValue": 2
       },
       "mid": {
         "fit": "flex",
         "strength": 5,
         "ability": "none",
-        "roleHint": "На миде нет места для идеального купола."
+        "roleHint": "Надёжный боец без активного эффекта на этой линии."
       },
       "bot": {
         "fit": "offrole",
-        "strength": 3,
+        "strength": 2,
         "ability": "none",
-        "roleHint": "Войд в саппортах — только ради рофлов."
+        "roleHint": "Не на своей роли: сила резко снижена, кор-способности отключены!"
       }
-    }
+    },
+    "dotaRole": "carry",
+    "activeSkill": "doom_mute",
+    "activeSkillName": "Chronosphere",
+    "activeSkillDescription": "Оглушает и глушит врага (отключает ауры и скил) + 2 урона."
   },
   {
     "id": "naga_siren",
@@ -1046,22 +1138,24 @@
         "fit": "flex",
         "strength": 5,
         "ability": "none",
-        "roleHint": "Хорошо фармит линию, но без главного козыря."
+        "roleHint": "Надёжный боец без активного эффекта на этой линии."
       },
       "mid": {
         "fit": "flex",
         "strength": 4,
         "ability": "none",
-        "roleHint": "На миде сплитит слабо."
+        "roleHint": "Надёжный боец без активного эффекта на этой линии."
       },
       "bot": {
         "fit": "native",
         "strength": 5,
-        "ability": "horn_row",
-        "roleHint": "Песня Сирены! Работает как боевой рог для всей линии BOT.",
-        "abilityLabel": "Song of the Siren"
+        "ability": "illusion_split",
+        "roleHint": "Mirror Image: Призывает копии из колоды/руки или создаёт союзного тотема.",
+        "abilityLabel": "Mirror Image",
+        "abilityValue": 1
       }
-    }
+    },
+    "dotaRole": "carry"
   },
   {
     "id": "templar_assassin",
@@ -1081,23 +1175,26 @@
     "laneProfiles": {
       "top": {
         "fit": "flex",
-        "strength": 5,
+        "strength": 4,
         "ability": "none",
-        "roleHint": "На боковой линии легко сбить щит рефракции."
+        "roleHint": "Надёжный боец без активного эффекта на этой линии."
       },
       "mid": {
         "fit": "native",
-        "strength": 7,
-        "ability": "none",
-        "roleHint": "Классический мидер: пробивает строй насквозь с огромным темпом."
+        "strength": 6,
+        "ability": "gank_strike",
+        "roleHint": "Meld Strike: Ганк-удар на 3 урона; при убийстве добирает +1 карту.",
+        "abilityLabel": "Meld Strike",
+        "abilityValue": 3
       },
       "bot": {
         "fit": "offrole",
         "strength": 2,
         "ability": "none",
-        "roleHint": "ТА на бот-лайне забывает про тайминги Дезолятора."
+        "roleHint": "Не на своей роли: сила резко снижена, кор-способности отключены!"
       }
-    }
+    },
+    "dotaRole": "mid"
   },
   {
     "id": "antimage",
@@ -1117,23 +1214,24 @@
     "laneProfiles": {
       "top": {
         "fit": "native",
-        "strength": 7,
+        "strength": 6,
         "ability": "none",
-        "roleHint": "Чистая сила керри-фармера: надёжно стоит на TOP."
+        "roleHint": "Надёжный боец без активного эффекта на этой линии."
       },
       "mid": {
         "fit": "flex",
         "strength": 4,
         "ability": "none",
-        "roleHint": "В миде его выгоняют до появления БФ."
+        "roleHint": "Надёжный боец без активного эффекта на этой линии."
       },
       "bot": {
         "fit": "offrole",
-        "strength": 1,
+        "strength": 2,
         "ability": "none",
-        "roleHint": "АМ-саппорт — мгновенный лив союзников."
+        "roleHint": "Не на своей роли: сила резко снижена, кор-способности отключены!"
       }
-    }
+    },
+    "dotaRole": "carry"
   },
   {
     "id": "drow_ranger",
@@ -1153,24 +1251,26 @@
     "laneProfiles": {
       "top": {
         "fit": "native",
-        "strength": 6,
-        "ability": "morale",
-        "roleHint": "Аура точности усиливает весь ряд на передовой.",
-        "abilityLabel": "Precision Aura"
+        "strength": 5,
+        "ability": "battle_aura",
+        "roleHint": "Precision Aura: Аура: усиливает остальных союзников в ряду (пока не в сайленсе).",
+        "abilityLabel": "Precision Aura",
+        "abilityValue": 1
       },
       "mid": {
         "fit": "flex",
-        "strength": 5,
+        "strength": 4,
         "ability": "none",
-        "roleHint": "Держит мид, но без бонуса дальникам."
+        "roleHint": "Надёжный боец без активного эффекта на этой линии."
       },
       "bot": {
         "fit": "offrole",
-        "strength": 3,
+        "strength": 2,
         "ability": "none",
-        "roleHint": "На бот-лайне ей тесно за спинами танков."
+        "roleHint": "Не на своей роли: сила резко снижена, кор-способности отключены!"
       }
-    }
+    },
+    "dotaRole": "carry"
   },
   {
     "id": "vengeful_spirit",
@@ -1190,24 +1290,26 @@
     "laneProfiles": {
       "top": {
         "fit": "offrole",
-        "strength": 3,
+        "strength": 2,
         "ability": "none",
-        "roleHint": "Редкость, когда Венга тащит на передовой."
+        "roleHint": "Не на своей роли: сила резко снижена, кор-способности отключены!"
       },
       "mid": {
         "fit": "flex",
         "strength": 4,
         "ability": "none",
-        "roleHint": "В миде не хватает урона."
+        "roleHint": "Надёжный боец без активного эффекта на этой линии."
       },
       "bot": {
         "fit": "native",
         "strength": 5,
-        "ability": "morale_2",
-        "roleHint": "Мощнейшая аура тыла: +2 силы всем остальным союзникам на BOT!",
-        "abilityLabel": "Vengeance Aura"
+        "ability": "battle_aura",
+        "roleHint": "Vengeance Aura: Аура: усиливает остальных союзников в ряду (пока не в сайленсе).",
+        "abilityLabel": "Vengeance Aura",
+        "abilityValue": 2
       }
-    }
+    },
+    "dotaRole": "hard_support"
   },
   {
     "id": "invoker",
@@ -1226,26 +1328,30 @@
     "laneProfiles": {
       "top": {
         "fit": "offrole",
-        "strength": 5,
+        "strength": 3,
         "ability": "none",
-        "roleHint": "Без уровня на харде метеоры не летят."
+        "roleHint": "Не на своей роли: сила резко снижена, кор-способности отключены!"
       },
       "mid": {
         "fit": "native",
-        "strength": 10,
-        "ability": "scorch_row",
-        "roleHint": "Абсолютный властелин мида: метеор сжигает сильнейшего врага на MID!",
-        "abilityLabel": "Chaos Meteor",
-        "abilityThreshold": 10
+        "strength": 9,
+        "ability": "echo_slam",
+        "roleHint": "Chaos Meteor: Волна по всем врагам напротив с бонусом до 4 по сильнейшему.",
+        "abilityLabel": "Chaos Meteor"
       },
       "bot": {
         "fit": "flex",
-        "strength": 4,
-        "ability": "morale",
-        "roleHint": "Саппорт-Инвокер через Quas/Wex: слегка помогает ряду.",
-        "abilityLabel": "Alacrity"
+        "strength": 5,
+        "ability": "arcane_aura",
+        "roleHint": "Quas Wex Exort: Аура: +1 сила и +1 урон ударов союзникам в ряду (пока не в сайленсе).",
+        "abilityLabel": "Quas Wex Exort",
+        "abilityValue": 1
       }
-    }
+    },
+    "dotaRole": "mid",
+    "activeSkill": "power_rune",
+    "activeSkillName": "Invoke",
+    "activeSkillDescription": "Добирает 1 карту, усиливает себя на +2 и даёт Ускорение."
   },
   {
     "id": "rubick",
@@ -1266,23 +1372,29 @@
         "fit": "offrole",
         "strength": 2,
         "ability": "none",
-        "roleHint": "Рубик на передовой — не лучшая шутка в мире."
+        "roleHint": "Не на своей роли: сила резко снижена, кор-способности отключены!"
       },
       "mid": {
         "fit": "native",
-        "strength": 8,
-        "ability": "morale",
-        "roleHint": "Виртуозный мидер: поднимает мораль всей центральной линии!",
-        "abilityLabel": "Telekinesis"
+        "strength": 7,
+        "ability": "arcane_aura",
+        "roleHint": "Arcane Supremacy: Аура: +1 сила и +1 урон ударов союзникам в ряду (пока не в сайленсе).",
+        "abilityLabel": "Arcane Supremacy",
+        "abilityValue": 1
       },
       "bot": {
         "fit": "flex",
-        "strength": 7,
-        "ability": "horn_row",
-        "roleHint": "Гениальная четвёрка: усиливает всю линию BOT как боевой рог!",
-        "abilityLabel": "Spell Amp"
+        "strength": 6,
+        "ability": "track_reveal",
+        "roleHint": "Spell Steal: Раскрывает карты в руке врага и вешает метку Track (+1 карта за убийство).",
+        "abilityLabel": "Spell Steal",
+        "abilityValue": 2
       }
-    }
+    },
+    "dotaRole": "roam_support",
+    "activeSkill": "track_reveal",
+    "activeSkillName": "Telekinesis Sight",
+    "activeSkillDescription": "Раскрывает руку врага и помечает сильнейшую цель."
   },
   {
     "id": "crystal_maiden",
@@ -1301,25 +1413,31 @@
     "laneProfiles": {
       "top": {
         "fit": "offrole",
-        "strength": 1,
+        "strength": 2,
         "ability": "none",
-        "roleHint": "Керри-ЦМка: урона нет!"
+        "roleHint": "Не на своей роли: сила резко снижена, кор-способности отключены!"
       },
       "mid": {
         "fit": "flex",
         "strength": 4,
-        "ability": "morale",
-        "roleHint": "В миде скромно, но дарит союзникам ауру.",
-        "abilityLabel": "Crystal Nova"
+        "ability": "arcane_aura",
+        "roleHint": "Brilliance Aura: Аура: +1 сила и +1 урон ударов союзникам в ряду (пока не в сайленсе).",
+        "abilityLabel": "Brilliance Aura",
+        "abilityValue": 1
       },
       "bot": {
         "fit": "native",
         "strength": 6,
-        "ability": "morale_2",
-        "roleHint": "Лучший саппорт игры: +2 силы всем остальным союзникам на BOT!",
-        "abilityLabel": "Arcane Aura"
+        "ability": "arcane_aura",
+        "roleHint": "Arcane Aura: Аура: +1 сила и +1 урон ударов союзникам в ряду (пока не в сайленсе).",
+        "abilityLabel": "Arcane Aura",
+        "abilityValue": 1
       }
-    }
+    },
+    "dotaRole": "hard_support",
+    "activeSkill": "arcane_aura",
+    "activeSkillName": "Arcane Aura",
+    "activeSkillDescription": "Подпитывает линию: +1 сила и +1 урон ударов союзникам."
   },
   {
     "id": "storm_spirit",
@@ -1339,23 +1457,29 @@
     "laneProfiles": {
       "top": {
         "fit": "offrole",
-        "strength": 4,
+        "strength": 3,
         "ability": "none",
-        "roleHint": "Вне мида быстро остаётся без маны."
+        "roleHint": "Не на своей роли: сила резко снижена, кор-способности отключены!"
       },
       "mid": {
         "fit": "native",
-        "strength": 8,
-        "ability": "none",
-        "roleHint": "Стремительный темповый мидер с огромной чистой силой."
+        "strength": 7,
+        "ability": "power_rune",
+        "roleHint": "Ball Lightning: Добирает 1 карту, даёт +2 силы и Ускорение.",
+        "abilityLabel": "Ball Lightning",
+        "abilityValue": 2
       },
       "bot": {
         "fit": "offrole",
         "strength": 2,
         "ability": "none",
-        "roleHint": "Грозовой дух на пятёрке — это уже комедия."
+        "roleHint": "Не на своей роли: сила резко снижена, кор-способности отключены!"
       }
-    }
+    },
+    "dotaRole": "mid",
+    "activeSkill": "gank_strike",
+    "activeSkillName": "Electric Vortex",
+    "activeSkillDescription": "Прыгает на врага (3 урона); убийство даёт +1 карту."
   },
   {
     "id": "queen_of_pain",
@@ -1375,25 +1499,28 @@
     "laneProfiles": {
       "top": {
         "fit": "offrole",
-        "strength": 4,
+        "strength": 3,
         "ability": "none",
-        "roleHint": "На боковой линии её легко поймать."
+        "roleHint": "Не на своей роли: сила резко снижена, кор-способности отключены!"
       },
       "mid": {
         "fit": "native",
         "strength": 7,
-        "ability": "scorch_row",
-        "roleHint": "Смертельный прокаст в миде: сносит сильнейшего врага на MID!",
-        "abilityLabel": "Sonic Wave",
-        "abilityThreshold": 10
+        "ability": "echo_slam",
+        "roleHint": "Sonic Wave: Волна по всем врагам напротив с бонусом до 4 по сильнейшему.",
+        "abilityLabel": "Sonic Wave"
       },
       "bot": {
         "fit": "offrole",
         "strength": 2,
         "ability": "none",
-        "roleHint": "Королева не создана нянчить керри."
+        "roleHint": "Не на своей роли: сила резко снижена, кор-способности отключены!"
       }
-    }
+    },
+    "dotaRole": "mid",
+    "activeSkill": "gank_strike",
+    "activeSkillName": "Scream of Pain",
+    "activeSkillDescription": "Добивает врага на 3 урона с добором за фраг."
   },
   {
     "id": "tinker",
@@ -1416,22 +1543,23 @@
         "fit": "offrole",
         "strength": 2,
         "ability": "none",
-        "roleHint": "В лесах передовой ему перекрывают фарм."
+        "roleHint": "Не на своей роли: сила резко снижена, кор-способности отключены!"
       },
       "mid": {
         "fit": "native",
         "strength": 5,
         "ability": "tight_bond",
-        "roleHint": "Две копии на MID устраивают бесконечный Rearm — двойная сила!",
+        "roleHint": "Rearm: Складывается с копиями этой карты на линии!",
         "abilityLabel": "Rearm"
       },
       "bot": {
         "fit": "flex",
         "strength": 3,
         "ability": "none",
-        "roleHint": "Сзади стреляет ракетами, но без связки."
+        "roleHint": "Надёжный боец без активного эффекта на этой линии."
       }
-    }
+    },
+    "dotaRole": "mid"
   },
   {
     "id": "puck",
@@ -1451,29 +1579,29 @@
     "laneProfiles": {
       "top": {
         "fit": "flex",
-        "strength": 6,
-        "ability": "spy",
-        "roleHint": "Вражеский TOP: сфера видна всем, даёт 1 карту.",
-        "abilityLabel": "Waning Rift",
-        "abilityValue": 1
+        "strength": 4,
+        "ability": "none",
+        "roleHint": "Надёжный боец без активного эффекта на этой линии."
       },
       "mid": {
         "fit": "native",
-        "strength": 4,
-        "ability": "spy",
-        "roleHint": "Неуловимый шпион на MID: врагу всего 4 силы, тебе +2 карты!",
-        "abilityLabel": "Illusory Orb",
+        "strength": 5,
+        "ability": "doom_mute",
+        "roleHint": "Waning Rift: Глушит врага (отключает ауры и скил) и наносит 2 урона.",
+        "abilityLabel": "Waning Rift",
         "abilityValue": 2
       },
       "bot": {
         "fit": "offrole",
-        "strength": 7,
-        "ability": "spy",
-        "roleHint": "Попал под стан на BOT: даёт врагу 7 силы за 1 карту.",
-        "abilityLabel": "Phase Shift",
-        "abilityValue": 1
+        "strength": 2,
+        "ability": "none",
+        "roleHint": "Не на своей роли: сила резко снижена, кор-способности отключены!"
       }
-    }
+    },
+    "dotaRole": "mid",
+    "activeSkill": "power_rune",
+    "activeSkillName": "Illusory Orb",
+    "activeSkillDescription": "Добирает 1 карту, получает +2 силы и Ускорение."
   },
   {
     "id": "silencer",
@@ -1493,29 +1621,31 @@
     "laneProfiles": {
       "top": {
         "fit": "offrole",
-        "strength": 7,
-        "ability": "spy",
-        "roleHint": "Слишком медленный для вражеского TOP: +7 врагу за 1 карту.",
-        "abilityLabel": "Arcane Curse",
-        "abilityValue": 1
+        "strength": 2,
+        "ability": "none",
+        "roleHint": "Не на своей роли: сила резко снижена, кор-способности отключены!"
       },
       "mid": {
         "fit": "flex",
-        "strength": 6,
-        "ability": "spy",
-        "roleHint": "В миде его быстро находят: даёт только 1 карту.",
+        "strength": 5,
+        "ability": "doom_mute",
+        "roleHint": "Last Word: Глушит врага (отключает ауры и скил) и наносит 2 урона.",
         "abilityLabel": "Last Word",
-        "abilityValue": 1
+        "abilityValue": 2
       },
       "bot": {
         "fit": "native",
-        "strength": 5,
-        "ability": "spy",
-        "roleHint": "Идеальный разведчик в тыл: врагу 5 силы, тебе +2 карты!",
+        "strength": 6,
+        "ability": "doom_mute",
+        "roleHint": "Global Silence: Глушит врага (отключает ауры и скил) и наносит 2 урона.",
         "abilityLabel": "Global Silence",
         "abilityValue": 2
       }
-    }
+    },
+    "dotaRole": "hard_support",
+    "activeSkill": "doom_mute",
+    "activeSkillName": "Global Silence",
+    "activeSkillDescription": "Накладывает Безмолвие на врага (вырубает ауры/скил) и наносит 2 урона."
   },
   {
     "id": "oracle",
@@ -1535,24 +1665,28 @@
     "laneProfiles": {
       "top": {
         "fit": "offrole",
-        "strength": 1,
+        "strength": 2,
         "ability": "none",
-        "roleHint": "Оракл на линии фронта — подарок для врага."
+        "roleHint": "Не на своей роли: сила резко снижена, кор-способности отключены!"
       },
       "mid": {
         "fit": "flex",
         "strength": 3,
         "ability": "none",
-        "roleHint": "На миде тратит силу на спасение самого себя."
+        "roleHint": "Надёжный боец без активного эффекта на этой линии."
       },
       "bot": {
         "fit": "native",
-        "strength": 4,
-        "ability": "medic",
-        "roleHint": "Спасает от небытия: воскрешает не-золотого союзника из сброса!",
+        "strength": 5,
+        "ability": "shallow_grave",
+        "roleHint": "False Promise: Снимает урон в ряду и защищает сильнейшего союзника от гибели.",
         "abilityLabel": "False Promise"
       }
-    }
+    },
+    "dotaRole": "hard_support",
+    "activeSkill": "shallow_grave",
+    "activeSkillName": "False Promise",
+    "activeSkillDescription": "Снимает урон в ряду и спасает союзника от летального удара."
   },
   {
     "id": "witch_doctor",
@@ -1574,23 +1708,25 @@
         "fit": "offrole",
         "strength": 2,
         "ability": "none",
-        "roleHint": "В ближнем бою знахарю не выжить."
+        "roleHint": "Не на своей роли: сила резко снижена, кор-способности отключены!"
       },
       "mid": {
         "fit": "flex",
         "strength": 4,
-        "ability": "morale",
-        "roleHint": "Прыгающая бочка подбадривает мид.",
-        "abilityLabel": "Paralyzing Cask"
+        "ability": "arcane_aura",
+        "roleHint": "Voodoo Restoration: Аура: +1 сила и +1 урон ударов союзникам в ряду (пока не в сайленсе).",
+        "abilityLabel": "Voodoo Restoration",
+        "abilityValue": 1
       },
       "bot": {
         "fit": "native",
-        "strength": 4,
-        "ability": "medic",
-        "roleHint": "Мастер вуду в тылу: возвращает павшего союзника на стол!",
-        "abilityLabel": "Voodoo Restoration"
+        "strength": 5,
+        "ability": "buyback",
+        "roleHint": "Death Ward: Воскрешает павшего союзника из сброса (или даёт себе Эгиду).",
+        "abilityLabel": "Death Ward"
       }
-    }
+    },
+    "dotaRole": "hard_support"
   },
   {
     "id": "ogre_magi",
@@ -1612,23 +1748,26 @@
         "fit": "flex",
         "strength": 4,
         "ability": "none",
-        "roleHint": "Толстый лоб держит удары, но без баффа."
+        "roleHint": "Надёжный боец без активного эффекта на этой линии."
       },
       "mid": {
         "fit": "flex",
         "strength": 4,
-        "ability": "morale",
-        "roleHint": "Огненная поддержка для мидера.",
-        "abilityLabel": "Ignite"
+        "ability": "battle_aura",
+        "roleHint": "Bloodlust: Аура: усиливает остальных союзников в ряду (пока не в сайленсе).",
+        "abilityLabel": "Bloodlust",
+        "abilityValue": 1
       },
       "bot": {
         "fit": "native",
         "strength": 5,
-        "ability": "horn_row",
-        "roleHint": "Кровь кипит! Удваивает силу всех не-золотых союзников на BOT!",
-        "abilityLabel": "Bloodlust"
+        "ability": "battle_aura",
+        "roleHint": "Multicast: Аура: усиливает остальных союзников в ряду (пока не в сайленсе).",
+        "abilityLabel": "Multicast",
+        "abilityValue": 2
       }
-    }
+    },
+    "dotaRole": "hard_support"
   },
   {
     "id": "shadow_shaman",
@@ -1651,22 +1790,24 @@
         "fit": "offrole",
         "strength": 2,
         "ability": "none",
-        "roleHint": "На передовой сбривается за пару тычек."
+        "roleHint": "Не на своей роли: сила резко снижена, кор-способности отключены!"
       },
       "mid": {
         "fit": "flex",
         "strength": 4,
         "ability": "none",
-        "roleHint": "Хорош в миде, но варды ждёт BOT."
+        "roleHint": "Надёжный боец без активного эффекта на этой линии."
       },
       "bot": {
         "fit": "native",
-        "strength": 4,
-        "ability": "muster",
-        "roleHint": "Призывает все Змеиные Варды из колоды и руки на BOT!",
-        "abilityLabel": "Mass Serpent Ward"
+        "strength": 5,
+        "ability": "illusion_split",
+        "roleHint": "Serpent Wards: Призывает копии из колоды/руки или создаёт союзного тотема.",
+        "abilityLabel": "Serpent Wards",
+        "abilityValue": 1
       }
-    }
+    },
+    "dotaRole": "hard_support"
   },
   {
     "id": "serpent_ward",
@@ -1688,22 +1829,24 @@
         "fit": "offrole",
         "strength": 2,
         "ability": "none",
-        "roleHint": "Без поддержки Шамана легко ломается на TOP."
+        "roleHint": "Не на своей роли: сила резко снижена, кор-способности отключены!"
       },
       "mid": {
         "fit": "flex",
         "strength": 3,
         "ability": "none",
-        "roleHint": "Небольшая помощь в центре."
+        "roleHint": "Надёжный боец без активного эффекта на этой линии."
       },
       "bot": {
         "fit": "native",
         "strength": 4,
-        "ability": "muster",
-        "roleHint": "Призывает остальные тотемы и самого Shadow Shaman на BOT!",
-        "abilityLabel": "Serpent Ward"
+        "ability": "illusion_split",
+        "roleHint": "Ward Volley: Призывает копии из колоды/руки или создаёт союзного тотема.",
+        "abilityLabel": "Ward Volley",
+        "abilityValue": 1
       }
-    }
+    },
+    "dotaRole": "hard_support"
   },
   {
     "id": "lina",
@@ -1722,25 +1865,26 @@
     "laneProfiles": {
       "top": {
         "fit": "offrole",
-        "strength": 3,
+        "strength": 2,
         "ability": "none",
-        "roleHint": "На открытом фланге быстро теряет здоровье."
+        "roleHint": "Не на своей роли: сила резко снижена, кор-способности отключены!"
       },
       "mid": {
         "fit": "native",
         "strength": 6,
-        "ability": "scorch_row",
-        "roleHint": "Лагуна прямо в цель: уничтожает сильнейшего врага на MID!",
+        "ability": "gank_strike",
+        "roleHint": "Laguna Blade: Ганк-удар на 3 урона; при убийстве добирает +1 карту.",
         "abilityLabel": "Laguna Blade",
-        "abilityThreshold": 10
+        "abilityValue": 3
       },
       "bot": {
         "fit": "flex",
         "strength": 4,
         "ability": "none",
-        "roleHint": "Сносный саппорт-нюкер, но без казни."
+        "roleHint": "Надёжный боец без активного эффекта на этой линии."
       }
-    }
+    },
+    "dotaRole": "mid"
   },
   {
     "id": "zeus",
@@ -1761,22 +1905,26 @@
         "fit": "offrole",
         "strength": 2,
         "ability": "none",
-        "roleHint": "Зевсу на передовой совсем не место."
+        "roleHint": "Не на своей роли: сила резко снижена, кор-способности отключены!"
       },
       "mid": {
         "fit": "native",
-        "strength": 7,
-        "ability": "none",
-        "roleHint": "Чистый магический урон в центре стола."
+        "strength": 6,
+        "ability": "track_reveal",
+        "roleHint": "Thundergod's Wrath: Раскрывает карты в руке врага и вешает метку Track (+1 карта за убийство).",
+        "abilityLabel": "Thundergod's Wrath",
+        "abilityValue": 2
       },
       "bot": {
         "fit": "flex",
         "strength": 4,
-        "ability": "morale",
-        "roleHint": "Светит карту и слегка поддерживает союзников.",
-        "abilityLabel": "Nimbus"
+        "ability": "arcane_aura",
+        "roleHint": "Static Field: Аура: +1 сила и +1 урон ударов союзникам в ряду (пока не в сайленсе).",
+        "abilityLabel": "Static Field",
+        "abilityValue": 1
       }
-    }
+    },
+    "dotaRole": "mid"
   },
   {
     "id": "lich",
@@ -1798,22 +1946,24 @@
         "fit": "offrole",
         "strength": 2,
         "ability": "none",
-        "roleHint": "Холодная косточка на передовой ломается мигом."
+        "roleHint": "Не на своей роли: сила резко снижена, кор-способности отключены!"
       },
       "mid": {
         "fit": "flex",
         "strength": 4,
         "ability": "none",
-        "roleHint": "Замедляет врагов, но не выигрывает мид."
+        "roleHint": "Надёжный боец без активного эффекта на этой линии."
       },
       "bot": {
         "fit": "native",
         "strength": 5,
-        "ability": "morale_2",
-        "roleHint": "Морозный щит: +2 силы всем остальным союзникам на BOT!",
-        "abilityLabel": "Frost Shield"
+        "ability": "arcane_aura",
+        "roleHint": "Frost Shield: Аура: +1 сила и +1 урон ударов союзникам в ряду (пока не в сайленсе).",
+        "abilityLabel": "Frost Shield",
+        "abilityValue": 1
       }
-    }
+    },
+    "dotaRole": "hard_support"
   },
   {
     "id": "enigma",
@@ -1834,24 +1984,28 @@
         "fit": "flex",
         "strength": 6,
         "ability": "none",
-        "roleHint": "Давит передовую эйдолонами и держит темп."
+        "roleHint": "Надёжный боец без активного эффекта на этой линии."
       },
       "mid": {
         "fit": "native",
-        "strength": 10,
-        "ability": "scorch_row",
-        "roleHint": "Чёрная дыра! Поглощает сильнейшего врага на MID.",
-        "abilityLabel": "Black Hole",
-        "abilityThreshold": 10
+        "strength": 8,
+        "ability": "echo_slam",
+        "roleHint": "Black Hole: Волна по всем врагам напротив с бонусом до 4 по сильнейшему.",
+        "abilityLabel": "Black Hole"
       },
       "bot": {
         "fit": "native",
         "strength": 7,
-        "ability": "morale_2",
-        "roleHint": "Рой эйдолонов на BOT: +2 силы всем остальным союзникам!",
-        "abilityLabel": "Eidolon Swarm"
+        "ability": "arcane_aura",
+        "roleHint": "Midnight Pulse: Аура: +1 сила и +1 урон ударов союзникам в ряду (пока не в сайленсе).",
+        "abilityLabel": "Midnight Pulse",
+        "abilityValue": 1
       }
-    }
+    },
+    "dotaRole": "offlane",
+    "activeSkill": "echo_slam",
+    "activeSkillName": "Black Hole",
+    "activeSkillDescription": "Стягивает врагов напротив и бьёт всех с бонусом до 4."
   },
   {
     "id": "void_spirit",
@@ -1872,24 +2026,29 @@
         "fit": "native",
         "strength": 7,
         "ability": "none",
-        "roleHint": "Гибкий боец: уверенно врывается на передовую."
+        "roleHint": "Надёжный боец без активного эффекта на этой линии."
       },
       "mid": {
         "fit": "native",
-        "strength": 10,
-        "ability": "scorch_row",
-        "roleHint": "Астральный шаг: рассекает сильнейшую цель на MID!",
+        "strength": 8,
+        "ability": "gank_strike",
+        "roleHint": "Astral Step: Ганк-удар на 3 урона; при убийстве добирает +1 карту.",
         "abilityLabel": "Astral Step",
-        "abilityThreshold": 10
+        "abilityValue": 3
       },
       "bot": {
         "fit": "flex",
         "strength": 5,
-        "ability": "morale",
-        "roleHint": "Легко смещается в тыл, усиливая союзников.",
-        "abilityLabel": "Resonant Pulse"
+        "ability": "arcane_aura",
+        "roleHint": "Resonant Pulse: Аура: +1 сила и +1 урон ударов союзникам в ряду (пока не в сайленсе).",
+        "abilityLabel": "Resonant Pulse",
+        "abilityValue": 1
       }
-    }
+    },
+    "dotaRole": "mid",
+    "activeSkill": "power_rune",
+    "activeSkillName": "Dissimilate",
+    "activeSkillDescription": "Добирает 1 карту, получает +2 силы и Ускорение."
   },
   {
     "id": "dazzle",
@@ -1908,26 +2067,31 @@
     "maxCopies": 1,
     "laneProfiles": {
       "top": {
-        "fit": "flex",
-        "strength": 3,
+        "fit": "offrole",
+        "strength": 2,
         "ability": "none",
-        "roleHint": "Слабоват спереди, зато не даёт себя легко добить."
+        "roleHint": "Не на своей роли: сила резко снижена, кор-способности отключены!"
       },
       "mid": {
-        "fit": "native",
+        "fit": "flex",
         "strength": 5,
-        "ability": "morale",
-        "roleHint": "Коронованный мид-Даззл: усиливает весь ряд!",
-        "abilityLabel": "Bad Juju"
+        "ability": "arcane_aura",
+        "roleHint": "Bad Juju: Аура: +1 сила и +1 урон ударов союзникам в ряду (пока не в сайленсе).",
+        "abilityLabel": "Bad Juju",
+        "abilityValue": 1
       },
       "bot": {
         "fit": "native",
-        "strength": 5,
-        "ability": "medic",
-        "roleHint": "Спасает павших: воскрешает не-золотого союзника из сброса!",
+        "strength": 6,
+        "ability": "shallow_grave",
+        "roleHint": "Shallow Grave: Снимает урон в ряду и защищает сильнейшего союзника от гибели.",
         "abilityLabel": "Shallow Grave"
       }
-    }
+    },
+    "dotaRole": "hard_support",
+    "activeSkill": "shallow_grave",
+    "activeSkillName": "Shallow Grave",
+    "activeSkillDescription": "Исцеляет ряд и спасает сильнейшего союзника на 1 силе."
   },
   {
     "id": "abaddon",
@@ -1948,25 +2112,30 @@
       "top": {
         "fit": "native",
         "strength": 6,
-        "ability": "aegis_self",
-        "roleHint": "Хардлайнер со щитом: переживает первую гибель благодаря ульте!",
+        "ability": "shallow_grave",
+        "roleHint": "Borrowed Time: Снимает урон в ряду и защищает сильнейшего союзника от гибели.",
         "abilityLabel": "Borrowed Time"
       },
       "mid": {
         "fit": "flex",
         "strength": 5,
-        "ability": "morale",
-        "roleHint": "Аура Аверно поддерживает центральный ряд.",
-        "abilityLabel": "Curse of Avernus"
+        "ability": "battle_aura",
+        "roleHint": "Curse of Avernus: Аура: усиливает остальных союзников в ряду (пока не в сайленсе).",
+        "abilityLabel": "Curse of Avernus",
+        "abilityValue": 1
       },
       "bot": {
         "fit": "native",
-        "strength": 4,
-        "ability": "medic",
-        "roleHint": "В роли саппорта снимает смерть и воскрешает союзника!",
-        "abilityLabel": "Aphotic Shield"
+        "strength": 5,
+        "ability": "buyback",
+        "roleHint": "Mist Coil: Воскрешает павшего союзника из сброса (или даёт себе Эгиду).",
+        "abilityLabel": "Mist Coil"
       }
-    }
+    },
+    "dotaRole": "offlane",
+    "activeSkill": "shallow_grave",
+    "activeSkillName": "Aphotic Shield",
+    "activeSkillDescription": "Снимает урон в ряду и даёт спасительный крест."
   },
   {
     "id": "phoenix",
@@ -1988,23 +2157,25 @@
         "fit": "flex",
         "strength": 5,
         "ability": "none",
-        "roleHint": "Хорош спереди, но яйцо лучше прятать."
+        "roleHint": "Надёжный боец без активного эффекта на этой линии."
       },
       "mid": {
         "fit": "native",
         "strength": 6,
-        "ability": "aegis_self",
-        "roleHint": "Сверхновая! Переживает первую гибель на линии MID.",
+        "ability": "buyback",
+        "roleHint": "Supernova: Воскрешает павшего союзника из сброса (или даёт себе Эгиду).",
         "abilityLabel": "Supernova"
       },
       "bot": {
         "fit": "native",
         "strength": 5,
-        "ability": "morale",
-        "roleHint": "Освещает тылы солнечным лучом (+1 к ряду).",
-        "abilityLabel": "Sun Ray"
+        "ability": "battle_aura",
+        "roleHint": "Sun Ray: Аура: усиливает остальных союзников в ряду (пока не в сайленсе).",
+        "abilityLabel": "Sun Ray",
+        "abilityValue": 1
       }
-    }
+    },
+    "dotaRole": "offlane"
   },
   {
     "id": "magnus",
@@ -2025,24 +2196,30 @@
       "top": {
         "fit": "native",
         "strength": 6,
-        "ability": "morale",
-        "roleHint": "Идеальный инициатор: усиливает союзников на TOP.",
-        "abilityLabel": "Reverse Polarity"
+        "ability": "battle_aura",
+        "roleHint": "Empower: Аура: усиливает остальных союзников в ряду (пока не в сайленсе).",
+        "abilityLabel": "Empower",
+        "abilityValue": 2
       },
       "mid": {
         "fit": "native",
-        "strength": 5,
-        "ability": "horn_row",
-        "roleHint": "Empower на весь мид: удваивает силу не-золотых союзников MID!",
-        "abilityLabel": "Empower"
+        "strength": 6,
+        "ability": "meat_hook",
+        "roleHint": "Skewer: Притягивает врага с другой линии сюда и наносит 2 урона.",
+        "abilityLabel": "Skewer",
+        "abilityValue": 2
       },
       "bot": {
         "fit": "flex",
         "strength": 4,
         "ability": "none",
-        "roleHint": "В тылу лишь прикрывает отступление."
+        "roleHint": "Надёжный боец без активного эффекта на этой линии."
       }
-    }
+    },
+    "dotaRole": "offlane",
+    "activeSkill": "meat_hook",
+    "activeSkillName": "Skewer",
+    "activeSkillDescription": "Тащит врага с другой линии и наносит 2 урона."
   },
   {
     "id": "nyx_assassin",
@@ -2063,28 +2240,32 @@
       "top": {
         "fit": "native",
         "strength": 5,
-        "ability": "spy",
-        "roleHint": "Вендетта в тыл: даёт врагу 5 силы и приносит +2 карты!",
+        "ability": "track_reveal",
+        "roleHint": "Vendetta: Раскрывает карты в руке врага и вешает метку Track (+1 карта за убийство).",
         "abilityLabel": "Vendetta",
-        "abilityValue": 2
+        "abilityValue": 3
       },
       "mid": {
         "fit": "flex",
-        "strength": 6,
-        "ability": "spy",
-        "roleHint": "В миде его сложнее не заметить: лишь 1 карта.",
-        "abilityLabel": "Impale",
-        "abilityValue": 1
+        "strength": 5,
+        "ability": "track_reveal",
+        "roleHint": "Vendetta: Раскрывает карты в руке врага и вешает метку Track (+1 карта за убийство).",
+        "abilityLabel": "Vendetta",
+        "abilityValue": 2
       },
       "bot": {
         "fit": "flex",
-        "strength": 7,
-        "ability": "spy",
-        "roleHint": "Раскрыли под вардами на BOT: враг получает 7 силы за 1 карту.",
-        "abilityLabel": "Spiked Carapace",
-        "abilityValue": 1
+        "strength": 4,
+        "ability": "doom_mute",
+        "roleHint": "Mana Burn: Глушит врага (отключает ауры и скил) и наносит 2 урона.",
+        "abilityLabel": "Mana Burn",
+        "abilityValue": 2
       }
-    }
+    },
+    "dotaRole": "roam_support",
+    "activeSkill": "track_reveal",
+    "activeSkillName": "Vendetta Sight",
+    "activeSkillDescription": "Вскрывает карты в руке врага и ставит метку Track."
   },
   {
     "id": "broodmother",
@@ -2105,25 +2286,28 @@
     "laneProfiles": {
       "top": {
         "fit": "native",
-        "strength": 4,
-        "ability": "muster",
-        "roleHint": "Плетёт паутину на TOP: зовёт всех своих копий!",
-        "abilityLabel": "Spin Web"
+        "strength": 5,
+        "ability": "illusion_split",
+        "roleHint": "Spawn Spiderlings: Призывает копии из колоды/руки или создаёт союзного тотема.",
+        "abilityLabel": "Spawn Spiderlings",
+        "abilityValue": 1
       },
       "mid": {
         "fit": "native",
-        "strength": 4,
-        "ability": "muster",
-        "roleHint": "Рой на MID: призывает весь выводок на центральную линию!",
-        "abilityLabel": "Spawn Spiderlings"
+        "strength": 5,
+        "ability": "illusion_split",
+        "roleHint": "Spawn Spiderlings: Призывает копии из колоды/руки или создаёт союзного тотема.",
+        "abilityLabel": "Spawn Spiderlings",
+        "abilityValue": 1
       },
       "bot": {
-        "fit": "flex",
+        "fit": "offrole",
         "strength": 2,
         "ability": "none",
-        "roleHint": "Паутина на боте быстро рвётся."
+        "roleHint": "Не на своей роли: сила резко снижена, кор-способности отключены!"
       }
-    }
+    },
+    "dotaRole": "offlane"
   },
   {
     "id": "lycan",
@@ -2144,25 +2328,28 @@
     "laneProfiles": {
       "top": {
         "fit": "native",
-        "strength": 4,
-        "ability": "muster",
-        "roleHint": "Стая сносит вышки: зовёт всех остальных Lycan на TOP!",
-        "abilityLabel": "Summon Wolves"
+        "strength": 5,
+        "ability": "illusion_split",
+        "roleHint": "Summon Wolves: Призывает копии из колоды/руки или создаёт союзного тотема.",
+        "abilityLabel": "Summon Wolves",
+        "abilityValue": 1
       },
       "mid": {
         "fit": "flex",
-        "strength": 3,
-        "ability": "muster",
-        "roleHint": "Сработает и на миде, но волки мельче.",
-        "abilityLabel": "Howl"
+        "strength": 4,
+        "ability": "battle_aura",
+        "roleHint": "Howl: Аура: усиливает остальных союзников в ряду (пока не в сайленсе).",
+        "abilityLabel": "Howl",
+        "abilityValue": 1
       },
       "bot": {
-        "fit": "flex",
+        "fit": "offrole",
         "strength": 2,
         "ability": "none",
-        "roleHint": "Тыл слишком спокоен для ночной охоты."
+        "roleHint": "Не на своей роли: сила резко снижена, кор-способности отключены!"
       }
-    }
+    },
+    "dotaRole": "carry"
   },
   {
     "id": "windranger",
@@ -2185,23 +2372,24 @@
         "fit": "flex",
         "strength": 4,
         "ability": "none",
-        "roleHint": "Свободно стоит на фланге, но без связки."
+        "roleHint": "Надёжный боец без активного эффекта на этой линии."
       },
       "mid": {
         "fit": "native",
         "strength": 5,
         "ability": "tight_bond",
-        "roleHint": "Связка стрелков: две копии на MID удваивают силу!",
+        "roleHint": "Focus Fire: Складывается с копиями этой карты на линии!",
         "abilityLabel": "Focus Fire"
       },
       "bot": {
         "fit": "native",
         "strength": 5,
         "ability": "tight_bond",
-        "roleHint": "Ветряная связка работает и на BOT!",
+        "roleHint": "Powershot: Складывается с копиями этой карты на линии!",
         "abilityLabel": "Powershot"
       }
-    }
+    },
+    "dotaRole": "mid"
   },
   {
     "id": "chen",
@@ -2223,23 +2411,25 @@
         "fit": "flex",
         "strength": 4,
         "ability": "none",
-        "roleHint": "Приводит крипов, но без ключевого чуда."
+        "roleHint": "Надёжный боец без активного эффекта на этой линии."
       },
       "mid": {
         "fit": "native",
         "strength": 5,
-        "ability": "morale",
-        "roleHint": "На миде ведёт отряд за собой (+1 к ряду).",
-        "abilityLabel": "Holy Persuasion"
+        "ability": "battle_aura",
+        "roleHint": "Divine Favor: Аура: усиливает остальных союзников в ряду (пока не в сайленсе).",
+        "abilityLabel": "Divine Favor",
+        "abilityValue": 1
       },
       "bot": {
         "fit": "native",
-        "strength": 4,
-        "ability": "medic",
-        "roleHint": "Длань Господа! Воскрешает не-золотого союзника из сброса.",
+        "strength": 5,
+        "ability": "buyback",
+        "roleHint": "Hand of God: Воскрешает павшего союзника из сброса (или даёт себе Эгиду).",
         "abilityLabel": "Hand of God"
       }
-    }
+    },
+    "dotaRole": "hard_support"
   },
   {
     "id": "mirana",
@@ -2259,24 +2449,26 @@
     "laneProfiles": {
       "top": {
         "fit": "native",
-        "strength": 6,
+        "strength": 5,
         "ability": "none",
-        "roleHint": "Гибкая охотница: уверенный темп на TOP."
+        "roleHint": "Надёжный боец без активного эффекта на этой линии."
       },
       "mid": {
         "fit": "native",
-        "strength": 6,
-        "ability": "morale",
-        "roleHint": "Звёздный шторм на MID усиливает весь ряд!",
-        "abilityLabel": "Starstorm"
+        "strength": 5,
+        "ability": "track_reveal",
+        "roleHint": "Moonlight Shadow: Раскрывает карты в руке врага и вешает метку Track (+1 карта за убийство).",
+        "abilityLabel": "Moonlight Shadow",
+        "abilityValue": 2
       },
       "bot": {
         "fit": "flex",
         "strength": 4,
         "ability": "none",
-        "roleHint": "Сгодится и как четвёрка с невидимостью."
+        "roleHint": "Надёжный боец без активного эффекта на этой линии."
       }
-    }
+    },
+    "dotaRole": "roam_support"
   },
   {
     "id": "beastmaster",
@@ -2297,24 +2489,27 @@
       "top": {
         "fit": "native",
         "strength": 6,
-        "ability": "morale",
-        "roleHint": "Даёт темп и атаку всей передовой.",
-        "abilityLabel": "Call of the Wild"
+        "ability": "battle_aura",
+        "roleHint": "Inner Beast: Аура: усиливает остальных союзников в ряду (пока не в сайленсе).",
+        "abilityLabel": "Inner Beast",
+        "abilityValue": 1
       },
       "mid": {
         "fit": "flex",
         "strength": 5,
         "ability": "none",
-        "roleHint": "Топоры летят точно, но без ауры."
+        "roleHint": "Надёжный боец без активного эффекта на этой линии."
       },
       "bot": {
         "fit": "native",
         "strength": 5,
-        "ability": "morale_2",
-        "roleHint": "Внутренний зверь! +2 силы всем остальным союзникам на BOT.",
-        "abilityLabel": "Inner Beast"
+        "ability": "battle_aura",
+        "roleHint": "Call of the Wild: Аура: усиливает остальных союзников в ряду (пока не в сайленсе).",
+        "abilityLabel": "Call of the Wild",
+        "abilityValue": 1
       }
-    }
+    },
+    "dotaRole": "offlane"
   },
   {
     "id": "dark_seer",
@@ -2335,24 +2530,27 @@
       "top": {
         "fit": "native",
         "strength": 5,
-        "ability": "morale",
-        "roleHint": "Укрепляет передовую щитом и стяжкой.",
-        "abilityLabel": "Ion Shell"
+        "ability": "battle_aura",
+        "roleHint": "Surge: Аура: усиливает остальных союзников в ряду (пока не в сайленсе).",
+        "abilityLabel": "Surge",
+        "abilityValue": 1
       },
       "mid": {
         "fit": "flex",
         "strength": 4,
         "ability": "none",
-        "roleHint": "На миде играет от осторожной защиты."
+        "roleHint": "Надёжный боец без активного эффекта на этой линии."
       },
       "bot": {
         "fit": "native",
         "strength": 5,
-        "ability": "horn_row",
-        "roleHint": "Surge! Ускоряет и удваивает силу союзников на BOT как рог.",
-        "abilityLabel": "Surge"
+        "ability": "illusion_split",
+        "roleHint": "Wall of Replica: Призывает копии из колоды/руки или создаёт союзного тотема.",
+        "abilityLabel": "Wall of Replica",
+        "abilityValue": 1
       }
-    }
+    },
+    "dotaRole": "offlane"
   },
   {
     "id": "pangolier",
@@ -2374,22 +2572,24 @@
         "fit": "native",
         "strength": 6,
         "ability": "none",
-        "roleHint": "Врывается на передовую с шиком и броней."
+        "roleHint": "Надёжный боец без активного эффекта на этой линии."
       },
       "mid": {
         "fit": "native",
-        "strength": 6,
+        "strength": 5,
         "ability": "none",
-        "roleHint": "Стоит в миде так же уверенно, как на TOP."
+        "roleHint": "Надёжный боец без активного эффекта на этой линии."
       },
       "bot": {
         "fit": "flex",
         "strength": 4,
-        "ability": "morale",
-        "roleHint": "Заглянул в тыл, чтобы подбодрить команду.",
-        "abilityLabel": "Swashbuckle"
+        "ability": "battle_aura",
+        "roleHint": "Lucky Shot: Аура: усиливает остальных союзников в ряду (пока не в сайленсе).",
+        "abilityLabel": "Lucky Shot",
+        "abilityValue": 1
       }
-    }
+    },
+    "dotaRole": "offlane"
   },
   {
     "id": "marci",
@@ -2409,25 +2609,28 @@
     "laneProfiles": {
       "top": {
         "fit": "native",
-        "strength": 7,
+        "strength": 6,
         "ability": "none",
-        "roleHint": "Неожиданная мощь в кулаках: держит передовую!"
+        "roleHint": "Надёжный боец без активного эффекта на этой линии."
       },
       "mid": {
         "fit": "flex",
         "strength": 5,
-        "ability": "morale",
-        "roleHint": "Прыгает в центр и усиливает союзника.",
-        "abilityLabel": "Rebound"
+        "ability": "battle_aura",
+        "roleHint": "Sidekick: Аура: усиливает остальных союзников в ряду (пока не в сайленсе).",
+        "abilityLabel": "Sidekick",
+        "abilityValue": 1
       },
       "bot": {
         "fit": "native",
         "strength": 5,
-        "ability": "morale",
-        "roleHint": "Надёжно защищает керри и даёт +1 всему тылу.",
-        "abilityLabel": "Sidekick"
+        "ability": "battle_aura",
+        "roleHint": "Dispose: Аура: усиливает остальных союзников в ряду (пока не в сайленсе).",
+        "abilityLabel": "Dispose",
+        "abilityValue": 1
       }
-    }
+    },
+    "dotaRole": "roam_support"
   },
   {
     "id": "roshan",
@@ -2446,23 +2649,30 @@
     "laneProfiles": {
       "top": {
         "fit": "native",
-        "strength": 15,
-        "ability": "none",
-        "roleHint": "Золотой титан: 15 силы, неуязвим к погоде, Scorch и артефактам!"
+        "strength": 9,
+        "ability": "buyback",
+        "roleHint": "Aegis Bearer: Воскрешает павшего союзника из сброса (или даёт себе Эгиду).",
+        "abilityLabel": "Aegis Bearer"
       },
       "mid": {
         "fit": "native",
-        "strength": 15,
-        "ability": "none",
-        "roleHint": "Золотой титан: 15 силы, неуязвим к погоде, Scorch и артефактам!"
+        "strength": 9,
+        "ability": "echo_slam",
+        "roleHint": "Slam: Волна по всем врагам напротив с бонусом до 4 по сильнейшему.",
+        "abilityLabel": "Slam"
       },
       "bot": {
         "fit": "native",
-        "strength": 15,
-        "ability": "none",
-        "roleHint": "Золотой титан: 15 силы, неуязвим к погоде, Scorch и артефактам!"
+        "strength": 9,
+        "ability": "buyback",
+        "roleHint": "Aegis Bearer: Воскрешает павшего союзника из сброса (или даёт себе Эгиду).",
+        "abilityLabel": "Aegis Bearer"
       }
-    }
+    },
+    "dotaRole": "offlane",
+    "activeSkill": "buyback",
+    "activeSkillName": "Cheese & Buyback",
+    "activeSkillDescription": "Поднимает союзника из сброса или дарует себе Эгиду бессмертия."
   },
   {
     "id": "tormentor",
@@ -2481,26 +2691,32 @@
     "laneProfiles": {
       "top": {
         "fit": "native",
-        "strength": 7,
-        "ability": "morale",
-        "roleHint": "Золотой артефакт-страж: 7 силы и +1 остальным союзникам на TOP!",
-        "abilityLabel": "Reflective Aura"
+        "strength": 6,
+        "ability": "arcane_aura",
+        "roleHint": "Reflective Barrier: Аура: +1 сила и +1 урон ударов союзникам в ряду (пока не в сайленсе).",
+        "abilityLabel": "Reflective Barrier",
+        "abilityValue": 1
       },
       "mid": {
         "fit": "native",
-        "strength": 7,
-        "ability": "morale",
-        "roleHint": "Золотой артефакт-страж: 7 силы и +1 остальным союзникам на MID!",
-        "abilityLabel": "Reflective Aura"
+        "strength": 6,
+        "ability": "arcane_aura",
+        "roleHint": "Reflective Barrier: Аура: +1 сила и +1 урон ударов союзникам в ряду (пока не в сайленсе).",
+        "abilityLabel": "Reflective Barrier",
+        "abilityValue": 1
       },
       "bot": {
         "fit": "native",
-        "strength": 7,
-        "ability": "morale",
-        "roleHint": "Золотой артефакт-страж: 7 силы и +1 остальным союзникам на BOT!",
-        "abilityLabel": "Reflective Aura"
+        "strength": 6,
+        "ability": "shallow_grave",
+        "roleHint": "Shard Blessing: Снимает урон в ряду и защищает сильнейшего союзника от гибели.",
+        "abilityLabel": "Shard Blessing"
       }
-    }
+    },
+    "dotaRole": "offlane",
+    "activeSkill": "shallow_grave",
+    "activeSkillName": "Aghanim's Blessing",
+    "activeSkillDescription": "Исцеляет линию и защищает союзника от гибели."
   },
   {
     "id": "divine_rapier",
