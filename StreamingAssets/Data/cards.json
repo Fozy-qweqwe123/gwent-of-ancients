@@ -120,9 +120,9 @@
       }
     },
     "dotaRole": "carry",
-    "activeSkill": "power_rune",
+    "activeSkill": "coup_de_grace",
     "activeSkillName": "God's Strength",
-    "activeSkillDescription": "Добирает 1 карту, получает +2 силы и Ускорение."
+    "activeSkillDescription": "Казнит врага до 4 силы или наносит 4 крит-урона."
   },
   {
     "id": "centaur",
@@ -352,11 +352,11 @@
     "artTheme": "linear-gradient(135deg, #2b0f14 0%, #7f1d1d 55%, #f97316 100%)",
     "artIcon": "skull",
     "quote": "«Там, где скачет один, через миг встанет целый отряд!»",
-    "maxCopies": 3,
+    "maxCopies": 2,
     "laneProfiles": {
       "top": {
         "fit": "native",
-        "strength": 5,
+        "strength": 4,
         "ability": "illusion_split",
         "roleHint": "Phantasm: Призывает копии из колоды/руки или создаёт союзного тотема.",
         "abilityLabel": "Phantasm",
@@ -364,7 +364,7 @@
       },
       "mid": {
         "fit": "flex",
-        "strength": 4,
+        "strength": 3,
         "ability": "illusion_split",
         "roleHint": "Phantasm: Призывает копии из колоды/руки или создаёт союзного тотема.",
         "abilityLabel": "Phantasm",
@@ -377,7 +377,10 @@
         "roleHint": "Не на своей роли: сила резко снижена, кор-способности отключены!"
       }
     },
-    "dotaRole": "carry"
+    "dotaRole": "carry",
+    "activeSkill": "illusion_split",
+    "activeSkillName": "Phantasm",
+    "activeSkillDescription": "Призывает 1 копию из колоды/руки или даёт +2 силы."
   },
   {
     "id": "bristleback",
@@ -416,7 +419,10 @@
         "roleHint": "Не на своей роли: сила резко снижена, кор-способности отключены!"
       }
     },
-    "dotaRole": "offlane"
+    "dotaRole": "offlane",
+    "activeSkill": "echo_slam",
+    "activeSkillName": "Quill Spray",
+    "activeSkillDescription": "Шипы ранят всех врагов напротив с бонусом до 4 по сильнейшему."
   },
   {
     "id": "omniknight",
@@ -500,7 +506,10 @@
         "abilityValue": 2
       }
     },
-    "dotaRole": "hard_support"
+    "dotaRole": "hard_support",
+    "activeSkill": "shallow_grave",
+    "activeSkillName": "Tombstone",
+    "activeSkillDescription": "Исцеляет союзный ряд и даёт Shallow Grave союзнику."
   },
   {
     "id": "earthshaker",
@@ -581,7 +590,10 @@
         "roleHint": "Не на своей роли: сила резко снижена, кор-способности отключены!"
       }
     },
-    "dotaRole": "offlane"
+    "dotaRole": "offlane",
+    "activeSkill": "echo_slam",
+    "activeSkillName": "Spear of Mars",
+    "activeSkillDescription": "Пронзает врагов напротив с бонусом до 4 по сильнейшему."
   },
   {
     "id": "dragon_knight",
@@ -618,7 +630,10 @@
         "roleHint": "Не на своей роли: сила резко снижена, кор-способности отключены!"
       }
     },
-    "dotaRole": "mid"
+    "dotaRole": "mid",
+    "activeSkill": "gank_strike",
+    "activeSkillName": "Breathe Fire",
+    "activeSkillDescription": "Огненное дыхание: 3 урона врагу; при добивании +1 карта."
   },
   {
     "id": "tiny",
@@ -657,7 +672,10 @@
         "roleHint": "Не на своей роли: сила резко снижена, кор-способности отключены!"
       }
     },
-    "dotaRole": "mid"
+    "dotaRole": "mid",
+    "activeSkill": "echo_slam",
+    "activeSkillName": "Avalanche",
+    "activeSkillDescription": "Обвал камней по врагам напротив с бонусом до 4 по сильнейшему."
   },
   {
     "id": "juggernaut",
@@ -886,11 +904,11 @@
     "artTheme": "linear-gradient(135deg, #0d2b2b 0%, #0f766e 55%, #5eead4 100%)",
     "artIcon": "swords",
     "quote": "«Кто из нас настоящий? Проверь, если успеешь!»",
-    "maxCopies": 3,
+    "maxCopies": 2,
     "laneProfiles": {
       "top": {
         "fit": "native",
-        "strength": 5,
+        "strength": 4,
         "ability": "illusion_split",
         "roleHint": "Juxtapose: Призывает копии из колоды/руки или создаёт союзного тотема.",
         "abilityLabel": "Juxtapose",
@@ -898,7 +916,7 @@
       },
       "mid": {
         "fit": "flex",
-        "strength": 4,
+        "strength": 3,
         "ability": "illusion_split",
         "roleHint": "Juxtapose: Призывает копии из колоды/руки или создаёт союзного тотема.",
         "abilityLabel": "Juxtapose",
@@ -911,7 +929,10 @@
         "roleHint": "Не на своей роли: сила резко снижена, кор-способности отключены!"
       }
     },
-    "dotaRole": "carry"
+    "dotaRole": "carry",
+    "activeSkill": "illusion_split",
+    "activeSkillName": "Juxtapose",
+    "activeSkillDescription": "Призывает 1 иллюзию из колоды/руки или даёт +2 силы."
   },
   {
     "id": "meepo",
@@ -928,7 +949,7 @@
     "artTheme": "linear-gradient(135deg, #17271c 0%, #15803d 55%, #fde047 100%)",
     "artIcon": "swords",
     "quote": "«Я, я и снова я — пора забрать этот раунд!»",
-    "maxCopies": 3,
+    "maxCopies": 2,
     "laneProfiles": {
       "top": {
         "fit": "flex",
@@ -938,7 +959,7 @@
       },
       "mid": {
         "fit": "native",
-        "strength": 4,
+        "strength": 3,
         "ability": "tight_bond",
         "roleHint": "Divided We Stand: Складывается с копиями этой карты на линии!",
         "abilityLabel": "Divided We Stand"
@@ -950,7 +971,10 @@
         "roleHint": "Не на своей роли: сила резко снижена, кор-способности отключены!"
       }
     },
-    "dotaRole": "mid"
+    "dotaRole": "mid",
+    "activeSkill": "gank_strike",
+    "activeSkillName": "Poof",
+    "activeSkillDescription": "Наносит 3 ганк-урона врагу; при добивании +1 карта."
   },
   {
     "id": "sniper",
@@ -990,7 +1014,10 @@
         "abilityLabel": "Take Aim"
       }
     },
-    "dotaRole": "mid"
+    "dotaRole": "mid",
+    "activeSkill": "coup_de_grace",
+    "activeSkillName": "Assassinate",
+    "activeSkillDescription": "Казнит врага до 4 силы или наносит 4 крит-урона."
   },
   {
     "id": "slark",
@@ -1155,7 +1182,10 @@
         "abilityValue": 1
       }
     },
-    "dotaRole": "carry"
+    "dotaRole": "carry",
+    "activeSkill": "doom_mute",
+    "activeSkillName": "Song of the Siren",
+    "activeSkillDescription": "Усыпляет врага: Безмолвие и -2 силы."
   },
   {
     "id": "templar_assassin",
@@ -1194,7 +1224,10 @@
         "roleHint": "Не на своей роли: сила резко снижена, кор-способности отключены!"
       }
     },
-    "dotaRole": "mid"
+    "dotaRole": "mid",
+    "activeSkill": "gank_strike",
+    "activeSkillName": "Meld",
+    "activeSkillDescription": "Атака из засады: 3 урона врагу; при добивании +1 карта."
   },
   {
     "id": "antimage",
@@ -1231,7 +1264,10 @@
         "roleHint": "Не на своей роли: сила резко снижена, кор-способности отключены!"
       }
     },
-    "dotaRole": "carry"
+    "dotaRole": "carry",
+    "activeSkill": "doom_mute",
+    "activeSkillName": "Mana Void",
+    "activeSkillDescription": "Выжигает ману: Безмолвие и -2 силы врагу."
   },
   {
     "id": "drow_ranger",
@@ -1270,7 +1306,10 @@
         "roleHint": "Не на своей роли: сила резко снижена, кор-способности отключены!"
       }
     },
-    "dotaRole": "carry"
+    "dotaRole": "carry",
+    "activeSkill": "doom_mute",
+    "activeSkillName": "Gust",
+    "activeSkillDescription": "Шквал: накладывает Безмолвие и -2 силы врагу."
   },
   {
     "id": "vengeful_spirit",
@@ -1309,7 +1348,10 @@
         "abilityValue": 2
       }
     },
-    "dotaRole": "hard_support"
+    "dotaRole": "hard_support",
+    "activeSkill": "meat_hook",
+    "activeSkillName": "Nether Swap",
+    "activeSkillDescription": "Притягивает врага с другой линии и наносит 2 урона."
   },
   {
     "id": "invoker",
@@ -1559,7 +1601,10 @@
         "roleHint": "Надёжный боец без активного эффекта на этой линии."
       }
     },
-    "dotaRole": "mid"
+    "dotaRole": "mid",
+    "activeSkill": "gank_strike",
+    "activeSkillName": "Laser",
+    "activeSkillDescription": "Лазер: 3 урона врагу; при добивании +1 карта."
   },
   {
     "id": "puck",
@@ -1726,7 +1771,10 @@
         "abilityLabel": "Death Ward"
       }
     },
-    "dotaRole": "hard_support"
+    "dotaRole": "hard_support",
+    "activeSkill": "shallow_grave",
+    "activeSkillName": "Voodoo Restoration",
+    "activeSkillDescription": "Исцеляет союзный ряд и даёт Shallow Grave союзнику."
   },
   {
     "id": "ogre_magi",
@@ -1767,7 +1815,10 @@
         "abilityValue": 2
       }
     },
-    "dotaRole": "hard_support"
+    "dotaRole": "hard_support",
+    "activeSkill": "battle_aura",
+    "activeSkillName": "Bloodlust",
+    "activeSkillDescription": "Аура ярости крови: импульс усиления союзного ряда."
   },
   {
     "id": "shadow_shaman",
@@ -1807,7 +1858,10 @@
         "abilityValue": 1
       }
     },
-    "dotaRole": "hard_support"
+    "dotaRole": "hard_support",
+    "activeSkill": "illusion_split",
+    "activeSkillName": "Mass Serpent Ward",
+    "activeSkillDescription": "Призывает тотем из колоды/руки или ставит Serpent Ward."
   },
   {
     "id": "serpent_ward",
@@ -1884,7 +1938,10 @@
         "roleHint": "Надёжный боец без активного эффекта на этой линии."
       }
     },
-    "dotaRole": "mid"
+    "dotaRole": "mid",
+    "activeSkill": "coup_de_grace",
+    "activeSkillName": "Laguna Blade",
+    "activeSkillDescription": "Казнит врага до 4 силы или наносит 4 крит-урона."
   },
   {
     "id": "zeus",
@@ -1924,7 +1981,10 @@
         "abilityValue": 1
       }
     },
-    "dotaRole": "mid"
+    "dotaRole": "mid",
+    "activeSkill": "track_reveal",
+    "activeSkillName": "Thundergod's Wrath",
+    "activeSkillDescription": "Раскрывает карты в руке врага и вешает метку Track."
   },
   {
     "id": "lich",
@@ -1963,7 +2023,10 @@
         "abilityValue": 1
       }
     },
-    "dotaRole": "hard_support"
+    "dotaRole": "hard_support",
+    "activeSkill": "echo_slam",
+    "activeSkillName": "Chain Frost",
+    "activeSkillDescription": "Ледяная сфера бьёт врагов напротив с бонусом до 4 по сильнейшему."
   },
   {
     "id": "enigma",
@@ -2175,7 +2238,10 @@
         "abilityValue": 1
       }
     },
-    "dotaRole": "offlane"
+    "dotaRole": "offlane",
+    "activeSkill": "buyback",
+    "activeSkillName": "Supernova",
+    "activeSkillDescription": "Возвращает сильнейшего не-героя из сброса или даёт Эгиду."
   },
   {
     "id": "magnus",
@@ -2282,11 +2348,11 @@
     "artTheme": "linear-gradient(135deg, #1f0e1c 0%, #6b21a8 55%, #ef4444 100%)",
     "artIcon": "spider",
     "quote": "«Мои детки всегда голодны. И они уже здесь.»",
-    "maxCopies": 3,
+    "maxCopies": 2,
     "laneProfiles": {
       "top": {
         "fit": "native",
-        "strength": 5,
+        "strength": 3,
         "ability": "illusion_split",
         "roleHint": "Spawn Spiderlings: Призывает копии из колоды/руки или создаёт союзного тотема.",
         "abilityLabel": "Spawn Spiderlings",
@@ -2294,7 +2360,7 @@
       },
       "mid": {
         "fit": "native",
-        "strength": 5,
+        "strength": 3,
         "ability": "illusion_split",
         "roleHint": "Spawn Spiderlings: Призывает копии из колоды/руки или создаёт союзного тотема.",
         "abilityLabel": "Spawn Spiderlings",
@@ -2307,7 +2373,10 @@
         "roleHint": "Не на своей роли: сила резко снижена, кор-способности отключены!"
       }
     },
-    "dotaRole": "offlane"
+    "dotaRole": "offlane",
+    "activeSkill": "illusion_split",
+    "activeSkillName": "Spawn Spiderlings",
+    "activeSkillDescription": "Призывает 1 паучиху из колоды/руки или даёт +2 силы."
   },
   {
     "id": "lycan",
@@ -2324,11 +2393,11 @@
     "artTheme": "linear-gradient(135deg, #2b1510 0%, #991b1b 55%, #a855f7 100%)",
     "artIcon": "wolf",
     "quote": "«Волки не знают пощады. Стая бежит вместе!»",
-    "maxCopies": 3,
+    "maxCopies": 2,
     "laneProfiles": {
       "top": {
         "fit": "native",
-        "strength": 5,
+        "strength": 4,
         "ability": "illusion_split",
         "roleHint": "Summon Wolves: Призывает копии из колоды/руки или создаёт союзного тотема.",
         "abilityLabel": "Summon Wolves",
@@ -2336,7 +2405,7 @@
       },
       "mid": {
         "fit": "flex",
-        "strength": 4,
+        "strength": 3,
         "ability": "battle_aura",
         "roleHint": "Howl: Аура: усиливает остальных союзников в ряду (пока не в сайленсе).",
         "abilityLabel": "Howl",
@@ -2349,7 +2418,10 @@
         "roleHint": "Не на своей роли: сила резко снижена, кор-способности отключены!"
       }
     },
-    "dotaRole": "carry"
+    "dotaRole": "carry",
+    "activeSkill": "coup_de_grace",
+    "activeSkillName": "Shapeshift",
+    "activeSkillDescription": "Казнит врага до 4 силы или наносит 4 крит-урона."
   },
   {
     "id": "windranger",
@@ -2389,7 +2461,10 @@
         "abilityLabel": "Powershot"
       }
     },
-    "dotaRole": "mid"
+    "dotaRole": "mid",
+    "activeSkill": "gank_strike",
+    "activeSkillName": "Powershot",
+    "activeSkillDescription": "Меткий выстрел: 3 урона врагу; при добивании +1 карта."
   },
   {
     "id": "chen",
@@ -2429,7 +2504,10 @@
         "abilityLabel": "Hand of God"
       }
     },
-    "dotaRole": "hard_support"
+    "dotaRole": "hard_support",
+    "activeSkill": "buyback",
+    "activeSkillName": "Hand of God",
+    "activeSkillDescription": "Возвращает сильнейшего не-героя из сброса или даёт Эгиду."
   },
   {
     "id": "mirana",
@@ -2468,7 +2546,10 @@
         "roleHint": "Надёжный боец без активного эффекта на этой линии."
       }
     },
-    "dotaRole": "roam_support"
+    "dotaRole": "roam_support",
+    "activeSkill": "track_reveal",
+    "activeSkillName": "Moonlight Shadow",
+    "activeSkillDescription": "Раскрывает карты в руке врага и вешает метку Track."
   },
   {
     "id": "beastmaster",
@@ -2509,7 +2590,10 @@
         "abilityValue": 1
       }
     },
-    "dotaRole": "offlane"
+    "dotaRole": "offlane",
+    "activeSkill": "echo_slam",
+    "activeSkillName": "Primal Roar",
+    "activeSkillDescription": "Рёв бьёт врагов напротив с бонусом до 4 по сильнейшему."
   },
   {
     "id": "dark_seer",
@@ -2550,7 +2634,10 @@
         "abilityValue": 1
       }
     },
-    "dotaRole": "offlane"
+    "dotaRole": "offlane",
+    "activeSkill": "meat_hook",
+    "activeSkillName": "Vacuum",
+    "activeSkillDescription": "Стягивает врага с другой линии и наносит 2 урона."
   },
   {
     "id": "pangolier",
@@ -2589,7 +2676,10 @@
         "abilityValue": 1
       }
     },
-    "dotaRole": "offlane"
+    "dotaRole": "offlane",
+    "activeSkill": "echo_slam",
+    "activeSkillName": "Rolling Thunder",
+    "activeSkillDescription": "Сметает врагов напротив с бонусом до 4 по сильнейшему."
   },
   {
     "id": "marci",
@@ -2630,7 +2720,10 @@
         "abilityValue": 1
       }
     },
-    "dotaRole": "roam_support"
+    "dotaRole": "roam_support",
+    "activeSkill": "shallow_grave",
+    "activeSkillName": "Sidekick",
+    "activeSkillDescription": "Исцеляет союзный ряд и даёт Shallow Grave союзнику."
   },
   {
     "id": "roshan",
