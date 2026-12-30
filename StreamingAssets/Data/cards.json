@@ -612,16 +612,16 @@
     "maxCopies": 2,
     "laneProfiles": {
       "top": {
-        "fit": "native",
-        "strength": 6,
-        "ability": "none",
-        "roleHint": "Надёжный боец без активного эффекта на этой линии."
-      },
-      "mid": {
         "fit": "flex",
         "strength": 5,
         "ability": "none",
-        "roleHint": "Надёжный боец без активного эффекта на этой линии."
+        "roleHint": "Гибкая позиция без бонусов родной линии."
+      },
+      "mid": {
+        "fit": "native",
+        "strength": 6,
+        "ability": "none",
+        "roleHint": "Родная линия мидера: полная сила и скидка -1 маны на 1-й навык."
       },
       "bot": {
         "fit": "offrole",
@@ -652,18 +652,18 @@
     "maxCopies": 2,
     "laneProfiles": {
       "top": {
+        "fit": "flex",
+        "strength": 5,
+        "ability": "none",
+        "roleHint": "Гибкая позиция без бонусов родной линии."
+      },
+      "mid": {
         "fit": "native",
         "strength": 5,
         "ability": "battle_aura",
         "roleHint": "Avalanche: Аура: усиливает остальных союзников в ряду (пока не в сайленсе).",
         "abilityLabel": "Avalanche",
         "abilityValue": 1
-      },
-      "mid": {
-        "fit": "flex",
-        "strength": 5,
-        "ability": "none",
-        "roleHint": "Надёжный боец без активного эффекта на этой линии."
       },
       "bot": {
         "fit": "offrole",
@@ -1162,24 +1162,24 @@
     "maxCopies": 1,
     "laneProfiles": {
       "top": {
-        "fit": "flex",
+        "fit": "native",
         "strength": 5,
-        "ability": "none",
-        "roleHint": "Надёжный боец без активного эффекта на этой линии."
+        "ability": "illusion_split",
+        "roleHint": "Mirror Image: Призывает 2-STR иллюзию на линию.",
+        "abilityLabel": "Mirror Image",
+        "abilityValue": 1
       },
       "mid": {
         "fit": "flex",
         "strength": 4,
         "ability": "none",
-        "roleHint": "Надёжный боец без активного эффекта на этой линии."
+        "roleHint": "Гибкая позиция без бонусов родной линии."
       },
       "bot": {
-        "fit": "native",
+        "fit": "flex",
         "strength": 5,
-        "ability": "illusion_split",
-        "roleHint": "Mirror Image: Призывает копии из колоды/руки или создаёт союзного тотема.",
-        "abilityLabel": "Mirror Image",
-        "abilityValue": 1
+        "ability": "none",
+        "roleHint": "Гибкая позиция без бонусов родной линии."
       }
     },
     "dotaRole": "carry",
@@ -1479,7 +1479,7 @@
     "dotaRole": "hard_support",
     "activeSkill": "arcane_aura",
     "activeSkillName": "Arcane Aura",
-    "activeSkillDescription": "Подпитывает линию: +1 сила и +1 урон ударов союзникам."
+    "activeSkillDescription": "Восстанавливает +2 маны и даёт +1 силы всем союзникам на линии."
   },
   {
     "id": "storm_spirit",
@@ -1818,7 +1818,7 @@
     "dotaRole": "hard_support",
     "activeSkill": "battle_aura",
     "activeSkillName": "Bloodlust",
-    "activeSkillDescription": "Аура ярости крови: импульс усиления союзного ряда."
+    "activeSkillDescription": "Даёт +2 силы и Ускорение (сброс атаки) выбранному союзнику."
   },
   {
     "id": "shadow_shaman",
@@ -2044,25 +2044,25 @@
     "maxCopies": 1,
     "laneProfiles": {
       "top": {
-        "fit": "flex",
-        "strength": 6,
-        "ability": "none",
-        "roleHint": "Надёжный боец без активного эффекта на этой линии."
-      },
-      "mid": {
         "fit": "native",
         "strength": 8,
         "ability": "echo_slam",
         "roleHint": "Black Hole: Волна по всем врагам напротив с бонусом до 4 по сильнейшему.",
         "abilityLabel": "Black Hole"
       },
-      "bot": {
+      "mid": {
         "fit": "native",
         "strength": 7,
         "ability": "arcane_aura",
         "roleHint": "Midnight Pulse: Аура: +1 сила и +1 урон ударов союзникам в ряду (пока не в сайленсе).",
         "abilityLabel": "Midnight Pulse",
         "abilityValue": 1
+      },
+      "bot": {
+        "fit": "flex",
+        "strength": 6,
+        "ability": "none",
+        "roleHint": "Гибкая позиция без бонусов родной линии."
       }
     },
     "dotaRole": "offlane",
@@ -2217,25 +2217,25 @@
     "maxCopies": 1,
     "laneProfiles": {
       "top": {
-        "fit": "flex",
-        "strength": 5,
-        "ability": "none",
-        "roleHint": "Надёжный боец без активного эффекта на этой линии."
-      },
-      "mid": {
         "fit": "native",
         "strength": 6,
         "ability": "buyback",
         "roleHint": "Supernova: Воскрешает павшего союзника из сброса (или даёт себе Эгиду).",
         "abilityLabel": "Supernova"
       },
-      "bot": {
+      "mid": {
         "fit": "native",
         "strength": 5,
         "ability": "battle_aura",
         "roleHint": "Sun Ray: Аура: усиливает остальных союзников в ряду (пока не в сайленсе).",
         "abilityLabel": "Sun Ray",
         "abilityValue": 1
+      },
+      "bot": {
+        "fit": "flex",
+        "strength": 5,
+        "ability": "none",
+        "roleHint": "Гибкая позиция без бонусов родной линии."
       }
     },
     "dotaRole": "offlane",
@@ -2629,7 +2629,7 @@
         "fit": "native",
         "strength": 5,
         "ability": "illusion_split",
-        "roleHint": "Wall of Replica: Призывает копии из колоды/руки или создаёт союзного тотема.",
+        "roleHint": "Wall of Replica: Призывает 2-STR иллюзию на линию.",
         "abilityLabel": "Wall of Replica",
         "abilityValue": 1
       }
@@ -2733,7 +2733,7 @@
     "category": "unit",
     "isHero": true,
     "rarity": "legendary",
-    "artImage": "/art/items/roshan.png",
+    "artImage": "/art/premium/roshan.jpg",
     "artScale": "icon",
     "artTheme": "linear-gradient(135deg, #2b130e 0%, #7f1d1d 50%, #f59e0b 100%)",
     "artIcon": "crown",
@@ -2775,7 +2775,7 @@
     "category": "unit",
     "isHero": true,
     "rarity": "epic",
-    "artImage": "/art/items/tormentor.png",
+    "artImage": "/art/premium/tormentor.jpg",
     "artScale": "icon",
     "artTheme": "linear-gradient(135deg, #102a38 0%, #0369a1 50%, #e879f9 100%)",
     "artIcon": "gem",
@@ -2997,5 +2997,41 @@
     "specialAbility": "clear_weather",
     "specialDescription": "Снимает все погодные эффекты со всех линий поля боя.",
     "maxCopies": 3
+  },
+  {
+    "id": "illusion_clone",
+    "name": "Иллюзия",
+    "subtitle": "Зеркальная копия",
+    "faction": "neutral",
+    "category": "unit",
+    "isHero": false,
+    "rarity": "common",
+    "artImage": "/art/items/serpent_ward.png",
+    "artScale": "icon",
+    "artTheme": "linear-gradient(135deg, #172554 0%, #3b82f6 55%, #67e8f9 100%)",
+    "artIcon": "sparkles",
+    "quote": "«Обман зрения решает исход драки.»",
+    "maxCopies": 0,
+    "laneProfiles": {
+      "top": {
+        "fit": "native",
+        "strength": 2,
+        "ability": "none",
+        "roleHint": "Иллюзия (токен силы 2)."
+      },
+      "mid": {
+        "fit": "native",
+        "strength": 2,
+        "ability": "none",
+        "roleHint": "Иллюзия (токен силы 2)."
+      },
+      "bot": {
+        "fit": "native",
+        "strength": 2,
+        "ability": "none",
+        "roleHint": "Иллюзия (токен силы 2)."
+      }
+    },
+    "dotaRole": "carry"
   }
 ]

@@ -38,7 +38,9 @@
       "ravage_weather",
       "guardian_greaves",
       "blink_dagger"
-    ]
+    ],
+    "bossMutator": "boss_top_buff",
+    "bossMutatorDesc": "+2 стартовой силы на линии TOP"
   },
   {
     "id": "jungle_support",
@@ -79,7 +81,9 @@
       "guardian_greaves",
       "blink_dagger",
       "culling_blade_spell"
-    ]
+    ],
+    "bossMutator": "boss_extra_mana",
+    "bossMutatorDesc": "+1 максимальная мана соперника"
   },
   {
     "id": "mid_shadow",
@@ -121,7 +125,9 @@
       "blink_dagger",
       "bloodlust_horn",
       "smoke_screen"
-    ]
+    ],
+    "bossMutator": "boss_extra_gold",
+    "bossMutatorDesc": "+100g стартового золота сопернику"
   },
   {
     "id": "swarm_lord",
@@ -164,7 +170,9 @@
       "blink_dagger",
       "bloodlust_horn",
       "ravage_weather"
-    ]
+    ],
+    "bossMutator": "boss_free_broodmother",
+    "bossMutatorDesc": "Бесплатная Broodmother на TOP в 1-м раунде"
   },
   {
     "id": "grand_magus",
@@ -208,7 +216,9 @@
       "blink_dagger",
       "freezing_field",
       "guardian_greaves"
-    ]
+    ],
+    "bossMutator": "boss_turn1_arcane_rune",
+    "bossMutatorDesc": "Руна Arcane появляется на реке с 1-го хода"
   },
   {
     "id": "aegis_champion",
@@ -252,6 +262,8 @@
       "blink_dagger",
       "refresher_orb",
       "bloodlust_horn"
-    ]
+    ],
+    "bossMutator": "boss_roshan_round1",
+    "bossMutatorDesc": "Рошан (12 HP) выходит уже в 1-м раунде"
   }
 ]
