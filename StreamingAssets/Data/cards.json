@@ -1,0 +1,2692 @@
+[
+  {
+    "id": "axe",
+    "name": "Axe",
+    "subtitle": "Воин Краснотуманного легиона",
+    "faction": "strength",
+    "category": "unit",
+    "isHero": true,
+    "rarity": "legendary",
+    "artImage": "/art/premium/axe.jpg",
+    "artScale": "portrait",
+    "artTheme": "linear-gradient(135deg, #3c0f0e 0%, #991b1b 55%, #ef4444 100%)",
+    "artIcon": "axe",
+    "quote": "«Акс говорит — война! Значит, будет резня.»",
+    "maxCopies": 1,
+    "laneProfiles": {
+      "top": {
+        "fit": "native",
+        "strength": 10,
+        "ability": "scorch_row",
+        "roleHint": "Идеальная передовая: казнит сильнейшего врага на TOP!",
+        "abilityLabel": "Culling Blade",
+        "abilityThreshold": 10
+      },
+      "mid": {
+        "fit": "flex",
+        "strength": 6,
+        "ability": "none",
+        "roleHint": "Может постоять в миде за счёт брони, но казнь теряется."
+      },
+      "bot": {
+        "fit": "offrole",
+        "strength": 2,
+        "ability": "none",
+        "roleHint": "Акс-саппорт: худшая идея паблика, крипов не отдаст!"
+      }
+    }
+  },
+  {
+    "id": "pudge",
+    "name": "Pudge",
+    "subtitle": "Мясник с Крюком",
+    "faction": "strength",
+    "category": "unit",
+    "isHero": true,
+    "rarity": "epic",
+    "artImage": "/art/premium/pudge.jpg",
+    "artScale": "portrait",
+    "artTheme": "linear-gradient(135deg, #2b1814 0%, #6b2a22 55%, #b45309 100%)",
+    "artIcon": "hook",
+    "quote": "«Свежее мясо! Подойди-ка поближе...»",
+    "maxCopies": 1,
+    "laneProfiles": {
+      "top": {
+        "fit": "native",
+        "strength": 8,
+        "ability": "morale",
+        "roleHint": "Толстый хардлайнер: пугает врагов и вдохновляет ряд.",
+        "abilityLabel": "Flesh Heap"
+      },
+      "mid": {
+        "fit": "flex",
+        "strength": 7,
+        "ability": "scorch_row",
+        "roleHint": "Легендарный мид-Пудж: хук снимает жирнейшую цель на MID!",
+        "abilityLabel": "Meat Hook",
+        "abilityThreshold": 10
+      },
+      "bot": {
+        "fit": "offrole",
+        "strength": 4,
+        "ability": "none",
+        "roleHint": "Пудж в кустах на бот-лайне: ворует опыт, проку мало."
+      }
+    }
+  },
+  {
+    "id": "sven",
+    "name": "Sven",
+    "subtitle": "Рыцарь-Изгнанник",
+    "faction": "strength",
+    "category": "unit",
+    "isHero": false,
+    "rarity": "epic",
+    "artImage": "/art/premium/sven.jpg",
+    "artScale": "portrait",
+    "artTheme": "linear-gradient(135deg, #27273b 0%, #4b5563 50%, #dc2626 100%)",
+    "artIcon": "sword",
+    "quote": "«Раздавлю любого, кто встанет под мой сплеш!»",
+    "maxCopies": 1,
+    "laneProfiles": {
+      "top": {
+        "fit": "native",
+        "strength": 8,
+        "ability": "none",
+        "roleHint": "Мощный кор передовой: идеально держит Рапиру и Рог."
+      },
+      "mid": {
+        "fit": "flex",
+        "strength": 5,
+        "ability": "none",
+        "roleHint": "Без простора для фарма в миде слабеет."
+      },
+      "bot": {
+        "fit": "offrole",
+        "strength": 2,
+        "ability": "none",
+        "roleHint": "Свен-пятёрка: грустная картина из 2К MMR."
+      }
+    }
+  },
+  {
+    "id": "centaur",
+    "name": "Centaur Warrunner",
+    "subtitle": "Чемпион Арены",
+    "faction": "strength",
+    "category": "unit",
+    "isHero": false,
+    "rarity": "rare",
+    "artImage": "/art/heroes/centaur.png",
+    "artScale": "render",
+    "artVideo": "/art/videos/centaur.webm",
+    "artTheme": "linear-gradient(135deg, #3b1d12 0%, #7c2d12 55%, #ea580c 100%)",
+    "artIcon": "shield",
+    "quote": "«Копыта грохочут — отступать уже поздно!»",
+    "maxCopies": 1,
+    "laneProfiles": {
+      "top": {
+        "fit": "native",
+        "strength": 7,
+        "ability": "morale",
+        "roleHint": "Настоящий танк-инициатор: ведёт всю передовую в атаку.",
+        "abilityLabel": "Stampede"
+      },
+      "mid": {
+        "fit": "flex",
+        "strength": 5,
+        "ability": "none",
+        "roleHint": "Терпит прокасты, но на миде не раскрывает ауру."
+      },
+      "bot": {
+        "fit": "offrole",
+        "strength": 3,
+        "ability": "none",
+        "roleHint": "В тылу Кентавру тесно и скучно."
+      }
+    }
+  },
+  {
+    "id": "tidehunter",
+    "name": "Tidehunter",
+    "subtitle": "Левиафан Глубин",
+    "faction": "strength",
+    "category": "unit",
+    "isHero": false,
+    "rarity": "epic",
+    "artImage": "/art/heroes/tidehunter.png",
+    "artScale": "render",
+    "artVideo": "/art/videos/tidehunter.webm",
+    "artTheme": "linear-gradient(135deg, #0b2b2f 0%, #115e59 55%, #2dd4bf 100%)",
+    "artIcon": "anchor",
+    "quote": "«Куннка! Где бы ты ни прятался, волна найдёт тебя!»",
+    "maxCopies": 1,
+    "laneProfiles": {
+      "top": {
+        "fit": "native",
+        "strength": 7,
+        "ability": "scorch_row",
+        "roleHint": "Хардлайнер с ультой: щупальца сносят главную угрозу TOP.",
+        "abilityLabel": "Ravage",
+        "abilityThreshold": 10
+      },
+      "mid": {
+        "fit": "flex",
+        "strength": 4,
+        "ability": "none",
+        "roleHint": "На миде слишком неповоротлив против кастеров."
+      },
+      "bot": {
+        "fit": "flex",
+        "strength": 6,
+        "ability": "morale",
+        "roleHint": "Неплохо смотрится сзади: прикрывает керри и даёт +1 ряду.",
+        "abilityLabel": "Kraken Shell"
+      }
+    }
+  },
+  {
+    "id": "wraith_king",
+    "name": "Wraith King",
+    "subtitle": "Король Костей и Призраков",
+    "faction": "strength",
+    "category": "unit",
+    "isHero": false,
+    "rarity": "epic",
+    "artImage": "/art/heroes/wraith_king.png",
+    "artScale": "render",
+    "artVideo": "/art/videos/wraith_king.webm",
+    "artTheme": "linear-gradient(135deg, #102a1d 0%, #1f5c3a 55%, #4ade80 100%)",
+    "artIcon": "crown",
+    "quote": "«Я умер однажды. Поверь, мне не понравилось.»",
+    "maxCopies": 1,
+    "laneProfiles": {
+      "top": {
+        "fit": "native",
+        "strength": 7,
+        "ability": "aegis_self",
+        "roleHint": "Король с перерождением: переживает первую казнь или Scorch!",
+        "abilityLabel": "Reincarnation"
+      },
+      "mid": {
+        "fit": "flex",
+        "strength": 5,
+        "ability": "none",
+        "roleHint": "Одной кнопкой мид не выиграть."
+      },
+      "bot": {
+        "fit": "offrole",
+        "strength": 3,
+        "ability": "none",
+        "roleHint": "Саппорт-Король: фармить не дают, ультовать некому."
+      }
+    }
+  },
+  {
+    "id": "alchemist",
+    "name": "Alchemist",
+    "subtitle": "Магнат Золотого Котла",
+    "faction": "strength",
+    "category": "unit",
+    "isHero": false,
+    "rarity": "rare",
+    "artImage": "/art/heroes/alchemist.png",
+    "artScale": "render",
+    "artVideo": "/art/videos/alchemist.webm",
+    "artTheme": "linear-gradient(135deg, #3b2a0b 0%, #a16207 55%, #facc15 100%)",
+    "artIcon": "gem",
+    "quote": "«Монет много не бывает. Как и карт в руке!»",
+    "maxCopies": 1,
+    "laneProfiles": {
+      "top": {
+        "fit": "native",
+        "strength": 5,
+        "ability": "draw_1",
+        "roleHint": "Выфармливает преимущество: сразу добираешь +1 карту из колоды.",
+        "abilityLabel": "Greevil's Greed"
+      },
+      "mid": {
+        "fit": "flex",
+        "strength": 4,
+        "ability": "none",
+        "roleHint": "На миде без жадности остаётся просто толстым огнём."
+      },
+      "bot": {
+        "fit": "offrole",
+        "strength": 2,
+        "ability": "none",
+        "roleHint": "Алхимик на саппорте — только для раздачи Аганима."
+      }
+    }
+  },
+  {
+    "id": "spirit_breaker",
+    "name": "Spirit Breaker",
+    "subtitle": "Таран из Иного Мира",
+    "faction": "strength",
+    "category": "unit",
+    "isHero": false,
+    "rarity": "rare",
+    "artImage": "/art/heroes/spirit_breaker.png",
+    "artScale": "render",
+    "artVideo": "/art/videos/spirit_breaker.webm",
+    "artTheme": "linear-gradient(135deg, #172554 0%, #1d4ed8 55%, #93c5fd 100%)",
+    "artIcon": "horn",
+    "quote": "«Звучит разгон — значит, кого-то сейчас унесёт под фонтан!»",
+    "maxCopies": 1,
+    "laneProfiles": {
+      "top": {
+        "fit": "native",
+        "strength": 4,
+        "ability": "spy",
+        "roleHint": "Разгон в тыл врага! Встаёт на вражеский TOP и тянет 2 карты.",
+        "abilityLabel": "Charge of Darkness",
+        "abilityValue": 2
+      },
+      "mid": {
+        "fit": "flex",
+        "strength": 6,
+        "ability": "spy",
+        "roleHint": "Вражеский MID: сложнее спрятаться, даёт лишь 1 карту.",
+        "abilityLabel": "Charge",
+        "abilityValue": 1
+      },
+      "bot": {
+        "fit": "offrole",
+        "strength": 7,
+        "ability": "spy",
+        "roleHint": "Попался на варде: отдаёт врагу 7 силы за 1 карту.",
+        "abilityLabel": "Charge",
+        "abilityValue": 1
+      }
+    }
+  },
+  {
+    "id": "chaos_knight",
+    "name": "Chaos Knight",
+    "subtitle": "Всадник Иллюзий",
+    "faction": "strength",
+    "category": "unit",
+    "isHero": false,
+    "rarity": "rare",
+    "musterGroup": "ck_phantasm",
+    "artImage": "/art/heroes/chaos_knight.png",
+    "artScale": "render",
+    "artVideo": "/art/videos/chaos_knight.webm",
+    "artTheme": "linear-gradient(135deg, #2b0f14 0%, #7f1d1d 55%, #f97316 100%)",
+    "artIcon": "skull",
+    "quote": "«Там, где скачет один, через миг встанет целый отряд!»",
+    "maxCopies": 3,
+    "laneProfiles": {
+      "top": {
+        "fit": "native",
+        "strength": 4,
+        "ability": "muster",
+        "roleHint": "Призывает всех своих двойников из колоды и руки на TOP!",
+        "abilityLabel": "Phantasm"
+      },
+      "mid": {
+        "fit": "flex",
+        "strength": 3,
+        "ability": "muster",
+        "roleHint": "Работает на миде, но иллюзии слабее.",
+        "abilityLabel": "Phantasm"
+      },
+      "bot": {
+        "fit": "offrole",
+        "strength": 1,
+        "ability": "none",
+        "roleHint": "Саппорт-ЦК: хаос есть, толку нет."
+      }
+    }
+  },
+  {
+    "id": "bristleback",
+    "name": "Bristleback",
+    "subtitle": "Задира Таверны",
+    "faction": "strength",
+    "category": "unit",
+    "isHero": false,
+    "rarity": "rare",
+    "bondGroup": "bb_quill",
+    "artImage": "/art/heroes/bristleback.png",
+    "artScale": "render",
+    "artVideo": "/art/videos/bristleback.webm",
+    "artTheme": "linear-gradient(135deg, #332510 0%, #78350f 55%, #fbbf24 100%)",
+    "artIcon": "shield",
+    "quote": "«Повернись ко мне спиной? Нет, это ты не бей меня в спину!»",
+    "maxCopies": 2,
+    "laneProfiles": {
+      "top": {
+        "fit": "native",
+        "strength": 5,
+        "ability": "tight_bond",
+        "roleHint": "Прочная связка: две копии на TOP удваивают силу друг друга!",
+        "abilityLabel": "Quill Spray"
+      },
+      "mid": {
+        "fit": "flex",
+        "strength": 3,
+        "ability": "none",
+        "roleHint": "В одиночку на миде иглами не напугаешь."
+      },
+      "bot": {
+        "fit": "offrole",
+        "strength": 2,
+        "ability": "none",
+        "roleHint": "Совершенно не позиция для драчуна."
+      }
+    }
+  },
+  {
+    "id": "omniknight",
+    "name": "Omniknight",
+    "subtitle": "Голос Всезнающего",
+    "faction": "strength",
+    "category": "unit",
+    "isHero": false,
+    "rarity": "rare",
+    "artImage": "/art/heroes/omniknight.png",
+    "artScale": "render",
+    "artVideo": "/art/videos/omniknight.webm",
+    "artTheme": "linear-gradient(135deg, #3f3110 0%, #b45309 50%, #fef08a 100%)",
+    "artIcon": "hammer",
+    "quote": "«Всезнающий не оставит павших без милости.»",
+    "maxCopies": 1,
+    "laneProfiles": {
+      "top": {
+        "fit": "offrole",
+        "strength": 3,
+        "ability": "none",
+        "roleHint": "Керри-Омник — старая легенда, но сейчас не работает."
+      },
+      "mid": {
+        "fit": "flex",
+        "strength": 4,
+        "ability": "morale",
+        "roleHint": "Держит ряд за счёт благословения.",
+        "abilityLabel": "Heavenly Grace"
+      },
+      "bot": {
+        "fit": "native",
+        "strength": 4,
+        "ability": "medic",
+        "roleHint": "Настоящий паладинец тыла: воскрешает не-золотого союзника!",
+        "abilityLabel": "Purification"
+      }
+    }
+  },
+  {
+    "id": "undying",
+    "name": "Undying",
+    "subtitle": "Неупокоенный",
+    "faction": "strength",
+    "category": "unit",
+    "isHero": false,
+    "rarity": "rare",
+    "artImage": "/art/heroes/undying.png",
+    "artScale": "render",
+    "artVideo": "/art/videos/undying.webm",
+    "artTheme": "linear-gradient(135deg, #132920 0%, #166534 55%, #84cc16 100%)",
+    "artIcon": "ghost",
+    "quote": "«Я принес вам чуму... и пару лишних надгробий.»",
+    "maxCopies": 1,
+    "laneProfiles": {
+      "top": {
+        "fit": "flex",
+        "strength": 5,
+        "ability": "morale",
+        "roleHint": "Мешает врагу стоять на линии и усиливает союзников.",
+        "abilityLabel": "Decay"
+      },
+      "mid": {
+        "fit": "offrole",
+        "strength": 3,
+        "ability": "none",
+        "roleHint": "Мид слишком быстрый для медленного зомби."
+      },
+      "bot": {
+        "fit": "native",
+        "strength": 6,
+        "ability": "morale_2",
+        "roleHint": "Ставит надгробие: все прочие союзники на BOT получают +2!",
+        "abilityLabel": "Tombstone"
+      }
+    }
+  },
+  {
+    "id": "earthshaker",
+    "name": "Earthshaker",
+    "subtitle": "Трясущий Землю",
+    "faction": "strength",
+    "category": "unit",
+    "isHero": false,
+    "rarity": "epic",
+    "artImage": "/art/heroes/earthshaker.png",
+    "artScale": "render",
+    "artVideo": "/art/videos/earthshaker.webm",
+    "artTheme": "linear-gradient(135deg, #2e1d10 0%, #7c2d12 55%, #f59e0b 100%)",
+    "artIcon": "hammer",
+    "quote": "«Разлом, прыжок, эхо... и тишина над линией.»",
+    "maxCopies": 1,
+    "laneProfiles": {
+      "top": {
+        "fit": "flex",
+        "strength": 6,
+        "ability": "scorch_row",
+        "roleHint": "С блинка на TOP тоже бьёт больно.",
+        "abilityLabel": "Echo Slam",
+        "abilityThreshold": 10
+      },
+      "mid": {
+        "fit": "flex",
+        "strength": 5,
+        "ability": "none",
+        "roleHint": "Без вражеского роя теряет всю магию."
+      },
+      "bot": {
+        "fit": "native",
+        "strength": 6,
+        "ability": "scorch_row",
+        "roleHint": "Идеальная четвёрка: разломом уничтожает главную цель на BOT!",
+        "abilityLabel": "Fissure",
+        "abilityThreshold": 10
+      }
+    }
+  },
+  {
+    "id": "mars",
+    "name": "Mars",
+    "subtitle": "Бог Войны",
+    "faction": "strength",
+    "category": "unit",
+    "isHero": false,
+    "rarity": "rare",
+    "artImage": "/art/heroes/mars.png",
+    "artScale": "render",
+    "artVideo": "/art/videos/mars.webm",
+    "artTheme": "linear-gradient(135deg, #3b0d0c 0%, #991b1b 55%, #f97316 100%)",
+    "artIcon": "shield",
+    "quote": "«Вы смотрите на живую легенду Арены!»",
+    "maxCopies": 1,
+    "laneProfiles": {
+      "top": {
+        "fit": "native",
+        "strength": 7,
+        "ability": "none",
+        "roleHint": "Стена из бронзы и щита: надёжный хардлайнер на TOP."
+      },
+      "mid": {
+        "fit": "flex",
+        "strength": 5,
+        "ability": "morale",
+        "roleHint": "На миде вдохновляет, но теряет плотность.",
+        "abilityLabel": "Arena of Blood"
+      },
+      "bot": {
+        "fit": "offrole",
+        "strength": 2,
+        "ability": "none",
+        "roleHint": "Бог войны не создан ставить варды."
+      }
+    }
+  },
+  {
+    "id": "dragon_knight",
+    "name": "Dragon Knight",
+    "subtitle": "Рыцарь Дракона",
+    "faction": "strength",
+    "category": "unit",
+    "isHero": false,
+    "rarity": "common",
+    "artImage": "/art/heroes/dragon_knight.png",
+    "artScale": "render",
+    "artVideo": "/art/videos/dragon_knight.webm",
+    "artTheme": "linear-gradient(135deg, #33130f 0%, #9a3412 55%, #fb923c 100%)",
+    "artIcon": "flame",
+    "quote": "«Сталь и пламя всегда держат строй.»",
+    "maxCopies": 2,
+    "laneProfiles": {
+      "top": {
+        "fit": "native",
+        "strength": 6,
+        "ability": "none",
+        "roleHint": "Крепкий рыцарь передовой с надёжной бронёй."
+      },
+      "mid": {
+        "fit": "flex",
+        "strength": 6,
+        "ability": "none",
+        "roleHint": "Классический мидер: держится так же уверенно, как на TOP."
+      },
+      "bot": {
+        "fit": "offrole",
+        "strength": 3,
+        "ability": "none",
+        "roleHint": "Дракону в кустах поддержки совсем неуютно."
+      }
+    }
+  },
+  {
+    "id": "tiny",
+    "name": "Tiny",
+    "subtitle": "Каменный Гигант",
+    "faction": "strength",
+    "category": "unit",
+    "isHero": false,
+    "rarity": "common",
+    "artImage": "/art/heroes/tiny.png",
+    "artScale": "render",
+    "artVideo": "/art/videos/tiny.webm",
+    "artTheme": "linear-gradient(135deg, #1f2937 0%, #4b5563 55%, #9ca3af 100%)",
+    "artIcon": "hammer",
+    "quote": "«Думал, я маленький? Сейчас вырасту!»",
+    "maxCopies": 2,
+    "laneProfiles": {
+      "top": {
+        "fit": "native",
+        "strength": 6,
+        "ability": "none",
+        "roleHint": "Тяжёлый камень на передовой: сбивает врагам спесь."
+      },
+      "mid": {
+        "fit": "flex",
+        "strength": 5,
+        "ability": "morale",
+        "roleHint": "Прыгает и толкает союзников вперёд.",
+        "abilityLabel": "Toss"
+      },
+      "bot": {
+        "fit": "offrole",
+        "strength": 2,
+        "ability": "none",
+        "roleHint": "Кидать союзников на саппорте — сомнительный план."
+      }
+    }
+  },
+  {
+    "id": "juggernaut",
+    "name": "Juggernaut",
+    "subtitle": "Последний из Масок",
+    "faction": "agility",
+    "category": "unit",
+    "isHero": true,
+    "rarity": "legendary",
+    "artImage": "/art/premium/juggernaut.jpg",
+    "artScale": "portrait",
+    "artTheme": "linear-gradient(135deg, #3b170e 0%, #b45309 55%, #22c55e 100%)",
+    "artIcon": "sword",
+    "quote": "«Один удар, одна честь, тысяча вражеских следов.»",
+    "maxCopies": 1,
+    "laneProfiles": {
+      "top": {
+        "fit": "native",
+        "strength": 10,
+        "ability": "scorch_row",
+        "roleHint": "Керри-бог: сносит сильнейшего врага на TOP!",
+        "abilityLabel": "Omnislash",
+        "abilityThreshold": 10
+      },
+      "mid": {
+        "fit": "flex",
+        "strength": 6,
+        "ability": "morale",
+        "roleHint": "Неплохо стоит мид и усиливает ряд на +1.",
+        "abilityLabel": "Healing Ward"
+      },
+      "bot": {
+        "fit": "offrole",
+        "strength": 3,
+        "ability": "none",
+        "roleHint": "Джаггернаут-саппорт: слаб, кор-скилы отключены!"
+      }
+    }
+  },
+  {
+    "id": "phantom_assassin",
+    "name": "Phantom Assassin",
+    "subtitle": "Призрачная Убийца",
+    "faction": "agility",
+    "category": "unit",
+    "isHero": true,
+    "rarity": "legendary",
+    "artImage": "/art/premium/phantom_assassin.jpg",
+    "artScale": "portrait",
+    "artTheme": "linear-gradient(135deg, #0c2629 0%, #134e4a 55%, #4ade80 100%)",
+    "artIcon": "dagger",
+    "quote": "«Одного крита достаточно, чтобы изменить исход войны.»",
+    "maxCopies": 1,
+    "laneProfiles": {
+      "top": {
+        "fit": "native",
+        "strength": 10,
+        "ability": "scorch_row",
+        "roleHint": "Крит из тени: казнит сильнейший вражеский отряд на TOP!",
+        "abilityLabel": "Coup de Grace",
+        "abilityThreshold": 10
+      },
+      "mid": {
+        "fit": "flex",
+        "strength": 6,
+        "ability": "none",
+        "roleHint": "В миде кинжалы летают, но без крита."
+      },
+      "bot": {
+        "fit": "offrole",
+        "strength": 2,
+        "ability": "none",
+        "roleHint": "ПА без фарма на бот-лайне: репортим всей командой!"
+      }
+    }
+  },
+  {
+    "id": "shadow_fiend",
+    "name": "Shadow Fiend",
+    "subtitle": "Собиратель Душ",
+    "faction": "agility",
+    "category": "unit",
+    "isHero": true,
+    "rarity": "epic",
+    "artImage": "/art/premium/shadow_fiend.jpg",
+    "artScale": "portrait",
+    "artTheme": "linear-gradient(135deg, #2b090c 0%, #7f1d1d 55%, #f97316 100%)",
+    "artIcon": "flame",
+    "quote": "«Каждая душа в моей коллекции громче предыдущей.»",
+    "maxCopies": 1,
+    "laneProfiles": {
+      "top": {
+        "fit": "offrole",
+        "strength": 5,
+        "ability": "none",
+        "roleHint": "На боковой линии легко загангать до первых душ."
+      },
+      "mid": {
+        "fit": "native",
+        "strength": 9,
+        "ability": "scorch_row",
+        "roleHint": "Король мида: Реквием сметает сильнейшего врага на MID!",
+        "abilityLabel": "Requiem of Souls",
+        "abilityThreshold": 10
+      },
+      "bot": {
+        "fit": "offrole",
+        "strength": 2,
+        "ability": "none",
+        "roleHint": "СФ-саппорт? Может, ещё без койлов сыграем?"
+      }
+    }
+  },
+  {
+    "id": "riki",
+    "name": "Riki",
+    "subtitle": "Призрак из Ниоткуда",
+    "faction": "agility",
+    "category": "unit",
+    "isHero": false,
+    "rarity": "rare",
+    "artImage": "/art/heroes/riki.png",
+    "artScale": "render",
+    "artVideo": "/art/videos/riki.webm",
+    "artTheme": "linear-gradient(135deg, #1b1636 0%, #3730a3 55%, #4ade80 100%)",
+    "artIcon": "dagger",
+    "quote": "«Если ты меня увидел — значит, уже слишком поздно.»",
+    "maxCopies": 1,
+    "laneProfiles": {
+      "top": {
+        "fit": "flex",
+        "strength": 6,
+        "ability": "spy",
+        "roleHint": "Вражеский TOP: легко засветиться, добираешь только 1 карту.",
+        "abilityLabel": "Blink Strike",
+        "abilityValue": 1
+      },
+      "mid": {
+        "fit": "native",
+        "strength": 4,
+        "ability": "spy",
+        "roleHint": "Идеальная разведка на MID: враг получает 4, а ты берёшь 2 карты!",
+        "abilityLabel": "Smoke Cloak",
+        "abilityValue": 2
+      },
+      "bot": {
+        "fit": "offrole",
+        "strength": 7,
+        "ability": "spy",
+        "roleHint": "Сентри на бот-лайне! Дарит врагу 7 силы за 1 карту.",
+        "abilityLabel": "Dust Revealed",
+        "abilityValue": 1
+      }
+    }
+  },
+  {
+    "id": "bounty_hunter",
+    "name": "Bounty Hunter",
+    "subtitle": "Охотник за Головами",
+    "faction": "agility",
+    "category": "unit",
+    "isHero": false,
+    "rarity": "rare",
+    "artImage": "/art/heroes/bounty_hunter.png",
+    "artScale": "render",
+    "artVideo": "/art/videos/bounty_hunter.webm",
+    "artTheme": "linear-gradient(135deg, #2d200a 0%, #92400e 55%, #f59e0b 100%)",
+    "artIcon": "target",
+    "quote": "«Не бывает бесплатной жизни — есть лишь цена за контракт.»",
+    "maxCopies": 1,
+    "laneProfiles": {
+      "top": {
+        "fit": "flex",
+        "strength": 6,
+        "ability": "spy",
+        "roleHint": "На вражеском TOP много свидетелей: лишь 1 карта.",
+        "abilityLabel": "Shuriken Toss",
+        "abilityValue": 1
+      },
+      "mid": {
+        "fit": "offrole",
+        "strength": 7,
+        "ability": "spy",
+        "roleHint": "Засветился под вышкой мида: враг получает +7.",
+        "abilityLabel": "Shadow Walk",
+        "abilityValue": 1
+      },
+      "bot": {
+        "fit": "native",
+        "strength": 4,
+        "ability": "spy",
+        "roleHint": "Роумер по тылам! На вражеском BOT даёт 2 карты за всего 4 силы.",
+        "abilityLabel": "Track",
+        "abilityValue": 2
+      }
+    }
+  },
+  {
+    "id": "phantom_lancer",
+    "name": "Phantom Lancer",
+    "subtitle": "Армия Миражей",
+    "faction": "agility",
+    "category": "unit",
+    "isHero": false,
+    "rarity": "rare",
+    "musterGroup": "pl_illusion",
+    "artImage": "/art/heroes/phantom_lancer.png",
+    "artScale": "render",
+    "artVideo": "/art/videos/phantom_lancer.webm",
+    "artTheme": "linear-gradient(135deg, #0d2b2b 0%, #0f766e 55%, #5eead4 100%)",
+    "artIcon": "swords",
+    "quote": "«Кто из нас настоящий? Проверь, если успеешь!»",
+    "maxCopies": 3,
+    "laneProfiles": {
+      "top": {
+        "fit": "native",
+        "strength": 4,
+        "ability": "muster",
+        "roleHint": "Призывает все свои иллюзии из колоды и руки на TOP!",
+        "abilityLabel": "Spirit Lance"
+      },
+      "mid": {
+        "fit": "flex",
+        "strength": 3,
+        "ability": "muster",
+        "roleHint": "Копии выходят и в мид, но послабее.",
+        "abilityLabel": "Doppelganger"
+      },
+      "bot": {
+        "fit": "offrole",
+        "strength": 1,
+        "ability": "none",
+        "roleHint": "ПЛ в саппортах — только кормить врага."
+      }
+    }
+  },
+  {
+    "id": "meepo",
+    "name": "Meepo",
+    "subtitle": "Един во Многих",
+    "faction": "agility",
+    "category": "unit",
+    "isHero": false,
+    "rarity": "rare",
+    "bondGroup": "meepo_army",
+    "artImage": "/art/heroes/meepo.png",
+    "artScale": "render",
+    "artVideo": "/art/videos/meepo.webm",
+    "artTheme": "linear-gradient(135deg, #17271c 0%, #15803d 55%, #fde047 100%)",
+    "artIcon": "swords",
+    "quote": "«Я, я и снова я — пора забрать этот раунд!»",
+    "maxCopies": 3,
+    "laneProfiles": {
+      "top": {
+        "fit": "flex",
+        "strength": 3,
+        "ability": "none",
+        "roleHint": "Без братьев в одном ряду Мипо хрупок."
+      },
+      "mid": {
+        "fit": "native",
+        "strength": 4,
+        "ability": "tight_bond",
+        "roleHint": "Армия Мипо! Каждый брат на MID умножает силу всей связки.",
+        "abilityLabel": "Divided We Stand"
+      },
+      "bot": {
+        "fit": "offrole",
+        "strength": 2,
+        "ability": "none",
+        "roleHint": "Собрались втроём на боте — и умерли от одного ульта."
+      }
+    }
+  },
+  {
+    "id": "sniper",
+    "name": "Sniper",
+    "subtitle": "Меткий Стрелок Кин",
+    "faction": "agility",
+    "category": "unit",
+    "isHero": false,
+    "rarity": "rare",
+    "bondGroup": "keen_scope",
+    "artImage": "/art/heroes/sniper.png",
+    "artScale": "render",
+    "artVideo": "/art/videos/sniper.webm",
+    "artTheme": "linear-gradient(135deg, #271a16 0%, #9a3412 55%, #34d399 100%)",
+    "artIcon": "bow",
+    "quote": "«Хо-хо, ха-ха! Прямо в яблочко с другого конца карты!»",
+    "maxCopies": 2,
+    "laneProfiles": {
+      "top": {
+        "fit": "offrole",
+        "strength": 2,
+        "ability": "none",
+        "roleHint": "Снайпер на передовой живёт полторы секунды."
+      },
+      "mid": {
+        "fit": "native",
+        "strength": 5,
+        "ability": "tight_bond",
+        "roleHint": "Дальнобойная связка: две копии усиливают друг друга на MID.",
+        "abilityLabel": "Take Aim"
+      },
+      "bot": {
+        "fit": "native",
+        "strength": 5,
+        "ability": "tight_bond",
+        "roleHint": "Стоит в тылу и бьёт прицельно — связка работает и на BOT!",
+        "abilityLabel": "Headshot"
+      }
+    }
+  },
+  {
+    "id": "slark",
+    "name": "Slark",
+    "subtitle": "Беглец Тёмного Рифа",
+    "faction": "agility",
+    "category": "unit",
+    "isHero": false,
+    "rarity": "epic",
+    "artImage": "/art/heroes/slark.png",
+    "artScale": "render",
+    "artVideo": "/art/videos/slark.webm",
+    "artTheme": "linear-gradient(135deg, #0b1f2e 0%, #0e7490 55%, #22d3ee 100%)",
+    "artIcon": "dagger",
+    "quote": "«Я украду у тебя всё, что не приколочено.»",
+    "maxCopies": 1,
+    "laneProfiles": {
+      "top": {
+        "fit": "native",
+        "strength": 8,
+        "ability": "none",
+        "roleHint": "Стремительный керри: набирает темп на передовой."
+      },
+      "mid": {
+        "fit": "flex",
+        "strength": 5,
+        "ability": "morale",
+        "roleHint": "Прыгает в мид и подбадривает союзников.",
+        "abilityLabel": "Shadow Dance"
+      },
+      "bot": {
+        "fit": "offrole",
+        "strength": 2,
+        "ability": "none",
+        "roleHint": "Сларк на саппорте — тильт с нулевой минуты."
+      }
+    }
+  },
+  {
+    "id": "ursa",
+    "name": "Ursa",
+    "subtitle": "Ярость Леса",
+    "faction": "agility",
+    "category": "unit",
+    "isHero": false,
+    "rarity": "epic",
+    "artImage": "/art/heroes/ursa.png",
+    "artScale": "render",
+    "artVideo": "/art/videos/ursa.webm",
+    "artTheme": "linear-gradient(135deg, #1b1e36 0%, #4338ca 55%, #ef4444 100%)",
+    "artIcon": "swords",
+    "quote": "«Рошан? Да я его в одиночку на четвёртой минуте!»",
+    "maxCopies": 1,
+    "laneProfiles": {
+      "top": {
+        "fit": "native",
+        "strength": 8,
+        "ability": "none",
+        "roleHint": "Дикий урон на передовой: рвёт линию под Рогом или Рапирой."
+      },
+      "mid": {
+        "fit": "flex",
+        "strength": 4,
+        "ability": "none",
+        "roleHint": "На миде его легко кайтят дальники."
+      },
+      "bot": {
+        "fit": "offrole",
+        "strength": 1,
+        "ability": "none",
+        "roleHint": "Урса-пятерка: хуже только лес до 30-й минуты."
+      }
+    }
+  },
+  {
+    "id": "faceless_void",
+    "name": "Faceless Void",
+    "subtitle": "Тёмный Террор",
+    "faction": "agility",
+    "category": "unit",
+    "isHero": false,
+    "rarity": "epic",
+    "artImage": "/art/heroes/faceless_void.png",
+    "artScale": "render",
+    "artVideo": "/art/videos/faceless_void.webm",
+    "artTheme": "linear-gradient(135deg, #1f1238 0%, #5b21b6 55%, #34d399 100%)",
+    "artIcon": "orb",
+    "quote": "«Я видел финал этого матча ещё до драфта.»",
+    "maxCopies": 1,
+    "laneProfiles": {
+      "top": {
+        "fit": "native",
+        "strength": 7,
+        "ability": "morale",
+        "roleHint": "Ставит купол на передовой и усиливает союзников на +1.",
+        "abilityLabel": "Chronosphere"
+      },
+      "mid": {
+        "fit": "flex",
+        "strength": 5,
+        "ability": "none",
+        "roleHint": "На миде нет места для идеального купола."
+      },
+      "bot": {
+        "fit": "offrole",
+        "strength": 3,
+        "ability": "none",
+        "roleHint": "Войд в саппортах — только ради рофлов."
+      }
+    }
+  },
+  {
+    "id": "naga_siren",
+    "name": "Naga Siren",
+    "subtitle": "Голос Прилива",
+    "faction": "agility",
+    "category": "unit",
+    "isHero": false,
+    "rarity": "rare",
+    "artImage": "/art/heroes/naga_siren.png",
+    "artScale": "render",
+    "artVideo": "/art/videos/naga_siren.webm",
+    "artTheme": "linear-gradient(135deg, #092536 0%, #0284c7 55%, #4ade80 100%)",
+    "artIcon": "horn",
+    "quote": "«Слушайте песню, пока мир застывает.»",
+    "maxCopies": 1,
+    "laneProfiles": {
+      "top": {
+        "fit": "flex",
+        "strength": 5,
+        "ability": "none",
+        "roleHint": "Хорошо фармит линию, но без главного козыря."
+      },
+      "mid": {
+        "fit": "flex",
+        "strength": 4,
+        "ability": "none",
+        "roleHint": "На миде сплитит слабо."
+      },
+      "bot": {
+        "fit": "native",
+        "strength": 5,
+        "ability": "horn_row",
+        "roleHint": "Песня Сирены! Работает как боевой рог для всей линии BOT.",
+        "abilityLabel": "Song of the Siren"
+      }
+    }
+  },
+  {
+    "id": "templar_assassin",
+    "name": "Templar Assassin",
+    "subtitle": "Клинок Скрытого Храма",
+    "faction": "agility",
+    "category": "unit",
+    "isHero": false,
+    "rarity": "rare",
+    "artImage": "/art/heroes/templar_assassin.png",
+    "artScale": "render",
+    "artVideo": "/art/videos/templar_assassin.webm",
+    "artTheme": "linear-gradient(135deg, #2d123b 0%, #a21caf 55%, #f0abfc 100%)",
+    "artIcon": "dagger",
+    "quote": "«Секреты Храма охраняются острее любого меча.»",
+    "maxCopies": 1,
+    "laneProfiles": {
+      "top": {
+        "fit": "flex",
+        "strength": 5,
+        "ability": "none",
+        "roleHint": "На боковой линии легко сбить щит рефракции."
+      },
+      "mid": {
+        "fit": "native",
+        "strength": 7,
+        "ability": "none",
+        "roleHint": "Классический мидер: пробивает строй насквозь с огромным темпом."
+      },
+      "bot": {
+        "fit": "offrole",
+        "strength": 2,
+        "ability": "none",
+        "roleHint": "ТА на бот-лайне забывает про тайминги Дезолятора."
+      }
+    }
+  },
+  {
+    "id": "antimage",
+    "name": "Anti-Mage",
+    "subtitle": "Бич Магии",
+    "faction": "agility",
+    "category": "unit",
+    "isHero": false,
+    "rarity": "common",
+    "artImage": "/art/heroes/antimage.png",
+    "artScale": "render",
+    "artVideo": "/art/videos/antimage.webm",
+    "artTheme": "linear-gradient(135deg, #1b1033 0%, #6d28d9 55%, #c4b5fd 100%)",
+    "artIcon": "swords",
+    "quote": "«Магия — мерзость. До скорого на 45-й минуте.»",
+    "maxCopies": 2,
+    "laneProfiles": {
+      "top": {
+        "fit": "native",
+        "strength": 7,
+        "ability": "none",
+        "roleHint": "Чистая сила керри-фармера: надёжно стоит на TOP."
+      },
+      "mid": {
+        "fit": "flex",
+        "strength": 4,
+        "ability": "none",
+        "roleHint": "В миде его выгоняют до появления БФ."
+      },
+      "bot": {
+        "fit": "offrole",
+        "strength": 1,
+        "ability": "none",
+        "roleHint": "АМ-саппорт — мгновенный лив союзников."
+      }
+    }
+  },
+  {
+    "id": "drow_ranger",
+    "name": "Drow Ranger",
+    "subtitle": "Стрелок Темнолесья",
+    "faction": "agility",
+    "category": "unit",
+    "isHero": false,
+    "rarity": "common",
+    "artImage": "/art/heroes/drow_ranger.png",
+    "artScale": "render",
+    "artVideo": "/art/videos/drow_ranger.webm",
+    "artTheme": "linear-gradient(135deg, #0d1d33 0%, #1e40af 55%, #67e8f9 100%)",
+    "artIcon": "bow",
+    "quote": "«Не шумите. В этом лесу слышен каждый вздох.»",
+    "maxCopies": 2,
+    "laneProfiles": {
+      "top": {
+        "fit": "native",
+        "strength": 6,
+        "ability": "morale",
+        "roleHint": "Аура точности усиливает весь ряд на передовой.",
+        "abilityLabel": "Precision Aura"
+      },
+      "mid": {
+        "fit": "flex",
+        "strength": 5,
+        "ability": "none",
+        "roleHint": "Держит мид, но без бонуса дальникам."
+      },
+      "bot": {
+        "fit": "offrole",
+        "strength": 3,
+        "ability": "none",
+        "roleHint": "На бот-лайне ей тесно за спинами танков."
+      }
+    }
+  },
+  {
+    "id": "vengeful_spirit",
+    "name": "Vengeful Spirit",
+    "subtitle": "Дух Мщения",
+    "faction": "agility",
+    "category": "unit",
+    "isHero": false,
+    "rarity": "common",
+    "artImage": "/art/heroes/vengeful_spirit.png",
+    "artScale": "render",
+    "artVideo": "/art/videos/vengeful_spirit.webm",
+    "artTheme": "linear-gradient(135deg, #1d1438 0%, #4c1d95 55%, #60a5fa 100%)",
+    "artIcon": "ghost",
+    "quote": "«Месть не остывает даже после смерти.»",
+    "maxCopies": 2,
+    "laneProfiles": {
+      "top": {
+        "fit": "offrole",
+        "strength": 3,
+        "ability": "none",
+        "roleHint": "Редкость, когда Венга тащит на передовой."
+      },
+      "mid": {
+        "fit": "flex",
+        "strength": 4,
+        "ability": "none",
+        "roleHint": "В миде не хватает урона."
+      },
+      "bot": {
+        "fit": "native",
+        "strength": 5,
+        "ability": "morale_2",
+        "roleHint": "Мощнейшая аура тыла: +2 силы всем остальным союзникам на BOT!",
+        "abilityLabel": "Vengeance Aura"
+      }
+    }
+  },
+  {
+    "id": "invoker",
+    "name": "Invoker",
+    "subtitle": "Арсенал Магус",
+    "faction": "intelligence",
+    "category": "unit",
+    "isHero": true,
+    "rarity": "legendary",
+    "artImage": "/art/premium/invoker.jpg",
+    "artScale": "portrait",
+    "artTheme": "linear-gradient(135deg, #1b1742 0%, #2563eb 50%, #f59e0b 100%)",
+    "artIcon": "orb",
+    "quote": "«Три сферы, десять чар — и ни одного достойного соперника.»",
+    "maxCopies": 1,
+    "laneProfiles": {
+      "top": {
+        "fit": "offrole",
+        "strength": 5,
+        "ability": "none",
+        "roleHint": "Без уровня на харде метеоры не летят."
+      },
+      "mid": {
+        "fit": "native",
+        "strength": 10,
+        "ability": "scorch_row",
+        "roleHint": "Абсолютный властелин мида: метеор сжигает сильнейшего врага на MID!",
+        "abilityLabel": "Chaos Meteor",
+        "abilityThreshold": 10
+      },
+      "bot": {
+        "fit": "flex",
+        "strength": 4,
+        "ability": "morale",
+        "roleHint": "Саппорт-Инвокер через Quas/Wex: слегка помогает ряду.",
+        "abilityLabel": "Alacrity"
+      }
+    }
+  },
+  {
+    "id": "rubick",
+    "name": "Rubick",
+    "subtitle": "Великий Магус",
+    "faction": "intelligence",
+    "category": "unit",
+    "isHero": true,
+    "rarity": "legendary",
+    "artImage": "/art/premium/rubick.jpg",
+    "artScale": "portrait",
+    "artTheme": "linear-gradient(135deg, #0b2b20 0%, #16a34a 55%, #60a5fa 100%)",
+    "artIcon": "staff",
+    "quote": "«Какое прелестное заклинание! Пожалуй, я заберу его себе.»",
+    "maxCopies": 1,
+    "laneProfiles": {
+      "top": {
+        "fit": "offrole",
+        "strength": 2,
+        "ability": "none",
+        "roleHint": "Рубик на передовой — не лучшая шутка в мире."
+      },
+      "mid": {
+        "fit": "native",
+        "strength": 8,
+        "ability": "morale",
+        "roleHint": "Виртуозный мидер: поднимает мораль всей центральной линии!",
+        "abilityLabel": "Telekinesis"
+      },
+      "bot": {
+        "fit": "flex",
+        "strength": 7,
+        "ability": "horn_row",
+        "roleHint": "Гениальная четвёрка: усиливает всю линию BOT как боевой рог!",
+        "abilityLabel": "Spell Amp"
+      }
+    }
+  },
+  {
+    "id": "crystal_maiden",
+    "name": "Crystal Maiden",
+    "subtitle": "Дева Кристального Льда",
+    "faction": "intelligence",
+    "category": "unit",
+    "isHero": true,
+    "rarity": "epic",
+    "artImage": "/art/premium/crystal_maiden.jpg",
+    "artScale": "portrait",
+    "artTheme": "linear-gradient(135deg, #0d223f 0%, #0284c7 55%, #bae6fd 100%)",
+    "artIcon": "ice",
+    "quote": "«Не волнуйся, на всех хватит и льда, и маны.»",
+    "maxCopies": 1,
+    "laneProfiles": {
+      "top": {
+        "fit": "offrole",
+        "strength": 1,
+        "ability": "none",
+        "roleHint": "Керри-ЦМка: урона нет!"
+      },
+      "mid": {
+        "fit": "flex",
+        "strength": 4,
+        "ability": "morale",
+        "roleHint": "В миде скромно, но дарит союзникам ауру.",
+        "abilityLabel": "Crystal Nova"
+      },
+      "bot": {
+        "fit": "native",
+        "strength": 6,
+        "ability": "morale_2",
+        "roleHint": "Лучший саппорт игры: +2 силы всем остальным союзникам на BOT!",
+        "abilityLabel": "Arcane Aura"
+      }
+    }
+  },
+  {
+    "id": "storm_spirit",
+    "name": "Storm Spirit",
+    "subtitle": "Повелитель Грозы",
+    "faction": "intelligence",
+    "category": "unit",
+    "isHero": false,
+    "rarity": "epic",
+    "artImage": "/art/heroes/storm_spirit.png",
+    "artScale": "render",
+    "artVideo": "/art/videos/storm_spirit.webm",
+    "artTheme": "linear-gradient(135deg, #0e1e47 0%, #1d4ed8 55%, #38bdf8 100%)",
+    "artIcon": "lightning",
+    "quote": "«Кто заказывал немного молний и безумного стиля?»",
+    "maxCopies": 1,
+    "laneProfiles": {
+      "top": {
+        "fit": "offrole",
+        "strength": 4,
+        "ability": "none",
+        "roleHint": "Вне мида быстро остаётся без маны."
+      },
+      "mid": {
+        "fit": "native",
+        "strength": 8,
+        "ability": "none",
+        "roleHint": "Стремительный темповый мидер с огромной чистой силой."
+      },
+      "bot": {
+        "fit": "offrole",
+        "strength": 2,
+        "ability": "none",
+        "roleHint": "Грозовой дух на пятёрке — это уже комедия."
+      }
+    }
+  },
+  {
+    "id": "queen_of_pain",
+    "name": "Queen of Pain",
+    "subtitle": "Королева Боли",
+    "faction": "intelligence",
+    "category": "unit",
+    "isHero": false,
+    "rarity": "epic",
+    "artImage": "/art/heroes/queen_of_pain.png",
+    "artScale": "render",
+    "artVideo": "/art/videos/queen_of_pain.webm",
+    "artTheme": "linear-gradient(135deg, #2d0c26 0%, #9d174d 55%, #60a5fa 100%)",
+    "artIcon": "zap",
+    "quote": "«Услышьте мой крик — это будет последний звук.»",
+    "maxCopies": 1,
+    "laneProfiles": {
+      "top": {
+        "fit": "offrole",
+        "strength": 4,
+        "ability": "none",
+        "roleHint": "На боковой линии её легко поймать."
+      },
+      "mid": {
+        "fit": "native",
+        "strength": 7,
+        "ability": "scorch_row",
+        "roleHint": "Смертельный прокаст в миде: сносит сильнейшего врага на MID!",
+        "abilityLabel": "Sonic Wave",
+        "abilityThreshold": 10
+      },
+      "bot": {
+        "fit": "offrole",
+        "strength": 2,
+        "ability": "none",
+        "roleHint": "Королева не создана нянчить керри."
+      }
+    }
+  },
+  {
+    "id": "tinker",
+    "name": "Tinker",
+    "subtitle": "Гений Механики",
+    "faction": "intelligence",
+    "category": "unit",
+    "isHero": false,
+    "rarity": "rare",
+    "bondGroup": "tinker_rearm",
+    "artImage": "/art/heroes/tinker.png",
+    "artScale": "render",
+    "artVideo": "/art/videos/tinker.webm",
+    "artTheme": "linear-gradient(135deg, #1b2838 0%, #0369a1 55%, #fbbf24 100%)",
+    "artIcon": "zap",
+    "quote": "«Перезарядка завершена. Ещё один залп ракет!»",
+    "maxCopies": 2,
+    "laneProfiles": {
+      "top": {
+        "fit": "offrole",
+        "strength": 2,
+        "ability": "none",
+        "roleHint": "В лесах передовой ему перекрывают фарм."
+      },
+      "mid": {
+        "fit": "native",
+        "strength": 5,
+        "ability": "tight_bond",
+        "roleHint": "Две копии на MID устраивают бесконечный Rearm — двойная сила!",
+        "abilityLabel": "Rearm"
+      },
+      "bot": {
+        "fit": "flex",
+        "strength": 3,
+        "ability": "none",
+        "roleHint": "Сзади стреляет ракетами, но без связки."
+      }
+    }
+  },
+  {
+    "id": "puck",
+    "name": "Puck",
+    "subtitle": "Сказочный Дракон",
+    "faction": "intelligence",
+    "category": "unit",
+    "isHero": false,
+    "rarity": "rare",
+    "artImage": "/art/heroes/puck.png",
+    "artScale": "render",
+    "artVideo": "/art/videos/puck.webm",
+    "artTheme": "linear-gradient(135deg, #1f1442 0%, #7c3aed 55%, #38bdf8 100%)",
+    "artIcon": "sparkles",
+    "quote": "«Всего лишь невинная шутка... ну и пара карт из вашей колоды!»",
+    "maxCopies": 1,
+    "laneProfiles": {
+      "top": {
+        "fit": "flex",
+        "strength": 6,
+        "ability": "spy",
+        "roleHint": "Вражеский TOP: сфера видна всем, даёт 1 карту.",
+        "abilityLabel": "Waning Rift",
+        "abilityValue": 1
+      },
+      "mid": {
+        "fit": "native",
+        "strength": 4,
+        "ability": "spy",
+        "roleHint": "Неуловимый шпион на MID: врагу всего 4 силы, тебе +2 карты!",
+        "abilityLabel": "Illusory Orb",
+        "abilityValue": 2
+      },
+      "bot": {
+        "fit": "offrole",
+        "strength": 7,
+        "ability": "spy",
+        "roleHint": "Попал под стан на BOT: даёт врагу 7 силы за 1 карту.",
+        "abilityLabel": "Phase Shift",
+        "abilityValue": 1
+      }
+    }
+  },
+  {
+    "id": "silencer",
+    "name": "Silencer",
+    "subtitle": "Хранитель Тишины",
+    "faction": "intelligence",
+    "category": "unit",
+    "isHero": false,
+    "rarity": "rare",
+    "artImage": "/art/heroes/silencer.png",
+    "artScale": "render",
+    "artVideo": "/art/videos/silencer.webm",
+    "artTheme": "linear-gradient(135deg, #271240 0%, #6d28d9 55%, #facc15 100%)",
+    "artIcon": "eye",
+    "quote": "«Тишина — самое громкое заклинание на поле боя.»",
+    "maxCopies": 1,
+    "laneProfiles": {
+      "top": {
+        "fit": "offrole",
+        "strength": 7,
+        "ability": "spy",
+        "roleHint": "Слишком медленный для вражеского TOP: +7 врагу за 1 карту.",
+        "abilityLabel": "Arcane Curse",
+        "abilityValue": 1
+      },
+      "mid": {
+        "fit": "flex",
+        "strength": 6,
+        "ability": "spy",
+        "roleHint": "В миде его быстро находят: даёт только 1 карту.",
+        "abilityLabel": "Last Word",
+        "abilityValue": 1
+      },
+      "bot": {
+        "fit": "native",
+        "strength": 5,
+        "ability": "spy",
+        "roleHint": "Идеальный разведчик в тыл: врагу 5 силы, тебе +2 карты!",
+        "abilityLabel": "Global Silence",
+        "abilityValue": 2
+      }
+    }
+  },
+  {
+    "id": "oracle",
+    "name": "Oracle",
+    "subtitle": "Предсказатель Судеб",
+    "faction": "intelligence",
+    "category": "unit",
+    "isHero": false,
+    "rarity": "rare",
+    "artImage": "/art/heroes/oracle.png",
+    "artScale": "render",
+    "artVideo": "/art/videos/oracle.webm",
+    "artTheme": "linear-gradient(135deg, #0d2147 0%, #1d4ed8 55%, #fde047 100%)",
+    "artIcon": "eye",
+    "quote": "«Ты умрёшь... но не сегодня. Вернись в строй!»",
+    "maxCopies": 1,
+    "laneProfiles": {
+      "top": {
+        "fit": "offrole",
+        "strength": 1,
+        "ability": "none",
+        "roleHint": "Оракл на линии фронта — подарок для врага."
+      },
+      "mid": {
+        "fit": "flex",
+        "strength": 3,
+        "ability": "none",
+        "roleHint": "На миде тратит силу на спасение самого себя."
+      },
+      "bot": {
+        "fit": "native",
+        "strength": 4,
+        "ability": "medic",
+        "roleHint": "Спасает от небытия: воскрешает не-золотого союзника из сброса!",
+        "abilityLabel": "False Promise"
+      }
+    }
+  },
+  {
+    "id": "witch_doctor",
+    "name": "Witch Doctor",
+    "subtitle": "Целитель Древних Ритуалов",
+    "faction": "intelligence",
+    "category": "unit",
+    "isHero": false,
+    "rarity": "rare",
+    "artImage": "/art/heroes/witch_doctor.png",
+    "artScale": "render",
+    "artVideo": "/art/videos/witch_doctor.webm",
+    "artTheme": "linear-gradient(135deg, #27153b 0%, #7e22ce 55%, #4ade80 100%)",
+    "artIcon": "staff",
+    "quote": "«Посмотри, как оно идёт! Тотем лечит лучше любого зелья.»",
+    "maxCopies": 1,
+    "laneProfiles": {
+      "top": {
+        "fit": "offrole",
+        "strength": 2,
+        "ability": "none",
+        "roleHint": "В ближнем бою знахарю не выжить."
+      },
+      "mid": {
+        "fit": "flex",
+        "strength": 4,
+        "ability": "morale",
+        "roleHint": "Прыгающая бочка подбадривает мид.",
+        "abilityLabel": "Paralyzing Cask"
+      },
+      "bot": {
+        "fit": "native",
+        "strength": 4,
+        "ability": "medic",
+        "roleHint": "Мастер вуду в тылу: возвращает павшего союзника на стол!",
+        "abilityLabel": "Voodoo Restoration"
+      }
+    }
+  },
+  {
+    "id": "ogre_magi",
+    "name": "Ogre Magi",
+    "subtitle": "Чистый Скилл и Мультикаст",
+    "faction": "intelligence",
+    "category": "unit",
+    "isHero": false,
+    "rarity": "rare",
+    "artImage": "/art/heroes/ogre_magi.png",
+    "artScale": "render",
+    "artVideo": "/art/videos/ogre_magi.webm",
+    "artTheme": "linear-gradient(135deg, #172554 0%, #2563eb 55%, #ef4444 100%)",
+    "artIcon": "horn",
+    "quote": "«Мы оба думаем, что сейчас выпадет ×4!»",
+    "maxCopies": 1,
+    "laneProfiles": {
+      "top": {
+        "fit": "flex",
+        "strength": 4,
+        "ability": "none",
+        "roleHint": "Толстый лоб держит удары, но без баффа."
+      },
+      "mid": {
+        "fit": "flex",
+        "strength": 4,
+        "ability": "morale",
+        "roleHint": "Огненная поддержка для мидера.",
+        "abilityLabel": "Ignite"
+      },
+      "bot": {
+        "fit": "native",
+        "strength": 5,
+        "ability": "horn_row",
+        "roleHint": "Кровь кипит! Удваивает силу всех не-золотых союзников на BOT!",
+        "abilityLabel": "Bloodlust"
+      }
+    }
+  },
+  {
+    "id": "shadow_shaman",
+    "name": "Shadow Shaman",
+    "subtitle": "Повелитель Змеиных Вардов",
+    "faction": "intelligence",
+    "category": "unit",
+    "isHero": false,
+    "rarity": "rare",
+    "musterGroup": "shaman_wards",
+    "artImage": "/art/heroes/shadow_shaman.png",
+    "artScale": "render",
+    "artVideo": "/art/videos/shadow_shaman.webm",
+    "artTheme": "linear-gradient(135deg, #331c0e 0%, #b45309 55%, #60a5fa 100%)",
+    "artIcon": "ward",
+    "quote": "«Не шевелись — мои змейки уже окружают твою башню.»",
+    "maxCopies": 1,
+    "laneProfiles": {
+      "top": {
+        "fit": "offrole",
+        "strength": 2,
+        "ability": "none",
+        "roleHint": "На передовой сбривается за пару тычек."
+      },
+      "mid": {
+        "fit": "flex",
+        "strength": 4,
+        "ability": "none",
+        "roleHint": "Хорош в миде, но варды ждёт BOT."
+      },
+      "bot": {
+        "fit": "native",
+        "strength": 4,
+        "ability": "muster",
+        "roleHint": "Призывает все Змеиные Варды из колоды и руки на BOT!",
+        "abilityLabel": "Mass Serpent Ward"
+      }
+    }
+  },
+  {
+    "id": "serpent_ward",
+    "name": "Serpent Ward",
+    "subtitle": "Змеиный Тотем Шамана",
+    "faction": "intelligence",
+    "category": "unit",
+    "isHero": false,
+    "rarity": "common",
+    "musterGroup": "shaman_wards",
+    "artImage": "/art/items/serpent_ward.png",
+    "artScale": "icon",
+    "artTheme": "linear-gradient(135deg, #2b1a0c 0%, #ca8a04 55%, #38bdf8 100%)",
+    "artIcon": "ward",
+    "quote": "«Ш-ш-ш... линия заблокирована.»",
+    "maxCopies": 2,
+    "laneProfiles": {
+      "top": {
+        "fit": "offrole",
+        "strength": 2,
+        "ability": "none",
+        "roleHint": "Без поддержки Шамана легко ломается на TOP."
+      },
+      "mid": {
+        "fit": "flex",
+        "strength": 3,
+        "ability": "none",
+        "roleHint": "Небольшая помощь в центре."
+      },
+      "bot": {
+        "fit": "native",
+        "strength": 4,
+        "ability": "muster",
+        "roleHint": "Призывает остальные тотемы и самого Shadow Shaman на BOT!",
+        "abilityLabel": "Serpent Ward"
+      }
+    }
+  },
+  {
+    "id": "lina",
+    "name": "Lina",
+    "subtitle": "Убийца с Огненным Сердцем",
+    "faction": "intelligence",
+    "category": "unit",
+    "isHero": false,
+    "rarity": "common",
+    "artImage": "/art/premium/lina.jpg",
+    "artScale": "portrait",
+    "artTheme": "linear-gradient(135deg, #3b0d0c 0%, #dc2626 55%, #facc15 100%)",
+    "artIcon": "flame",
+    "quote": "«Зажжём этот раунд поярче!»",
+    "maxCopies": 2,
+    "laneProfiles": {
+      "top": {
+        "fit": "offrole",
+        "strength": 3,
+        "ability": "none",
+        "roleHint": "На открытом фланге быстро теряет здоровье."
+      },
+      "mid": {
+        "fit": "native",
+        "strength": 6,
+        "ability": "scorch_row",
+        "roleHint": "Лагуна прямо в цель: уничтожает сильнейшего врага на MID!",
+        "abilityLabel": "Laguna Blade",
+        "abilityThreshold": 10
+      },
+      "bot": {
+        "fit": "flex",
+        "strength": 4,
+        "ability": "none",
+        "roleHint": "Сносный саппорт-нюкер, но без казни."
+      }
+    }
+  },
+  {
+    "id": "zeus",
+    "name": "Zeus",
+    "subtitle": "Властелин Небес",
+    "faction": "intelligence",
+    "category": "unit",
+    "isHero": false,
+    "rarity": "common",
+    "artImage": "/art/premium/zeus.jpg",
+    "artScale": "portrait",
+    "artTheme": "linear-gradient(135deg, #0d2147 0%, #2563eb 55%, #fef08a 100%)",
+    "artIcon": "lightning",
+    "quote": "«От гнева небес не спрячешься даже в тумане войны!»",
+    "maxCopies": 2,
+    "laneProfiles": {
+      "top": {
+        "fit": "offrole",
+        "strength": 2,
+        "ability": "none",
+        "roleHint": "Зевсу на передовой совсем не место."
+      },
+      "mid": {
+        "fit": "native",
+        "strength": 7,
+        "ability": "none",
+        "roleHint": "Чистый магический урон в центре стола."
+      },
+      "bot": {
+        "fit": "flex",
+        "strength": 4,
+        "ability": "morale",
+        "roleHint": "Светит карту и слегка поддерживает союзников.",
+        "abilityLabel": "Nimbus"
+      }
+    }
+  },
+  {
+    "id": "lich",
+    "name": "Lich",
+    "subtitle": "Повелитель Стужи",
+    "faction": "intelligence",
+    "category": "unit",
+    "isHero": false,
+    "rarity": "common",
+    "artImage": "/art/heroes/lich.png",
+    "artScale": "render",
+    "artVideo": "/art/videos/lich.webm",
+    "artTheme": "linear-gradient(135deg, #0c1f3a 0%, #0e7490 55%, #93c5fd 100%)",
+    "artIcon": "ice",
+    "quote": "«Замёрзните, глупцы — и не стойте кучей!»",
+    "maxCopies": 2,
+    "laneProfiles": {
+      "top": {
+        "fit": "offrole",
+        "strength": 2,
+        "ability": "none",
+        "roleHint": "Холодная косточка на передовой ломается мигом."
+      },
+      "mid": {
+        "fit": "flex",
+        "strength": 4,
+        "ability": "none",
+        "roleHint": "Замедляет врагов, но не выигрывает мид."
+      },
+      "bot": {
+        "fit": "native",
+        "strength": 5,
+        "ability": "morale_2",
+        "roleHint": "Морозный щит: +2 силы всем остальным союзникам на BOT!",
+        "abilityLabel": "Frost Shield"
+      }
+    }
+  },
+  {
+    "id": "enigma",
+    "name": "Enigma",
+    "subtitle": "Поглотитель Миров",
+    "faction": "universal",
+    "category": "unit",
+    "isHero": true,
+    "rarity": "legendary",
+    "artImage": "/art/premium/enigma.jpg",
+    "artScale": "portrait",
+    "artTheme": "linear-gradient(135deg, #120b2e 0%, #581c87 55%, #c084fc 100%)",
+    "artIcon": "portal",
+    "quote": "«Даже свет не сбежит из моей сингулярности.»",
+    "maxCopies": 1,
+    "laneProfiles": {
+      "top": {
+        "fit": "flex",
+        "strength": 6,
+        "ability": "none",
+        "roleHint": "Давит передовую эйдолонами и держит темп."
+      },
+      "mid": {
+        "fit": "native",
+        "strength": 10,
+        "ability": "scorch_row",
+        "roleHint": "Чёрная дыра! Поглощает сильнейшего врага на MID.",
+        "abilityLabel": "Black Hole",
+        "abilityThreshold": 10
+      },
+      "bot": {
+        "fit": "native",
+        "strength": 7,
+        "ability": "morale_2",
+        "roleHint": "Рой эйдолонов на BOT: +2 силы всем остальным союзникам!",
+        "abilityLabel": "Eidolon Swarm"
+      }
+    }
+  },
+  {
+    "id": "void_spirit",
+    "name": "Void Spirit",
+    "subtitle": "Странник Небытия",
+    "faction": "universal",
+    "category": "unit",
+    "isHero": true,
+    "rarity": "legendary",
+    "artImage": "/art/premium/void_spirit.jpg",
+    "artScale": "portrait",
+    "artTheme": "linear-gradient(135deg, #1f0d3b 0%, #7e22ce 55%, #e879f9 100%)",
+    "artIcon": "orb",
+    "quote": "«Всякая линия лишь шаг на моём пути сквозь грань.»",
+    "maxCopies": 1,
+    "laneProfiles": {
+      "top": {
+        "fit": "native",
+        "strength": 7,
+        "ability": "none",
+        "roleHint": "Гибкий боец: уверенно врывается на передовую."
+      },
+      "mid": {
+        "fit": "native",
+        "strength": 10,
+        "ability": "scorch_row",
+        "roleHint": "Астральный шаг: рассекает сильнейшую цель на MID!",
+        "abilityLabel": "Astral Step",
+        "abilityThreshold": 10
+      },
+      "bot": {
+        "fit": "flex",
+        "strength": 5,
+        "ability": "morale",
+        "roleHint": "Легко смещается в тыл, усиливая союзников.",
+        "abilityLabel": "Resonant Pulse"
+      }
+    }
+  },
+  {
+    "id": "dazzle",
+    "name": "Dazzle",
+    "subtitle": "Жрец Тёмного Света",
+    "faction": "universal",
+    "category": "unit",
+    "isHero": false,
+    "rarity": "epic",
+    "artImage": "/art/heroes/dazzle.png",
+    "artScale": "render",
+    "artVideo": "/art/videos/dazzle.webm",
+    "artTheme": "linear-gradient(135deg, #2b0f36 0%, #a21caf 55%, #f472b6 100%)",
+    "artIcon": "heart",
+    "quote": "«Один крест решает, кому сегодня рано умирать.»",
+    "maxCopies": 1,
+    "laneProfiles": {
+      "top": {
+        "fit": "flex",
+        "strength": 3,
+        "ability": "none",
+        "roleHint": "Слабоват спереди, зато не даёт себя легко добить."
+      },
+      "mid": {
+        "fit": "native",
+        "strength": 5,
+        "ability": "morale",
+        "roleHint": "Коронованный мид-Даззл: усиливает весь ряд!",
+        "abilityLabel": "Bad Juju"
+      },
+      "bot": {
+        "fit": "native",
+        "strength": 5,
+        "ability": "medic",
+        "roleHint": "Спасает павших: воскрешает не-золотого союзника из сброса!",
+        "abilityLabel": "Shallow Grave"
+      }
+    }
+  },
+  {
+    "id": "abaddon",
+    "name": "Abaddon",
+    "subtitle": "Владыка Аверно",
+    "faction": "universal",
+    "category": "unit",
+    "isHero": false,
+    "rarity": "epic",
+    "artImage": "/art/heroes/abaddon.png",
+    "artScale": "render",
+    "artVideo": "/art/videos/abaddon.webm",
+    "artTheme": "linear-gradient(135deg, #0b1f2e 0%, #1e3a8a 55%, #a855f7 100%)",
+    "artIcon": "shield",
+    "quote": "«Твоя смерть лишь продлевает мою службу.»",
+    "maxCopies": 1,
+    "laneProfiles": {
+      "top": {
+        "fit": "native",
+        "strength": 6,
+        "ability": "aegis_self",
+        "roleHint": "Хардлайнер со щитом: переживает первую гибель благодаря ульте!",
+        "abilityLabel": "Borrowed Time"
+      },
+      "mid": {
+        "fit": "flex",
+        "strength": 5,
+        "ability": "morale",
+        "roleHint": "Аура Аверно поддерживает центральный ряд.",
+        "abilityLabel": "Curse of Avernus"
+      },
+      "bot": {
+        "fit": "native",
+        "strength": 4,
+        "ability": "medic",
+        "roleHint": "В роли саппорта снимает смерть и воскрешает союзника!",
+        "abilityLabel": "Aphotic Shield"
+      }
+    }
+  },
+  {
+    "id": "phoenix",
+    "name": "Phoenix",
+    "subtitle": "Пламя Возрождения",
+    "faction": "universal",
+    "category": "unit",
+    "isHero": false,
+    "rarity": "rare",
+    "artImage": "/art/heroes/phoenix.png",
+    "artScale": "render",
+    "artVideo": "/art/videos/phoenix.webm",
+    "artTheme": "linear-gradient(135deg, #3b120e 0%, #ea580c 55%, #facc15 100%)",
+    "artIcon": "sun",
+    "quote": "«Я сгорю дотла — и вновь взойду над ареной.»",
+    "maxCopies": 1,
+    "laneProfiles": {
+      "top": {
+        "fit": "flex",
+        "strength": 5,
+        "ability": "none",
+        "roleHint": "Хорош спереди, но яйцо лучше прятать."
+      },
+      "mid": {
+        "fit": "native",
+        "strength": 6,
+        "ability": "aegis_self",
+        "roleHint": "Сверхновая! Переживает первую гибель на линии MID.",
+        "abilityLabel": "Supernova"
+      },
+      "bot": {
+        "fit": "native",
+        "strength": 5,
+        "ability": "morale",
+        "roleHint": "Освещает тылы солнечным лучом (+1 к ряду).",
+        "abilityLabel": "Sun Ray"
+      }
+    }
+  },
+  {
+    "id": "magnus",
+    "name": "Magnus",
+    "subtitle": "Рог Войны",
+    "faction": "universal",
+    "category": "unit",
+    "isHero": false,
+    "rarity": "epic",
+    "artImage": "/art/heroes/magnus.png",
+    "artScale": "render",
+    "artVideo": "/art/videos/magnus.webm",
+    "artTheme": "linear-gradient(135deg, #1b1733 0%, #4338ca 55%, #38bdf8 100%)",
+    "artIcon": "horn",
+    "quote": "«Держитесь вместе — я отвезу вас к победе!»",
+    "maxCopies": 1,
+    "laneProfiles": {
+      "top": {
+        "fit": "native",
+        "strength": 6,
+        "ability": "morale",
+        "roleHint": "Идеальный инициатор: усиливает союзников на TOP.",
+        "abilityLabel": "Reverse Polarity"
+      },
+      "mid": {
+        "fit": "native",
+        "strength": 5,
+        "ability": "horn_row",
+        "roleHint": "Empower на весь мид: удваивает силу не-золотых союзников MID!",
+        "abilityLabel": "Empower"
+      },
+      "bot": {
+        "fit": "flex",
+        "strength": 4,
+        "ability": "none",
+        "roleHint": "В тылу лишь прикрывает отступление."
+      }
+    }
+  },
+  {
+    "id": "nyx_assassin",
+    "name": "Nyx Assassin",
+    "subtitle": "Клинок Улья",
+    "faction": "universal",
+    "category": "unit",
+    "isHero": false,
+    "rarity": "rare",
+    "artImage": "/art/heroes/nyx_assassin.png",
+    "artScale": "render",
+    "artVideo": "/art/videos/nyx_assassin.webm",
+    "artTheme": "linear-gradient(135deg, #1d0c3b 0%, #5b21b6 55%, #f43f5e 100%)",
+    "artIcon": "spider",
+    "quote": "«Никс, Никс, Никс... и ваша колода уже моя.»",
+    "maxCopies": 1,
+    "laneProfiles": {
+      "top": {
+        "fit": "native",
+        "strength": 5,
+        "ability": "spy",
+        "roleHint": "Вендетта в тыл: даёт врагу 5 силы и приносит +2 карты!",
+        "abilityLabel": "Vendetta",
+        "abilityValue": 2
+      },
+      "mid": {
+        "fit": "flex",
+        "strength": 6,
+        "ability": "spy",
+        "roleHint": "В миде его сложнее не заметить: лишь 1 карта.",
+        "abilityLabel": "Impale",
+        "abilityValue": 1
+      },
+      "bot": {
+        "fit": "flex",
+        "strength": 7,
+        "ability": "spy",
+        "roleHint": "Раскрыли под вардами на BOT: враг получает 7 силы за 1 карту.",
+        "abilityLabel": "Spiked Carapace",
+        "abilityValue": 1
+      }
+    }
+  },
+  {
+    "id": "broodmother",
+    "name": "Broodmother",
+    "subtitle": "Королева Паутины",
+    "faction": "universal",
+    "category": "unit",
+    "isHero": false,
+    "rarity": "rare",
+    "musterGroup": "brood_swarm",
+    "artImage": "/art/heroes/broodmother.png",
+    "artScale": "render",
+    "artVideo": "/art/videos/broodmother.webm",
+    "artTheme": "linear-gradient(135deg, #1f0e1c 0%, #6b21a8 55%, #ef4444 100%)",
+    "artIcon": "spider",
+    "quote": "«Мои детки всегда голодны. И они уже здесь.»",
+    "maxCopies": 3,
+    "laneProfiles": {
+      "top": {
+        "fit": "native",
+        "strength": 4,
+        "ability": "muster",
+        "roleHint": "Плетёт паутину на TOP: зовёт всех своих копий!",
+        "abilityLabel": "Spin Web"
+      },
+      "mid": {
+        "fit": "native",
+        "strength": 4,
+        "ability": "muster",
+        "roleHint": "Рой на MID: призывает весь выводок на центральную линию!",
+        "abilityLabel": "Spawn Spiderlings"
+      },
+      "bot": {
+        "fit": "flex",
+        "strength": 2,
+        "ability": "none",
+        "roleHint": "Паутина на боте быстро рвётся."
+      }
+    }
+  },
+  {
+    "id": "lycan",
+    "name": "Lycan",
+    "subtitle": "Вожак Стаи",
+    "faction": "universal",
+    "category": "unit",
+    "isHero": false,
+    "rarity": "rare",
+    "musterGroup": "lycan_pack",
+    "artImage": "/art/heroes/lycan.png",
+    "artScale": "render",
+    "artVideo": "/art/videos/lycan.webm",
+    "artTheme": "linear-gradient(135deg, #2b1510 0%, #991b1b 55%, #a855f7 100%)",
+    "artIcon": "wolf",
+    "quote": "«Волки не знают пощады. Стая бежит вместе!»",
+    "maxCopies": 3,
+    "laneProfiles": {
+      "top": {
+        "fit": "native",
+        "strength": 4,
+        "ability": "muster",
+        "roleHint": "Стая сносит вышки: зовёт всех остальных Lycan на TOP!",
+        "abilityLabel": "Summon Wolves"
+      },
+      "mid": {
+        "fit": "flex",
+        "strength": 3,
+        "ability": "muster",
+        "roleHint": "Сработает и на миде, но волки мельче.",
+        "abilityLabel": "Howl"
+      },
+      "bot": {
+        "fit": "flex",
+        "strength": 2,
+        "ability": "none",
+        "roleHint": "Тыл слишком спокоен для ночной охоты."
+      }
+    }
+  },
+  {
+    "id": "windranger",
+    "name": "Windranger",
+    "subtitle": "Покровительница Ветров",
+    "faction": "universal",
+    "category": "unit",
+    "isHero": false,
+    "rarity": "rare",
+    "bondGroup": "wind_focus",
+    "artImage": "/art/heroes/windranger.png",
+    "artScale": "render",
+    "artVideo": "/art/videos/windranger.webm",
+    "artTheme": "linear-gradient(135deg, #0d2e1b 0%, #16a34a 55%, #c084fc 100%)",
+    "artIcon": "bow",
+    "quote": "«Ветер на моей стороне — и две стрелы всегда бьют больнее.»",
+    "maxCopies": 2,
+    "laneProfiles": {
+      "top": {
+        "fit": "flex",
+        "strength": 4,
+        "ability": "none",
+        "roleHint": "Свободно стоит на фланге, но без связки."
+      },
+      "mid": {
+        "fit": "native",
+        "strength": 5,
+        "ability": "tight_bond",
+        "roleHint": "Связка стрелков: две копии на MID удваивают силу!",
+        "abilityLabel": "Focus Fire"
+      },
+      "bot": {
+        "fit": "native",
+        "strength": 5,
+        "ability": "tight_bond",
+        "roleHint": "Ветряная связка работает и на BOT!",
+        "abilityLabel": "Powershot"
+      }
+    }
+  },
+  {
+    "id": "chen",
+    "name": "Chen",
+    "subtitle": "Рыцарь Верующих",
+    "faction": "universal",
+    "category": "unit",
+    "isHero": false,
+    "rarity": "rare",
+    "artImage": "/art/heroes/chen.png",
+    "artScale": "render",
+    "artVideo": "/art/videos/chen.webm",
+    "artTheme": "linear-gradient(135deg, #272b12 0%, #65a30d 55%, #fef08a 100%)",
+    "artIcon": "heart",
+    "quote": "«Нет зверя, который не склонился бы перед истинной верой.»",
+    "maxCopies": 1,
+    "laneProfiles": {
+      "top": {
+        "fit": "flex",
+        "strength": 4,
+        "ability": "none",
+        "roleHint": "Приводит крипов, но без ключевого чуда."
+      },
+      "mid": {
+        "fit": "native",
+        "strength": 5,
+        "ability": "morale",
+        "roleHint": "На миде ведёт отряд за собой (+1 к ряду).",
+        "abilityLabel": "Holy Persuasion"
+      },
+      "bot": {
+        "fit": "native",
+        "strength": 4,
+        "ability": "medic",
+        "roleHint": "Длань Господа! Воскрешает не-золотого союзника из сброса.",
+        "abilityLabel": "Hand of God"
+      }
+    }
+  },
+  {
+    "id": "mirana",
+    "name": "Mirana",
+    "subtitle": "Жрица Луны",
+    "faction": "universal",
+    "category": "unit",
+    "isHero": false,
+    "rarity": "common",
+    "artImage": "/art/heroes/mirana.png",
+    "artScale": "render",
+    "artVideo": "/art/videos/mirana.webm",
+    "artTheme": "linear-gradient(135deg, #171538 0%, #4f46e5 55%, #e2e8f0 100%)",
+    "artIcon": "moon",
+    "quote": "«Луна осветит даже самую слепую стрелу.»",
+    "maxCopies": 2,
+    "laneProfiles": {
+      "top": {
+        "fit": "native",
+        "strength": 6,
+        "ability": "none",
+        "roleHint": "Гибкая охотница: уверенный темп на TOP."
+      },
+      "mid": {
+        "fit": "native",
+        "strength": 6,
+        "ability": "morale",
+        "roleHint": "Звёздный шторм на MID усиливает весь ряд!",
+        "abilityLabel": "Starstorm"
+      },
+      "bot": {
+        "fit": "flex",
+        "strength": 4,
+        "ability": "none",
+        "roleHint": "Сгодится и как четвёрка с невидимостью."
+      }
+    }
+  },
+  {
+    "id": "beastmaster",
+    "name": "Beastmaster",
+    "subtitle": "Повелитель Зверей",
+    "faction": "universal",
+    "category": "unit",
+    "isHero": false,
+    "rarity": "common",
+    "artImage": "/art/heroes/beastmaster.png",
+    "artScale": "render",
+    "artVideo": "/art/videos/beastmaster.webm",
+    "artTheme": "linear-gradient(135deg, #2b1d12 0%, #92400e 55%, #a855f7 100%)",
+    "artIcon": "wolf",
+    "quote": "«Стая слышит мой зов с любого края карты.»",
+    "maxCopies": 2,
+    "laneProfiles": {
+      "top": {
+        "fit": "native",
+        "strength": 6,
+        "ability": "morale",
+        "roleHint": "Даёт темп и атаку всей передовой.",
+        "abilityLabel": "Call of the Wild"
+      },
+      "mid": {
+        "fit": "flex",
+        "strength": 5,
+        "ability": "none",
+        "roleHint": "Топоры летят точно, но без ауры."
+      },
+      "bot": {
+        "fit": "native",
+        "strength": 5,
+        "ability": "morale_2",
+        "roleHint": "Внутренний зверь! +2 силы всем остальным союзникам на BOT.",
+        "abilityLabel": "Inner Beast"
+      }
+    }
+  },
+  {
+    "id": "dark_seer",
+    "name": "Dark Seer",
+    "subtitle": "Стратег Иного Мира",
+    "faction": "universal",
+    "category": "unit",
+    "isHero": false,
+    "rarity": "common",
+    "artImage": "/art/heroes/dark_seer.png",
+    "artScale": "render",
+    "artVideo": "/art/videos/dark_seer.webm",
+    "artTheme": "linear-gradient(135deg, #1b0e38 0%, #7e22ce 55%, #38bdf8 100%)",
+    "artIcon": "portal",
+    "quote": "«Хорошая тактика важнее острого клинка.»",
+    "maxCopies": 2,
+    "laneProfiles": {
+      "top": {
+        "fit": "native",
+        "strength": 5,
+        "ability": "morale",
+        "roleHint": "Укрепляет передовую щитом и стяжкой.",
+        "abilityLabel": "Ion Shell"
+      },
+      "mid": {
+        "fit": "flex",
+        "strength": 4,
+        "ability": "none",
+        "roleHint": "На миде играет от осторожной защиты."
+      },
+      "bot": {
+        "fit": "native",
+        "strength": 5,
+        "ability": "horn_row",
+        "roleHint": "Surge! Ускоряет и удваивает силу союзников на BOT как рог.",
+        "abilityLabel": "Surge"
+      }
+    }
+  },
+  {
+    "id": "pangolier",
+    "name": "Pangolier",
+    "subtitle": "Джентльмен-Авантюрист",
+    "faction": "universal",
+    "category": "unit",
+    "isHero": false,
+    "rarity": "common",
+    "artImage": "/art/heroes/pangolier.png",
+    "artScale": "render",
+    "artVideo": "/art/videos/pangolier.webm",
+    "artTheme": "linear-gradient(135deg, #3b1c0e 0%, #c2410c 55%, #c084fc 100%)",
+    "artIcon": "feather",
+    "quote": "«Бой — это лишь танец с изящной шпагой!»",
+    "maxCopies": 2,
+    "laneProfiles": {
+      "top": {
+        "fit": "native",
+        "strength": 6,
+        "ability": "none",
+        "roleHint": "Врывается на передовую с шиком и броней."
+      },
+      "mid": {
+        "fit": "native",
+        "strength": 6,
+        "ability": "none",
+        "roleHint": "Стоит в миде так же уверенно, как на TOP."
+      },
+      "bot": {
+        "fit": "flex",
+        "strength": 4,
+        "ability": "morale",
+        "roleHint": "Заглянул в тыл, чтобы подбодрить команду.",
+        "abilityLabel": "Swashbuckle"
+      }
+    }
+  },
+  {
+    "id": "marci",
+    "name": "Marci",
+    "subtitle": "Верная Спутница",
+    "faction": "universal",
+    "category": "unit",
+    "isHero": false,
+    "rarity": "common",
+    "artImage": "/art/heroes/marci.png",
+    "artScale": "render",
+    "artVideo": "/art/videos/marci.webm",
+    "artTheme": "linear-gradient(135deg, #2d1d12 0%, #b45309 55%, #d8b4fe 100%)",
+    "artIcon": "heart",
+    "quote": "«*Решительный свист*»",
+    "maxCopies": 2,
+    "laneProfiles": {
+      "top": {
+        "fit": "native",
+        "strength": 7,
+        "ability": "none",
+        "roleHint": "Неожиданная мощь в кулаках: держит передовую!"
+      },
+      "mid": {
+        "fit": "flex",
+        "strength": 5,
+        "ability": "morale",
+        "roleHint": "Прыгает в центр и усиливает союзника.",
+        "abilityLabel": "Rebound"
+      },
+      "bot": {
+        "fit": "native",
+        "strength": 5,
+        "ability": "morale",
+        "roleHint": "Надёжно защищает керри и даёт +1 всему тылу.",
+        "abilityLabel": "Sidekick"
+      }
+    }
+  },
+  {
+    "id": "roshan",
+    "name": "Roshan",
+    "subtitle": "Бессмертный Владыка Логова",
+    "faction": "neutral",
+    "category": "unit",
+    "isHero": true,
+    "rarity": "legendary",
+    "artImage": "/art/items/roshan.png",
+    "artScale": "icon",
+    "artTheme": "linear-gradient(135deg, #2b130e 0%, #7f1d1d 50%, #f59e0b 100%)",
+    "artIcon": "crown",
+    "quote": "«Один на все линии. Несокрушим. Бессмертен.»",
+    "maxCopies": 1,
+    "laneProfiles": {
+      "top": {
+        "fit": "native",
+        "strength": 15,
+        "ability": "none",
+        "roleHint": "Золотой титан: 15 силы, неуязвим к погоде, Scorch и артефактам!"
+      },
+      "mid": {
+        "fit": "native",
+        "strength": 15,
+        "ability": "none",
+        "roleHint": "Золотой титан: 15 силы, неуязвим к погоде, Scorch и артефактам!"
+      },
+      "bot": {
+        "fit": "native",
+        "strength": 15,
+        "ability": "none",
+        "roleHint": "Золотой титан: 15 силы, неуязвим к погоде, Scorch и артефактам!"
+      }
+    }
+  },
+  {
+    "id": "tormentor",
+    "name": "Tormentor",
+    "subtitle": "Осколок Древнего Обелиска",
+    "faction": "neutral",
+    "category": "unit",
+    "isHero": true,
+    "rarity": "epic",
+    "artImage": "/art/items/tormentor.png",
+    "artScale": "icon",
+    "artTheme": "linear-gradient(135deg, #102a38 0%, #0369a1 50%, #e879f9 100%)",
+    "artIcon": "gem",
+    "quote": "«Прикоснитесь — и получите осколок чистой мощи.»",
+    "maxCopies": 1,
+    "laneProfiles": {
+      "top": {
+        "fit": "native",
+        "strength": 7,
+        "ability": "morale",
+        "roleHint": "Золотой артефакт-страж: 7 силы и +1 остальным союзникам на TOP!",
+        "abilityLabel": "Reflective Aura"
+      },
+      "mid": {
+        "fit": "native",
+        "strength": 7,
+        "ability": "morale",
+        "roleHint": "Золотой артефакт-страж: 7 силы и +1 остальным союзникам на MID!",
+        "abilityLabel": "Reflective Aura"
+      },
+      "bot": {
+        "fit": "native",
+        "strength": 7,
+        "ability": "morale",
+        "roleHint": "Золотой артефакт-страж: 7 силы и +1 остальным союзникам на BOT!",
+        "abilityLabel": "Reflective Aura"
+      }
+    }
+  },
+  {
+    "id": "divine_rapier",
+    "name": "Divine Rapier",
+    "subtitle": "Священная Рапира",
+    "faction": "neutral",
+    "category": "special",
+    "isHero": false,
+    "rarity": "legendary",
+    "artImage": "/art/items/divine_rapier.png",
+    "artScale": "icon",
+    "artTheme": "linear-gradient(135deg, #3b2a08 0%, #ca8a04 55%, #fef08a 100%)",
+    "artIcon": "sword",
+    "quote": "«Абсолютная мощь — до первой ошибки.»",
+    "specialAbility": "artifact_rapier",
+    "specialDescription": "Экипирует +10 силы не-золотому союзнику. При поражении в раунде Рапира переходит в руку победителю!",
+    "maxCopies": 2
+  },
+  {
+    "id": "black_king_bar",
+    "name": "Black King Bar",
+    "subtitle": "Посох Неуязвимости",
+    "faction": "neutral",
+    "category": "special",
+    "isHero": false,
+    "rarity": "epic",
+    "artImage": "/art/items/black_king_bar.png",
+    "artScale": "icon",
+    "artTheme": "linear-gradient(135deg, #33210b 0%, #d97706 55%, #fde047 100%)",
+    "artIcon": "shield",
+    "quote": "«На мгновение даже боги не вправе тебя коснуться.»",
+    "specialAbility": "artifact_bkb",
+    "specialDescription": "Дарует не-золотому союзнику +2 силы и неуязвимость к погоде и Culling Blade (Scorch) на этот раунд.",
+    "maxCopies": 2
+  },
+  {
+    "id": "aegis_immortal",
+    "name": "Aegis of the Immortal",
+    "subtitle": "Эгида Бессмертия",
+    "faction": "neutral",
+    "category": "special",
+    "isHero": false,
+    "rarity": "legendary",
+    "artImage": "/art/items/aegis_immortal.png",
+    "artScale": "icon",
+    "artTheme": "linear-gradient(135deg, #2b1d0d 0%, #a16207 55%, #34d399 100%)",
+    "artIcon": "ring",
+    "quote": "«Пока Эгида сияет — смерть подождёт.»",
+    "specialAbility": "artifact_aegis",
+    "specialDescription": "Сохраняет не-золотого союзника на поле боя при переходе в следующий раунд.",
+    "maxCopies": 2
+  },
+  {
+    "id": "blink_dagger",
+    "name": "Blink Dagger",
+    "subtitle": "Кинжал Прыжка (Чучело)",
+    "faction": "neutral",
+    "category": "special",
+    "isHero": false,
+    "rarity": "rare",
+    "artImage": "/art/items/blink_dagger.png",
+    "artScale": "icon",
+    "artTheme": "linear-gradient(135deg, #0d2638 0%, #0284c7 55%, #67e8f9 100%)",
+    "artIcon": "dagger",
+    "quote": "«Одно мгновение — и ты уже совсем в другом месте.»",
+    "specialAbility": "decoy",
+    "specialDescription": "Возвращает не-золотого союзника со стола в руку (отлично для шпионов и медиков!).",
+    "maxCopies": 3
+  },
+  {
+    "id": "refresher_orb",
+    "name": "Refresher Orb",
+    "subtitle": "Сфера Перезарядки",
+    "faction": "neutral",
+    "category": "special",
+    "isHero": false,
+    "rarity": "legendary",
+    "artImage": "/art/items/refresher_orb.png",
+    "artScale": "icon",
+    "artTheme": "linear-gradient(135deg, #0d2e22 0%, #16a34a 55%, #fef08a 100%)",
+    "artIcon": "orb",
+    "quote": "«Хорошее заклинание стоит повторить дважды.»",
+    "specialAbility": "artifact_refresher",
+    "specialDescription": "Восстанавливает способность вашего лидера, позволяя применить её повторно!",
+    "maxCopies": 1
+  },
+  {
+    "id": "culling_blade_spell",
+    "name": "Culling Blade",
+    "subtitle": "Казнь (Глобальный Scorch)",
+    "faction": "neutral",
+    "category": "special",
+    "isHero": false,
+    "rarity": "epic",
+    "artImage": "/art/items/culling_blade_spell.png",
+    "artScale": "icon",
+    "artTheme": "linear-gradient(135deg, #3b0d0c 0%, #dc2626 55%, #fb923c 100%)",
+    "artIcon": "axe",
+    "quote": "«Никакой пощады самым сильным — даже своим!»",
+    "specialAbility": "scorch_global",
+    "specialDescription": "Уничтожает сильнейший(ие) не-золотой отряд(ы) на всём столе (обеих сторон).",
+    "maxCopies": 2
+  },
+  {
+    "id": "bloodlust_horn",
+    "name": "Drums of Endurance",
+    "subtitle": "Барабаны Битвы (Рог)",
+    "faction": "neutral",
+    "category": "special",
+    "isHero": false,
+    "rarity": "rare",
+    "artImage": "/art/items/bloodlust_horn.png",
+    "artScale": "icon",
+    "artTheme": "linear-gradient(135deg, #33190f 0%, #c2410c 55%, #facc15 100%)",
+    "artIcon": "horn",
+    "quote": "«Бейте громче — сегодня не проиграет никто!»",
+    "specialAbility": "horn_slot",
+    "specialDescription": "Ставит боевой рог на выбранную вашу линию, удваивая силу не-золотых союзников.",
+    "maxCopies": 3
+  },
+  {
+    "id": "freezing_field",
+    "name": "Freezing Field",
+    "subtitle": "Ледяная Буря на TOP",
+    "faction": "neutral",
+    "category": "weather",
+    "isHero": false,
+    "rarity": "common",
+    "artImage": "/art/items/freezing_field.png",
+    "artScale": "icon",
+    "artTheme": "linear-gradient(135deg, #0c2240 0%, #0284c7 55%, #e0f2fe 100%)",
+    "artIcon": "ice",
+    "quote": "«Метель накрыла передовую — клинки примерзли к рукам.»",
+    "specialAbility": "weather_top",
+    "specialDescription": "Погода: снижает силу всех не-золотых отрядов на линии TOP обеих сторон до 1.",
+    "maxCopies": 3
+  },
+  {
+    "id": "smoke_screen",
+    "name": "Smoke Screen",
+    "subtitle": "Дымовая Завеса на MID",
+    "faction": "neutral",
+    "category": "weather",
+    "isHero": false,
+    "rarity": "common",
+    "artImage": "/art/items/smoke_screen.png",
+    "artScale": "icon",
+    "artTheme": "linear-gradient(135deg, #1b1730 0%, #4c1d95 55%, #9ca3af 100%)",
+    "artIcon": "cloud",
+    "quote": "«В центре поля не видно даже собственной руки.»",
+    "specialAbility": "weather_mid",
+    "specialDescription": "Погода: снижает силу всех не-золотых отрядов на линии MID обеих сторон до 1.",
+    "maxCopies": 3
+  },
+  {
+    "id": "ravage_weather",
+    "name": "Tidal Ravage",
+    "subtitle": "Цунами на BOT",
+    "faction": "neutral",
+    "category": "weather",
+    "isHero": false,
+    "rarity": "common",
+    "artImage": "/art/items/ravage_weather.png",
+    "artScale": "icon",
+    "artTheme": "linear-gradient(135deg, #082936 0%, #0f766e 55%, #38bdf8 100%)",
+    "artIcon": "droplet",
+    "quote": "«Штормовая волна сметает всё, что стояло за спинами керри.»",
+    "specialAbility": "weather_bot",
+    "specialDescription": "Погода: снижает силу всех не-золотых отрядов на линии BOT обеих сторон до 1.",
+    "maxCopies": 3
+  },
+  {
+    "id": "guardian_greaves",
+    "name": "Guardian Greaves",
+    "subtitle": "Очищение Погоды",
+    "faction": "neutral",
+    "category": "weather",
+    "isHero": false,
+    "rarity": "rare",
+    "artImage": "/art/items/guardian_greaves.png",
+    "artScale": "icon",
+    "artTheme": "linear-gradient(135deg, #142b1c 0%, #15803d 55%, #fef08a 100%)",
+    "artIcon": "sun",
+    "quote": "«Один звон сапог — и над битвой снова ясное небо.»",
+    "specialAbility": "clear_weather",
+    "specialDescription": "Снимает все погодные эффекты со всех линий поля боя.",
+    "maxCopies": 3
+  }
+]

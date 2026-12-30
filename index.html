@@ -1,0 +1,619 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8">
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="apple-mobile-web-app-title" content="unity">
+    <meta name="format-detection" content="telephone=no">
+    <meta name="theme-color" content="#140E0A">
+    <title>unity</title>
+    <style>
+      :root {
+        --oak-deep: #0b0705;
+        --oak-dark: #140e0a;
+        --oak-mid: #281910;
+        --oak-warm: #3c2517;
+        --gold-bright: #f0ca72;
+        --gold-mid: #c9963b;
+        --gold-deep: #7f591f;
+        --parchment: #e9d9b7;
+        --muted: #b59d78;
+        --crimson: #7e221b;
+        --crimson-bg: rgba(42, 12, 10, 0.96);
+        --amber-bg: rgba(44, 29, 12, 0.95);
+      }
+
+      * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+        -webkit-touch-callout: none;
+        -webkit-user-select: none;
+        user-select: none;
+        -webkit-tap-highlight-color: transparent;
+      }
+
+      html,
+      body {
+        width: 100%;
+        height: 100%;
+        overflow: hidden;
+        background-color: var(--oak-dark);
+        color: var(--parchment);
+        font-family: Georgia, "Times New Roman", "Palatino Linotype", serif;
+        touch-action: none;
+        overscroll-behavior: none;
+        position: fixed;
+        inset: 0;
+      }
+
+      #unity-container {
+        position: fixed;
+        inset: 0;
+        width: 100vw;
+        height: 100vh;
+        width: 100dvw;
+        height: 100dvh;
+        background: var(--oak-dark);
+        overflow: hidden;
+      }
+
+      #unity-canvas {
+        display: block;
+        width: 100%;
+        height: 100%;
+        background: var(--oak-dark);
+        touch-action: none;
+        outline: none;
+      }
+
+      /* Witcher 3 walnut-oak & molten-gold loading overlay */
+      #loading-overlay {
+        position: fixed;
+        inset: 0;
+        z-index: 20;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        padding:
+          max(24px, env(safe-area-inset-top))
+          max(24px, env(safe-area-inset-right))
+          max(24px, env(safe-area-inset-bottom))
+          max(24px, env(safe-area-inset-left));
+        background:
+          radial-gradient(ellipse at 50% 42%, rgba(92, 57, 29, 0.42) 0%, rgba(28, 17, 11, 0.88) 54%, rgba(10, 7, 5, 0.99) 100%),
+          repeating-linear-gradient(
+            90deg,
+            rgba(255, 214, 150, 0.015) 0px,
+            rgba(255, 214, 150, 0.015) 2px,
+            transparent 2px,
+            transparent 14px
+          ),
+          repeating-linear-gradient(
+            180deg,
+            rgba(0, 0, 0, 0.24) 0px,
+            rgba(0, 0, 0, 0.24) 1px,
+            rgba(58, 36, 20, 0.14) 2px,
+            rgba(20, 14, 10, 0.22) 28px
+          ),
+          var(--oak-dark);
+        transition: opacity 0.65s cubic-bezier(0.22, 1, 0.36, 1), visibility 0.65s ease;
+      }
+
+      #loading-overlay.is-hidden {
+        opacity: 0;
+        visibility: hidden;
+        pointer-events: none;
+      }
+
+      .loader-frame {
+        position: relative;
+        width: min(500px, 100%);
+        padding: 36px 28px 32px;
+        text-align: center;
+        border: 1px solid rgba(201, 150, 59, 0.42);
+        border-radius: 10px;
+        background:
+          linear-gradient(180deg, rgba(48, 30, 18, 0.88) 0%, rgba(22, 14, 10, 0.94) 100%);
+        box-shadow:
+          0 24px 64px rgba(0, 0, 0, 0.78),
+          inset 0 1px 0 rgba(240, 202, 114, 0.28),
+          inset 0 0 36px rgba(0, 0, 0, 0.65);
+      }
+
+      .loader-frame::before,
+      .loader-frame::after {
+        content: "";
+        position: absolute;
+        left: 16px;
+        right: 16px;
+        height: 1px;
+        background: linear-gradient(90deg, transparent, rgba(240, 202, 114, 0.55), transparent);
+      }
+
+      .loader-frame::before {
+        top: 10px;
+      }
+
+      .loader-frame::after {
+        bottom: 10px;
+      }
+
+      .crest {
+        width: 58px;
+        height: 58px;
+        margin: 0 auto 16px;
+        position: relative;
+        display: grid;
+        place-items: center;
+      }
+
+      .crest-ring {
+        position: absolute;
+        inset: 0;
+        border-radius: 50%;
+        border: 2px solid rgba(201, 150, 59, 0.55);
+        box-shadow:
+          0 0 18px rgba(201, 150, 59, 0.25),
+          inset 0 0 12px rgba(240, 202, 114, 0.2);
+        animation: crestPulse 2.8s ease-in-out infinite;
+      }
+
+      .crest-diamond {
+        width: 24px;
+        height: 24px;
+        transform: rotate(45deg);
+        border: 2px solid var(--gold-bright);
+        background: linear-gradient(135deg, rgba(240, 202, 114, 0.85) 0%, rgba(127, 89, 31, 0.45) 100%);
+        box-shadow: 0 0 14px rgba(240, 202, 114, 0.45);
+      }
+
+      @keyframes crestPulse {
+        0%, 100% { transform: scale(1); opacity: 0.78; }
+        50% { transform: scale(1.07); opacity: 1; }
+      }
+
+      .game-title {
+        font-size: clamp(24px, 6.2vw, 36px);
+        font-weight: 700;
+        letter-spacing: 0.14em;
+        line-height: 1.18;
+        margin-bottom: 8px;
+        background: linear-gradient(180deg, #fae2a3 0%, #e4b554 52%, #a67627 100%);
+        -webkit-background-clip: text;
+        background-clip: text;
+        color: transparent;
+        filter: drop-shadow(0 2px 6px rgba(0, 0, 0, 0.85));
+      }
+
+      .game-subtitle {
+        font-size: 12px;
+        letter-spacing: 0.22em;
+        text-transform: uppercase;
+        color: var(--muted);
+        margin-bottom: 24px;
+      }
+
+      .progress-shell {
+        position: relative;
+        width: 100%;
+        height: 14px;
+        border-radius: 999px;
+        overflow: hidden;
+        background: linear-gradient(180deg, #0b0705 0%, #1d130c 100%);
+        border: 1px solid rgba(201, 150, 59, 0.5);
+        box-shadow: inset 0 2px 6px rgba(0, 0, 0, 0.85);
+      }
+
+      .progress-fill {
+        position: relative;
+        width: 0%;
+        height: 100%;
+        border-radius: 999px;
+        background: linear-gradient(90deg, #7f591f 0%, #c9963b 45%, #f5d687 82%, #d8a545 100%);
+        box-shadow: 0 0 14px rgba(240, 202, 114, 0.55);
+        transition: width 0.2s ease-out;
+      }
+
+      .progress-fill::after {
+        content: "";
+        position: absolute;
+        inset: 0;
+        background: linear-gradient(
+          90deg,
+          transparent 0%,
+          rgba(255, 248, 220, 0.55) 50%,
+          transparent 100%
+        );
+        transform: translateX(-100%);
+        animation: goldShimmer 1.9s linear infinite;
+      }
+
+      @keyframes goldShimmer {
+        0% { transform: translateX(-100%); }
+        100% { transform: translateX(100%); }
+      }
+
+      .progress-meta {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin-top: 12px;
+        font-size: 13px;
+        color: var(--parchment);
+      }
+
+      #loading-percent {
+        color: var(--gold-bright);
+        font-weight: 700;
+        font-variant-numeric: tabular-nums;
+      }
+
+      #loading-status {
+        color: var(--muted);
+        text-align: left;
+      }
+
+      .build-meta {
+        margin-top: 18px;
+        font-size: 11px;
+        letter-spacing: 0.08em;
+        color: rgba(181, 157, 120, 0.58);
+      }
+
+      /* Error & warning banner */
+      #unity-warning {
+        position: fixed;
+        top: max(12px, env(safe-area-inset-top));
+        left: max(12px, env(safe-area-inset-left));
+        right: max(12px, env(safe-area-inset-right));
+        z-index: 50;
+        display: flex;
+        flex-direction: column;
+        gap: 8px;
+        max-width: 560px;
+        margin: 0 auto;
+        pointer-events: none;
+      }
+
+      .banner-msg {
+        pointer-events: auto;
+        padding: 12px 16px;
+        border-radius: 8px;
+        font-size: 13px;
+        line-height: 1.45;
+        color: var(--parchment);
+        border: 1px solid rgba(201, 150, 59, 0.5);
+        box-shadow: 0 12px 32px rgba(0, 0, 0, 0.72);
+        -webkit-user-select: text;
+        user-select: text;
+      }
+
+      .banner-msg.error {
+        background: var(--crimson-bg);
+        border-color: rgba(235, 118, 92, 0.72);
+      }
+
+      .banner-msg.warning {
+        background: var(--amber-bg);
+        border-color: rgba(240, 202, 114, 0.55);
+      }
+
+      .banner-actions {
+        margin-top: 10px;
+        display: flex;
+        gap: 10px;
+      }
+
+      .banner-btn {
+        appearance: none;
+        background: linear-gradient(180deg, #c9963b 0%, #8e6422 100%);
+        color: #160d07;
+        border: 1px solid #f0ca72;
+        border-radius: 5px;
+        padding: 7px 14px;
+        font-family: inherit;
+        font-size: 12px;
+        font-weight: 700;
+        letter-spacing: 0.05em;
+        cursor: pointer;
+      }
+
+      .banner-btn.secondary {
+        background: rgba(20, 14, 10, 0.85);
+        color: var(--parchment);
+        border-color: rgba(201, 150, 59, 0.5);
+      }
+
+      .fatal-box {
+        display: none;
+        margin-top: 18px;
+        padding: 14px 16px;
+        border-radius: 8px;
+        border: 1px solid rgba(235, 118, 92, 0.72);
+        background: var(--crimson-bg);
+        color: #f8e5de;
+        font-size: 13px;
+        line-height: 1.45;
+        text-align: left;
+        -webkit-user-select: text;
+        user-select: text;
+      }
+
+      .fatal-box.visible {
+        display: block;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="unity-container">
+      <canvas id="unity-canvas" tabindex="-1"></canvas>
+    </div>
+
+    <div id="unity-warning" aria-live="polite"></div>
+
+    <div id="loading-overlay" role="status" aria-live="polite">
+      <div class="loader-frame">
+        <div class="crest" aria-hidden="true">
+          <div class="crest-ring"></div>
+          <div class="crest-diamond"></div>
+        </div>
+        <h1 class="game-title">ГВИНТ ДРЕВНИХ</h1>
+        <div class="game-subtitle">Подготовка дубового стола</div>
+
+        <div class="progress-shell">
+          <div id="loading-bar" class="progress-fill"></div>
+        </div>
+
+        <div class="progress-meta">
+          <span id="loading-status">Инициализация WebGL…</span>
+          <span id="loading-percent">0%</span>
+        </div>
+
+        <div id="fatal-box" class="fatal-box">
+          <div id="fatal-text"></div>
+          <div class="banner-actions">
+            <button type="button" class="banner-btn" onclick="location.reload()">Перезагрузить</button>
+          </div>
+        </div>
+
+        <div class="build-meta">DefaultCompany &middot; v1.0</div>
+      </div>
+    </div>
+
+    <script>
+      (function () {
+        // Unity 6.7 + iOS Safari JSPI compatibility fix:
+        // Prevent Emscripten's invoke_* exception thunks from being wrapped in native
+        // WebAssembly.Suspending(), which throws SuspendError inside synchronous touchEventHandlerFunc.
+        // Unity's own WebGL2 runtime natively runs with JSPI_emulated pass-through.
+        if (typeof WebAssembly !== "undefined" && typeof WebAssembly.promising === "function") {
+          try {
+            Object.defineProperty(WebAssembly, "JSPI_emulated", { value: true, configurable: true, writable: true });
+            Object.defineProperty(WebAssembly, "promising", { value: function (f) { return f; }, configurable: true, writable: true });
+            Object.defineProperty(WebAssembly, "Suspending", { value: function (f) { return f; }, configurable: true, writable: true });
+          } catch (_) {
+            try {
+              WebAssembly.JSPI_emulated = true;
+              WebAssembly.promising = function (f) { return f; };
+              WebAssembly.Suspending = function (f) { return f; };
+            } catch (__) {}
+          }
+        }
+
+        var container = document.querySelector("#unity-container");
+        var canvas = document.querySelector("#unity-canvas");
+        var overlay = document.querySelector("#loading-overlay");
+        var loadingBar = document.querySelector("#loading-bar");
+        var loadingStatus = document.querySelector("#loading-status");
+        var loadingPercent = document.querySelector("#loading-percent");
+        var warningBanner = document.querySelector("#unity-warning");
+        var fatalBox = document.querySelector("#fatal-box");
+        var fatalText = document.querySelector("#fatal-text");
+
+        var unityInstanceRef = null;
+        var audioContexts = [];
+
+        // Track AudioContexts so first touch/click unlocks iPhone Safari audio reliably.
+        function trackAudioContext(ctx) {
+          if (ctx && audioContexts.indexOf(ctx) === -1) {
+            audioContexts.push(ctx);
+          }
+          return ctx;
+        }
+
+        function patchAudioCtor(name) {
+          var NativeCtor = window[name];
+          if (!NativeCtor || NativeCtor.__gwentPatched) return;
+          var Patched = function () {
+            var args = Array.prototype.slice.call(arguments);
+            var instance;
+            if (args.length === 0) {
+              instance = new NativeCtor();
+            } else {
+              instance = new (Function.prototype.bind.apply(NativeCtor, [null].concat(args)))();
+            }
+            return trackAudioContext(instance);
+          };
+          Patched.prototype = NativeCtor.prototype;
+          Patched.__gwentPatched = true;
+          try {
+            Object.setPrototypeOf(Patched, NativeCtor);
+          } catch (_) {}
+          window[name] = Patched;
+        }
+
+        patchAudioCtor("AudioContext");
+        patchAudioCtor("webkitAudioContext");
+
+        function resumeWebAudio() {
+          if (unityInstanceRef && unityInstanceRef.Module) {
+            var m = unityInstanceRef.Module;
+            if (m.audioContext) trackAudioContext(m.audioContext);
+            if (m.WEBAudio && m.WEBAudio.audioContext) trackAudioContext(m.WEBAudio.audioContext);
+          }
+          if (window.WEBAudio && window.WEBAudio.audioContext) {
+            trackAudioContext(window.WEBAudio.audioContext);
+          }
+          for (var i = 0; i < audioContexts.length; i++) {
+            var ctx = audioContexts[i];
+            if (ctx && typeof ctx.resume === "function" && (ctx.state === "suspended" || ctx.state === "interrupted")) {
+              try {
+                ctx.resume().catch(function () {});
+              } catch (_) {}
+            }
+          }
+        }
+
+        var unlockEvents = ["touchstart", "touchend", "pointerdown", "click", "keydown"];
+        for (var eIdx = 0; eIdx < unlockEvents.length; eIdx++) {
+          window.addEventListener(unlockEvents[eIdx], resumeWebAudio, { capture: true, passive: true });
+        }
+        document.addEventListener("visibilitychange", function () {
+          if (!document.hidden) resumeWebAudio();
+        });
+
+        function showFatalError(message) {
+          if (fatalText) fatalText.textContent = message;
+          if (fatalBox) fatalBox.classList.add("visible");
+          if (loadingStatus) loadingStatus.textContent = "Ошибка запуска";
+          if (overlay) overlay.classList.remove("is-hidden");
+        }
+
+        function unityShowBanner(msg, type) {
+          if (!warningBanner) return;
+          var div = document.createElement("div");
+          div.className = "banner-msg " + (type === "error" ? "error" : "warning");
+          div.textContent = msg;
+
+          if (type === "error") {
+            var actions = document.createElement("div");
+            actions.className = "banner-actions";
+            var reloadBtn = document.createElement("button");
+            reloadBtn.type = "button";
+            reloadBtn.className = "banner-btn";
+            reloadBtn.textContent = "Перезагрузить";
+            reloadBtn.onclick = function () { location.reload(); };
+            actions.appendChild(reloadBtn);
+
+            var closeBtn = document.createElement("button");
+            closeBtn.type = "button";
+            closeBtn.className = "banner-btn secondary";
+            closeBtn.textContent = "Скрыть";
+            closeBtn.onclick = function () { if (div.parentNode) div.parentNode.removeChild(div); };
+            actions.appendChild(closeBtn);
+            div.appendChild(actions);
+          } else {
+            setTimeout(function () {
+              if (div.parentNode) div.parentNode.removeChild(div);
+            }, 6000);
+          }
+
+          warningBanner.appendChild(div);
+        }
+
+        function syncViewportSize() {
+          var w = window.visualViewport ? window.visualViewport.width : window.innerWidth;
+          var h = window.visualViewport ? window.visualViewport.height : window.innerHeight;
+          container.style.width = Math.round(w) + "px";
+          container.style.height = Math.round(h) + "px";
+        }
+
+        syncViewportSize();
+        window.addEventListener("resize", syncViewportSize);
+        window.addEventListener("orientationchange", function () {
+          setTimeout(syncViewportSize, 120);
+        });
+        if (window.visualViewport) {
+          window.visualViewport.addEventListener("resize", syncViewportSize);
+        }
+
+        function hasWebGLSupport() {
+          try {
+            var testCanvas = document.createElement("canvas");
+            return !!(
+              window.WebGLRenderingContext &&
+              (testCanvas.getContext("webgl2") || testCanvas.getContext("webgl") || testCanvas.getContext("experimental-webgl"))
+            );
+          } catch (_) {
+            return false;
+          }
+        }
+
+        if (!hasWebGLSupport()) {
+          showFatalError("Браузер не поддерживает WebGL или аппаратное ускорение отключено. Откройте игру в актуальной версии Safari на iPhone или современном десктопном браузере.");
+          return;
+        }
+
+        canvas.addEventListener("webglcontextlost", function (ev) {
+          ev.preventDefault();
+          unityShowBanner("Контекст WebGL был потерян (нехватка памяти или сворачивание вкладки). Перезагрузите страницу.", "error");
+        }, false);
+
+        var buildUrl = "Build";
+        var loaderUrl = buildUrl + "/WebGL.loader.js";
+        var config = {
+          arguments: [],
+          dataUrl: buildUrl + "/WebGL.data.unityweb",
+          frameworkUrl: buildUrl + "/WebGL.framework.js.unityweb",
+          codeUrl: buildUrl + "/WebGL.wasm.unityweb",
+          streamingAssetsUrl: "StreamingAssets",
+          companyName: "DefaultCompany",
+          productName: "unity",
+          productVersion: "1.0",
+          showBanner: unityShowBanner,
+          devicePixelRatio: Math.min(window.devicePixelRatio || 1, 2)
+        };
+
+        var script = document.createElement("script");
+        script.src = loaderUrl;
+        script.onload = function () {
+          if (typeof createUnityInstance !== "function") {
+            showFatalError("Не удалось инициализировать загрузчик Unity WebGL (createUnityInstance не найден).");
+            return;
+          }
+
+          createUnityInstance(canvas, config, function (progress) {
+            var pct = Math.max(0, Math.min(100, Math.round(progress * 100)));
+            loadingBar.style.width = pct + "%";
+            loadingPercent.textContent = pct + "%";
+            if (pct < 35) {
+              loadingStatus.textContent = "Загрузка движка и карт…";
+            } else if (pct < 80) {
+              loadingStatus.textContent = "Распаковка ресурсов…";
+            } else if (pct < 100) {
+              loadingStatus.textContent = "Подготовка арены…";
+            } else {
+              loadingStatus.textContent = "Запуск сцены…";
+            }
+          }).then(function (unityInstance) {
+            unityInstanceRef = unityInstance;
+            loadingBar.style.width = "100%";
+            loadingPercent.textContent = "100%";
+            loadingStatus.textContent = "Готово";
+            resumeWebAudio();
+            overlay.classList.add("is-hidden");
+            setTimeout(function () {
+              if (overlay && overlay.parentNode) {
+                overlay.style.display = "none";
+              }
+            }, 750);
+          }).catch(function (message) {
+            var errText = message && message.message ? message.message : String(message || "Неизвестная ошибка WebGL");
+            showFatalError("Не удалось загрузить игру: " + errText + ". На iPhone закройте лишние вкладки Safari и попробуйте снова.");
+          });
+        };
+        script.onerror = function () {
+          showFatalError("Не найден загрузчик " + loaderUrl + ". Убедитесь, что сборка WebGL завершена и сервер запущен из папки Builds/WebGL.");
+        };
+
+        document.body.appendChild(script);
+      })();
+    </script>
+  </body>
+</html>

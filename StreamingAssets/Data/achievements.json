@@ -1,0 +1,98 @@
+[
+  {
+    "id": "first_blood",
+    "title": "Первая кровь",
+    "description": "Одержите свою первую победу в матче.",
+    "icon": "swords",
+    "goldReward": 50,
+    "rarity": "common"
+  },
+  {
+    "id": "flawless_victory",
+    "title": "Сухая победа 2:0",
+    "description": "Выиграйте матч, не проиграв ни одного раунда.",
+    "icon": "flame",
+    "goldReward": 100,
+    "rarity": "rare"
+  },
+  {
+    "id": "rapier_lord",
+    "title": "Властелин Рапиры",
+    "description": "Победите в матче, удерживая Divine Rapier на поле или в руке.",
+    "icon": "zap",
+    "goldReward": 120,
+    "rarity": "epic"
+  },
+  {
+    "id": "pub_classic",
+    "title": "Классика паба",
+    "description": "Сыграйте отряд не на своей роли (например, Juggernaut на BOT).",
+    "icon": "alert",
+    "goldReward": 100,
+    "rarity": "rare"
+  },
+  {
+    "id": "grand_magus",
+    "title": "Великий Магус",
+    "description": "Одержите победу за фракцию «Интеллект» или с лидером Rubick.",
+    "icon": "sparkles",
+    "goldReward": 90,
+    "rarity": "rare"
+  },
+  {
+    "id": "iron_wall",
+    "title": "Несокрушимый",
+    "description": "Одержите победу за фракцию «Сила».",
+    "icon": "shield",
+    "goldReward": 90,
+    "rarity": "rare"
+  },
+  {
+    "id": "flash_farm",
+    "title": "Идеальный фарм",
+    "description": "Одержите победу за фракцию «Ловкость».",
+    "icon": "wind",
+    "goldReward": 90,
+    "rarity": "rare"
+  },
+  {
+    "id": "true_universal",
+    "title": "Истинный Универсал",
+    "description": "Одержите победу за фракцию «Универсалы».",
+    "icon": "orbit",
+    "goldReward": 90,
+    "rarity": "rare"
+  },
+  {
+    "id": "aegis_bearer",
+    "title": "Несущий Эгиду",
+    "description": "Выиграйте раунд или матч с носителем Эгиды либо Roshan на поле.",
+    "icon": "circle_dot",
+    "goldReward": 110,
+    "rarity": "epic"
+  },
+  {
+    "id": "ti_challenger",
+    "title": "Претендент TI",
+    "description": "Победите хотя бы одного босса кампании.",
+    "icon": "award",
+    "goldReward": 120,
+    "rarity": "epic"
+  },
+  {
+    "id": "ti_champion",
+    "title": "Чемпион The International",
+    "description": "Одолейте финального босса кампании (этап 6 — Владыка Древних).",
+    "icon": "trophy",
+    "goldReward": 300,
+    "rarity": "legendary"
+  },
+  {
+    "id": "titan_slayer",
+    "title": "Убийца Титанов",
+    "description": "Победите в матче на сложности «Титан».",
+    "icon": "crown",
+    "goldReward": 180,
+    "rarity": "legendary"
+  }
+]
