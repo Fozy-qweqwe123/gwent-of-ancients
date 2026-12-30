@@ -3,27 +3,27 @@
   <head>
     <meta charset="utf-8">
     <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+    <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+    <meta http-equiv="Pragma" content="no-cache">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
     <meta name="apple-mobile-web-app-capable" content="yes">
     <meta name="mobile-web-app-capable" content="yes">
     <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
     <meta name="apple-mobile-web-app-title" content="Гвинт Древних">
     <meta name="format-detection" content="telephone=no">
-    <meta name="theme-color" content="#140E0A">
-    <link rel="icon" href="data:,">
+    <meta name="theme-color" content="#0D0906">
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%23120c08' stroke='%23e4b85a' stroke-width='3'/%3E%3Ccircle cx='32' cy='32' r='22' fill='none' stroke='%237f591f' stroke-width='1.5'/%3E%3Cpolygon points='32,12 52,32 32,52 12,32' fill='%23d4a246' stroke='%23fce4a2' stroke-width='2'/%3E%3Cpolygon points='32,20 44,32 32,44 20,32' fill='%2319110a'/%3E%3Ccircle cx='32' cy='32' r='4' fill='%23f5d687'/%3E%3C/svg%3E">
     <title>Гвинт Древних</title>
     <style>
       :root {
-        --oak-deep: #0b0705;
-        --oak-dark: #140e0a;
-        --oak-mid: #281910;
-        --oak-warm: #3c2517;
-        --gold-bright: #f0ca72;
-        --gold-mid: #c9963b;
+        --oak-deep: #090604;
+        --oak-dark: #110b07;
+        --obsidian: #0d0a0c;
+        --gold-bright: #f8dfa0;
+        --gold-mid: #d4a246;
         --gold-deep: #7f591f;
-        --parchment: #e9d9b7;
-        --muted: #b59d78;
-        --crimson: #7e221b;
+        --parchment: #efe1c4;
+        --muted: #bfa984;
         --crimson-bg: rgba(42, 12, 10, 0.96);
         --amber-bg: rgba(44, 29, 12, 0.95);
       }
@@ -72,7 +72,7 @@
         outline: none;
       }
 
-      /* Witcher 3 walnut-oak & molten-gold loading overlay */
+      /* Full-bleed AAA Dota 2 x Gwent War Hall Loading Screen */
       #loading-overlay {
         position: fixed;
         inset: 0;
@@ -81,29 +81,18 @@
         flex-direction: column;
         align-items: center;
         justify-content: center;
+        overflow: hidden;
         padding:
-          max(24px, env(safe-area-inset-top))
-          max(24px, env(safe-area-inset-right))
-          max(24px, env(safe-area-inset-bottom))
-          max(24px, env(safe-area-inset-left));
+          max(10px, env(safe-area-inset-top))
+          max(18px, env(safe-area-inset-right))
+          max(10px, env(safe-area-inset-bottom))
+          max(18px, env(safe-area-inset-left));
         background:
-          radial-gradient(ellipse at 50% 42%, rgba(92, 57, 29, 0.42) 0%, rgba(28, 17, 11, 0.88) 54%, rgba(10, 7, 5, 0.99) 100%),
-          repeating-linear-gradient(
-            90deg,
-            rgba(255, 214, 150, 0.015) 0px,
-            rgba(255, 214, 150, 0.015) 2px,
-            transparent 2px,
-            transparent 14px
-          ),
-          repeating-linear-gradient(
-            180deg,
-            rgba(0, 0, 0, 0.24) 0px,
-            rgba(0, 0, 0, 0.24) 1px,
-            rgba(58, 36, 20, 0.14) 2px,
-            rgba(20, 14, 10, 0.22) 28px
-          ),
-          var(--oak-dark);
-        transition: opacity 0.65s cubic-bezier(0.22, 1, 0.36, 1), visibility 0.65s ease;
+          radial-gradient(ellipse at 50% 42%, rgba(28, 18, 12, 0.34) 0%, rgba(12, 8, 6, 0.72) 56%, rgba(6, 4, 3, 0.94) 100%),
+          linear-gradient(180deg, rgba(8, 5, 4, 0.65) 0%, rgba(8, 5, 4, 0.18) 38%, rgba(8, 5, 4, 0.80) 100%),
+          url("assets/loading-bg.jpg") center / cover no-repeat,
+          var(--oak-deep);
+        transition: opacity 0.6s cubic-bezier(0.22, 1, 0.36, 1), visibility 0.6s ease;
       }
 
       #loading-overlay.is-hidden {
@@ -112,103 +101,120 @@
         pointer-events: none;
       }
 
-      .loader-frame {
-        position: relative;
-        width: min(500px, 100%);
-        padding: 36px 28px 32px;
-        text-align: center;
-        border: 1px solid rgba(201, 150, 59, 0.42);
-        border-radius: 10px;
-        background:
-          linear-gradient(180deg, rgba(48, 30, 18, 0.88) 0%, rgba(22, 14, 10, 0.94) 100%);
-        box-shadow:
-          0 24px 64px rgba(0, 0, 0, 0.78),
-          inset 0 1px 0 rgba(240, 202, 114, 0.28),
-          inset 0 0 36px rgba(0, 0, 0, 0.65);
-      }
-
-      .loader-frame::before,
-      .loader-frame::after {
-        content: "";
-        position: absolute;
-        left: 16px;
-        right: 16px;
-        height: 1px;
-        background: linear-gradient(90deg, transparent, rgba(240, 202, 114, 0.55), transparent);
-      }
-
-      .loader-frame::before {
-        top: 10px;
-      }
-
-      .loader-frame::after {
-        bottom: 10px;
-      }
-
-      .crest {
-        width: 58px;
-        height: 58px;
-        margin: 0 auto 16px;
-        position: relative;
-        display: grid;
-        place-items: center;
-      }
-
-      .crest-ring {
+      /* Subtle floating embers (GPU transform/opacity only) */
+      .embers {
         position: absolute;
         inset: 0;
+        pointer-events: none;
+        overflow: hidden;
+      }
+
+      .ember {
+        position: absolute;
+        bottom: -8px;
+        width: 3px;
+        height: 3px;
         border-radius: 50%;
-        border: 2px solid rgba(201, 150, 59, 0.55);
-        box-shadow:
-          0 0 18px rgba(201, 150, 59, 0.25),
-          inset 0 0 12px rgba(240, 202, 114, 0.2);
-        animation: crestPulse 2.8s ease-in-out infinite;
+        background: radial-gradient(circle, #ffe49c 0%, #e86b24 68%, transparent 100%);
+        opacity: 0;
+        animation: emberRise linear infinite;
       }
 
-      .crest-diamond {
-        width: 24px;
-        height: 24px;
-        transform: rotate(45deg);
-        border: 2px solid var(--gold-bright);
-        background: linear-gradient(135deg, rgba(240, 202, 114, 0.85) 0%, rgba(127, 89, 31, 0.45) 100%);
-        box-shadow: 0 0 14px rgba(240, 202, 114, 0.45);
+      .ember:nth-child(1) { left: 12%; animation-duration: 7.5s; animation-delay: 0.2s; }
+      .ember:nth-child(2) { left: 26%; width: 4px; height: 4px; animation-duration: 9.2s; animation-delay: 1.8s; }
+      .ember:nth-child(3) { left: 41%; animation-duration: 6.8s; animation-delay: 3.1s; }
+      .ember:nth-child(4) { left: 58%; width: 4px; height: 4px; animation-duration: 8.4s; animation-delay: 0.9s; }
+      .ember:nth-child(5) { left: 73%; animation-duration: 7.1s; animation-delay: 2.5s; }
+      .ember:nth-child(6) { left: 86%; width: 3.5px; height: 3.5px; animation-duration: 8.9s; animation-delay: 1.2s; }
+
+      @keyframes emberRise {
+        0% { transform: translate3d(0, 0, 0) scale(0.7); opacity: 0; }
+        15% { opacity: 0.85; }
+        70% { opacity: 0.55; }
+        100% { transform: translate3d(18px, -110vh, 0) scale(0.2); opacity: 0; }
       }
 
-      @keyframes crestPulse {
-        0%, 100% { transform: scale(1); opacity: 0.78; }
-        50% { transform: scale(1.07); opacity: 1; }
+      .loader-stage {
+        position: relative;
+        z-index: 2;
+        width: min(560px, 92vw);
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        gap: clamp(6px, 1.8vh, 14px);
+      }
+
+      /* Sculpted crest banner (fits compactly even at ~290px Safari landscape height) */
+      .crest-banner {
+        position: relative;
+        width: min(440px, 76vw);
+        aspect-ratio: 1024 / 340;
+        max-height: 30dvh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        filter: drop-shadow(0 12px 28px rgba(0, 0, 0, 0.82));
+      }
+
+      .crest-banner-img {
+        position: absolute;
+        inset: 0;
+        width: 100%;
+        height: 100%;
+        object-fit: contain;
+        pointer-events: none;
       }
 
       .game-title {
-        font-size: clamp(24px, 6.2vw, 36px);
+        position: relative;
+        z-index: 2;
+        padding: 0 12%;
+        transform: translateY(-2%);
+        font-size: clamp(17px, 4.4vw, 33px);
         font-weight: 700;
-        letter-spacing: 0.14em;
-        line-height: 1.18;
-        margin-bottom: 8px;
-        background: linear-gradient(180deg, #fae2a3 0%, #e4b554 52%, #a67627 100%);
+        letter-spacing: 0.08em;
+        line-height: 1.05;
+        white-space: nowrap;
+        background: linear-gradient(180deg, #fff1c2 0%, #ecc05b 50%, #b17b27 100%);
         -webkit-background-clip: text;
         background-clip: text;
         color: transparent;
-        filter: drop-shadow(0 2px 6px rgba(0, 0, 0, 0.85));
+        filter: drop-shadow(0 2px 5px rgba(0, 0, 0, 0.96));
       }
 
-      .game-subtitle {
-        font-size: 12px;
+      .subtitle-pill {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        padding: 3px 16px;
+        border-radius: 999px;
+        border: 1px solid rgba(212, 162, 70, 0.52);
+        background: rgba(14, 10, 8, 0.78);
+        box-shadow: 0 4px 14px rgba(0, 0, 0, 0.65), inset 0 1px 0 rgba(248, 223, 160, 0.16);
+        font-size: clamp(9.5px, 1.5vw, 12px);
         letter-spacing: 0.22em;
         text-transform: uppercase;
-        color: var(--muted);
-        margin-bottom: 24px;
+        color: var(--gold-bright);
+      }
+
+      .progress-wrap {
+        width: min(460px, 84vw);
+        margin-top: clamp(2px, 1.2vh, 8px);
       }
 
       .progress-shell {
         position: relative;
         width: 100%;
-        height: 14px;
+        height: 12px;
         border-radius: 999px;
         overflow: hidden;
-        background: linear-gradient(180deg, #0b0705 0%, #1d130c 100%);
-        border: 1px solid rgba(201, 150, 59, 0.5);
-        box-shadow: inset 0 2px 6px rgba(0, 0, 0, 0.85);
+        background: linear-gradient(180deg, #070504 0%, #19110c 100%);
+        border: 1px solid rgba(212, 162, 70, 0.62);
+        box-shadow:
+          0 4px 18px rgba(0, 0, 0, 0.78),
+          inset 0 2px 6px rgba(0, 0, 0, 0.92),
+          0 0 12px rgba(212, 162, 70, 0.16);
       }
 
       .progress-fill {
@@ -216,9 +222,9 @@
         width: 0%;
         height: 100%;
         border-radius: 999px;
-        background: linear-gradient(90deg, #7f591f 0%, #c9963b 45%, #f5d687 82%, #d8a545 100%);
-        box-shadow: 0 0 14px rgba(240, 202, 114, 0.55);
-        transition: width 0.2s ease-out;
+        background: linear-gradient(90deg, #6e4a18 0%, #c9963b 42%, #f8dfa0 82%, #d8a545 100%);
+        box-shadow: 0 0 14px rgba(248, 223, 160, 0.65);
+        transition: width 0.22s ease-out;
       }
 
       .progress-fill::after {
@@ -228,11 +234,11 @@
         background: linear-gradient(
           90deg,
           transparent 0%,
-          rgba(255, 248, 220, 0.55) 50%,
+          rgba(255, 250, 232, 0.62) 50%,
           transparent 100%
         );
         transform: translateX(-100%);
-        animation: goldShimmer 1.9s linear infinite;
+        animation: goldShimmer 1.85s linear infinite;
       }
 
       @keyframes goldShimmer {
@@ -244,9 +250,15 @@
         display: flex;
         justify-content: space-between;
         align-items: center;
-        margin-top: 12px;
-        font-size: 13px;
+        gap: 12px;
+        margin-top: 7px;
+        font-size: clamp(11px, 1.8vw, 13px);
+        text-shadow: 0 1px 4px rgba(0, 0, 0, 0.95);
+      }
+
+      #loading-status {
         color: var(--parchment);
+        text-align: left;
       }
 
       #loading-percent {
@@ -255,16 +267,39 @@
         font-variant-numeric: tabular-nums;
       }
 
-      #loading-status {
-        color: var(--muted);
-        text-align: left;
+      .loading-tip {
+        margin-top: clamp(2px, 1.4vh, 10px);
+        max-width: min(460px, 86vw);
+        font-size: clamp(11px, 1.6vw, 13px);
+        font-style: italic;
+        line-height: 1.35;
+        color: rgba(215, 194, 155, 0.78);
+        text-shadow: 0 1px 6px rgba(0, 0, 0, 0.95);
       }
 
       .build-meta {
-        margin-top: 18px;
+        position: fixed;
+        bottom: max(8px, env(safe-area-inset-bottom));
+        right: max(14px, env(safe-area-inset-right));
+        z-index: 3;
         font-size: 11px;
         letter-spacing: 0.08em;
-        color: rgba(181, 157, 120, 0.58);
+        color: rgba(212, 185, 138, 0.62);
+        text-shadow: 0 1px 4px rgba(0, 0, 0, 0.95);
+      }
+
+      /* Hide secondary tip on ultra-short mobile Safari landscape heights (<340px) */
+      @media (max-height: 340px) {
+        .loading-tip {
+          display: none;
+        }
+        .loader-stage {
+          gap: 5px;
+        }
+        .crest-banner {
+          max-height: 34dvh;
+          width: min(360px, 68vw);
+        }
       }
 
       /* Error & warning banner */
@@ -289,7 +324,7 @@
         font-size: 13px;
         line-height: 1.45;
         color: var(--parchment);
-        border: 1px solid rgba(201, 150, 59, 0.5);
+        border: 1px solid rgba(212, 162, 70, 0.55);
         box-shadow: 0 12px 32px rgba(0, 0, 0, 0.72);
         -webkit-user-select: text;
         user-select: text;
@@ -302,22 +337,23 @@
 
       .banner-msg.warning {
         background: var(--amber-bg);
-        border-color: rgba(240, 202, 114, 0.55);
+        border-color: rgba(248, 223, 160, 0.55);
       }
 
       .banner-actions {
         margin-top: 10px;
         display: flex;
         gap: 10px;
+        justify-content: center;
       }
 
       .banner-btn {
         appearance: none;
-        background: linear-gradient(180deg, #c9963b 0%, #8e6422 100%);
+        background: linear-gradient(180deg, #d4a246 0%, #8e6422 100%);
         color: #160d07;
-        border: 1px solid #f0ca72;
+        border: 1px solid #f8dfa0;
         border-radius: 5px;
-        padding: 7px 14px;
+        padding: 7px 16px;
         font-family: inherit;
         font-size: 12px;
         font-weight: 700;
@@ -326,21 +362,22 @@
       }
 
       .banner-btn.secondary {
-        background: rgba(20, 14, 10, 0.85);
+        background: rgba(20, 14, 10, 0.88);
         color: var(--parchment);
-        border-color: rgba(201, 150, 59, 0.5);
+        border-color: rgba(212, 162, 70, 0.55);
       }
 
       .fatal-box {
         display: none;
-        margin-top: 18px;
-        padding: 14px 16px;
+        margin-top: 10px;
+        width: min(460px, 88vw);
+        padding: 12px 16px;
         border-radius: 8px;
         border: 1px solid rgba(235, 118, 92, 0.72);
         background: var(--crimson-bg);
         color: #f8e5de;
-        font-size: 13px;
-        line-height: 1.45;
+        font-size: 12.5px;
+        line-height: 1.4;
         text-align: left;
         -webkit-user-select: text;
         user-select: text;
@@ -373,7 +410,7 @@
         border: 3px solid var(--gold-bright);
         border-radius: 10px;
         position: relative;
-        box-shadow: 0 0 22px rgba(240, 202, 114, 0.35);
+        box-shadow: 0 0 22px rgba(248, 223, 160, 0.35);
         animation: rotateHint 2.2s ease-in-out infinite;
       }
 
@@ -424,22 +461,33 @@
     <div id="unity-warning" aria-live="polite"></div>
 
     <div id="loading-overlay" role="status" aria-live="polite">
-      <div class="loader-frame">
-        <div class="crest" aria-hidden="true">
-          <div class="crest-ring"></div>
-          <div class="crest-diamond"></div>
-        </div>
-        <h1 class="game-title">ГВИНТ ДРЕВНИХ</h1>
-        <div class="game-subtitle">Подготовка дубового стола</div>
+      <div class="embers" aria-hidden="true">
+        <span class="ember"></span>
+        <span class="ember"></span>
+        <span class="ember"></span>
+        <span class="ember"></span>
+        <span class="ember"></span>
+        <span class="ember"></span>
+      </div>
 
-        <div class="progress-shell">
-          <div id="loading-bar" class="progress-fill"></div>
+      <div class="loader-stage">
+        <div class="crest-banner">
+          <img class="crest-banner-img" src="assets/loading-crest.png" alt="" aria-hidden="true">
+          <h1 class="game-title">ГВИНТ ДРЕВНИХ</h1>
+        </div>
+        <div class="subtitle-pill">ДОТА 2 &times; ГВИНТ</div>
+
+        <div class="progress-wrap">
+          <div class="progress-shell">
+            <div id="loading-bar" class="progress-fill"></div>
+          </div>
+          <div class="progress-meta">
+            <span id="loading-status">Загрузка арены…</span>
+            <span id="loading-percent">0%</span>
+          </div>
         </div>
 
-        <div class="progress-meta">
-          <span id="loading-status">Инициализация WebGL…</span>
-          <span id="loading-percent">0%</span>
-        </div>
+        <div class="loading-tip">Герои раскрывают полную силу на своей линии — верх, центр или низ.</div>
 
         <div id="fatal-box" class="fatal-box">
           <div id="fatal-text"></div>
@@ -447,9 +495,9 @@
             <button type="button" class="banner-btn" onclick="location.reload()">Перезагрузить</button>
           </div>
         </div>
-
-        <div class="build-meta">Гвинт Древних &middot; v2.0</div>
       </div>
+
+      <div class="build-meta">Гвинт Древних &middot; v2.0.8</div>
     </div>
 
     <div id="rotate-overlay" role="dialog" aria-live="polite">
@@ -491,7 +539,6 @@
         var unityInstanceRef = null;
         var audioContexts = [];
 
-        // Track AudioContexts so first touch/click unlocks iPhone Safari audio reliably.
         function trackAudioContext(ctx) {
           if (ctx && audioContexts.indexOf(ctx) === -1) {
             audioContexts.push(ctx);
@@ -627,17 +674,18 @@
           unityShowBanner("Контекст WebGL был потерян (нехватка памяти или сворачивание вкладки). Перезагрузите страницу.", "error");
         }, false);
 
+        var buildRev = "2.0.8";
         var buildUrl = "Build";
-        var loaderUrl = buildUrl + "/WebGL.loader.js";
+        var loaderUrl = buildUrl + "/WebGL.loader.js?v=" + buildRev;
         var config = {
           arguments: [],
-          dataUrl: buildUrl + "/WebGL.data.unityweb",
-          frameworkUrl: buildUrl + "/WebGL.framework.js.unityweb",
-          codeUrl: buildUrl + "/WebGL.wasm.unityweb",
+          dataUrl: buildUrl + "/WebGL.data.unityweb?v=" + buildRev,
+          frameworkUrl: buildUrl + "/WebGL.framework.js.unityweb?v=" + buildRev,
+          codeUrl: buildUrl + "/WebGL.wasm.unityweb?v=" + buildRev,
           streamingAssetsUrl: "StreamingAssets",
-          companyName: "DefaultCompany",
-          productName: "unity",
-          productVersion: "1.0",
+          companyName: "GwentOfAncients",
+          productName: "GwentOfAncients",
+          productVersion: buildRev,
           showBanner: unityShowBanner,
           devicePixelRatio: Math.min(window.devicePixelRatio || 1, 2)
         };
@@ -655,13 +703,13 @@
             loadingBar.style.width = pct + "%";
             loadingPercent.textContent = pct + "%";
             if (pct < 35) {
-              loadingStatus.textContent = "Загрузка движка и карт…";
+              loadingStatus.textContent = "Загрузка арены…";
             } else if (pct < 80) {
-              loadingStatus.textContent = "Распаковка ресурсов…";
+              loadingStatus.textContent = "Распаковка карт и 3D-лидеров…";
             } else if (pct < 100) {
-              loadingStatus.textContent = "Подготовка арены…";
+              loadingStatus.textContent = "Подготовка поля боя…";
             } else {
-              loadingStatus.textContent = "Запуск сцены…";
+              loadingStatus.textContent = "Запуск…";
             }
           }).then(function (unityInstance) {
             unityInstanceRef = unityInstance;
@@ -674,7 +722,7 @@
               if (overlay && overlay.parentNode) {
                 overlay.style.display = "none";
               }
-            }, 750);
+            }, 680);
           }).catch(function (message) {
             var errText = message && message.message ? message.message : String(message || "Неизвестная ошибка WebGL");
             showFatalError("Не удалось загрузить игру: " + errText + ". На iPhone закройте лишние вкладки Safari и попробуйте снова.");
