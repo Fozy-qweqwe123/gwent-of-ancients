@@ -28,7 +28,7 @@
     "name": "Phantom Assassin",
     "title": "Призрачная Убийца",
     "abilityName": "Coup de Grace",
-    "description": "Казнит сильнейшего уязвимого врага на TOP (или 6 крит-урона), даёт +1 маны и добирает 1 карту.",
+    "description": "Казнит выбранного уязвимого врага на TOP (или 6 крит-урона на MID/BOT), даёт +1 маны и 1 карту.",
     "artImage": "/art/premium/phantom_assassin.jpg",
     "artTheme": "linear-gradient(135deg, #102a2e 0%, #1b5246 55%, #4ade80 100%)",
     "effect": "scorch_top_enemy"
@@ -51,7 +51,7 @@
     "name": "Invoker",
     "title": "Арсенал Магус",
     "abilityName": "Sunstrike",
-    "description": "Наносит 5 чистого урона сильнейшему уязвимому врагу, даёт +2 маны и добирает 1 карту.",
+    "description": "Наносит 5 чистого урона выбранному уязвимому врагу, даёт +2 маны и добирает 1 карту.",
     "artImage": "/art/premium/invoker.jpg",
     "artTheme": "linear-gradient(135deg, #1b1742 0%, #2b50b8 55%, #f59e0b 100%)",
     "effect": "scorch_mid_enemy"
